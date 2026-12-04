@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin · FOUNDATION · Thanh English</title>
+<style>
+:root{--ink:#17202e;--ink2:#4a5263;--mute:#8a909c;--paper:#f7f4ee;--line:#e6e1d6;--navy:#1b2a47;--blue:#2f5d8a;
+--amber:#e0954f;--gold:#ffd59a;--green:#2e7d4f;--red:#b3352d;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.5}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}@media(max-width:640px){.wrap{padding:0 14px}}
+[hidden]{display:none!important}
+button{font:inherit;cursor:pointer}
+.btn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 16px;border-radius:10px;font-weight:600;font-size:14px}
+.btn:hover{border-color:var(--blue)}.btn.primary{background:var(--navy);border-color:var(--navy);color:#fff}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.btn:focus-visible,input:focus-visible,.sw:focus-visible,.tabs button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+/* top bar */
+.top{background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:baseline;gap:10px;color:#fff;text-decoration:none}
+.logo b{font-family:var(--serif);font-size:22px;letter-spacing:.01em}
+.logo span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.who{display:flex;align-items:center;gap:12px;font-size:14px;color:#d7deea}
+.who .btn{background:transparent;color:#fff;border-color:rgba(255,255,255,.3);padding:6px 12px}
+
+/* cards / boxes */
+.box{max-width:440px;margin:64px auto;background:#fff;border:1px solid var(--line);border-radius:18px;padding:30px 28px;box-shadow:0 10px 30px rgba(23,32,46,.06)}
+.box.wide{max-width:720px}
+.box h1{font-family:var(--serif);font-weight:600;font-size:28px;margin:0 0 6px}
+.box p{color:var(--ink2);margin:0 0 18px}
+label.f{display:block;font-size:13px;font-weight:600;color:var(--ink2);margin:14px 0 6px}
+input[type=email],input[type=password]{width:100%;font:inherit;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.err{color:var(--red);font-size:14px;margin:12px 0 0;min-height:1em}
+.box ol{padding-left:20px;color:var(--ink2)}.box ol li{margin:6px 0}
+code{background:#f1ede5;padding:1px 6px;border-radius:6px;font-size:.92em;word-break:break-all}
+.uid{display:flex;gap:8px;align-items:center;background:#f7f4ee;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:0 0 16px}
+.uid code{flex:1;background:none;padding:0}
+
+/* tabs */
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-top:26px}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:12px 16px;font-weight:600;color:var(--ink2);font-size:15px}
+.tabs button[aria-selected=true]{color:var(--navy);border-bottom-color:var(--amber)}
+.panel{padding:22px 0 70px}
+
+/* lessons panel */
+.summary{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 20px}
+.summary .n{font-family:var(--serif);font-size:34px;line-height:1}.summary .n small{font-size:16px;color:var(--mute)}
+.summary .t{font-size:14px;color:var(--ink2)}
+.summary .acts{display:flex;gap:8px;flex-wrap:wrap}
+.status{font-size:13.5px;color:var(--ink2);margin:10px 2px 0;min-height:1.2em}
+.status.ok{color:var(--green)}.status.bad{color:var(--red)}
+.stage{margin-top:28px}
+.stage h2{font-family:var(--serif);font-style:italic;font-weight:600;font-size:22px;margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline}
+.stage h2 small{font-family:var(--sans);font-style:normal;font-size:13px;color:var(--ink2);font-weight:400}
+.rows{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.row{display:grid;grid-template-columns:96px 44px 1fr auto;gap:14px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row .num{font-weight:700;font-size:13px;letter-spacing:.06em;color:var(--c,var(--mute))}
+.row .ttl b{display:block;font-weight:600}.row .ttl span{font-size:13px;color:var(--ink2)}
+.row .ttl i{font-style:normal;font-size:12.5px;color:var(--mute)}
+.row.unbuilt{background:#fbfaf7}.row.unbuilt .ttl b{color:#6b7280}
+.row a{font-size:13.5px;color:var(--blue);font-weight:600;text-decoration:none;white-space:nowrap}
+.tag{font-size:12px;color:var(--mute);background:#efebe3;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.sw{position:relative;width:48px;height:28px;border-radius:99px;border:0;background:#cfc9bd;padding:0;transition:background .15s}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .15s}
+.sw[aria-checked=true]{background:var(--green)}.sw[aria-checked=true]::after{transform:translateX(20px)}
+.sw:disabled{opacity:.5;cursor:wait}
+.state{font-size:12.5px;font-weight:600;color:var(--mute);margin-left:8px;display:inline-block;width:52px}
+.state.on{color:var(--green)}
+@media(max-width:640px){.row{grid-template-columns:44px 1fr auto;row-gap:4px}.row .ctl{grid-column:1/2;grid-row:1/3}.row .num{display:none}.row .state{display:none}}
+.soonbox{background:#fff;border:1px dashed #cfc9bd;border-radius:16px;padding:34px 24px;text-align:center;color:var(--ink2)}
+.soonbox b{display:block;font-family:var(--serif);font-size:22px;color:var(--ink);margin-bottom:6px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header class="top"><div class="wrap">
+<a class="logo" href="index.html"><b>FOUNDATION</b><span>Admin</span></a>
+<div class="who" id="who" hidden><span id="whoEmail"></span><button class="btn" id="logout" type="button">Đăng xuất</button></div>
+</div></header>
+
+<div class="wrap">
+<p class="box" id="loading" style="text-align:center">Đang tải…</p>
+
+<section class="box wide" id="setup" hidden>
+<h1>Chưa kết nối Firebase</h1>
+<p>Trang admin cần Firebase để lưu trạng thái đóng/mở bài học. Trong lúc chưa kết nối, mọi bài đã soạn vẫn mở cho học sinh như trước.</p>
+<ol>
+<li>Làm theo hướng dẫn trong <code>ADMIN_SETUP.md</code> trong repo để tạo project Firebase.</li>
+<li>Dán cấu hình web của project vào <code>assets/firebase-config.js</code>.</li>
+<li>Tải lại trang này và đăng nhập.</li>
+</ol>
+</section>
+
+<form class="box" id="login" hidden>
+<h1>Đăng nhập</h1>
+<p>Dành cho giáo viên quản lý khóa học.</p>
+<label class="f" for="email">Email</label><input id="email" type="email" autocomplete="username" required>
+<label class="f" for="pw">Mật khẩu</label><input id="pw" type="password" autocomplete="current-password" required>
+<div style="margin-top:20px"><button class="btn primary" id="loginBtn" type="submit" style="width:100%">Đăng nhập</button></div>
+<p class="err" id="loginErr" role="alert"></p>
+</form>
+
+<section class="box wide" id="denied" hidden>
+<h1>Tài khoản chưa có quyền admin</h1>
+<p>Bạn đã đăng nhập, nhưng tài khoản này chưa được cấp quyền. Để cấp quyền, vào Firebase console → Firestore Database, tạo collection <code>admins</code> và thêm một document có <b>Document ID</b> là UID dưới đây (không cần field nào):</p>
+<div class="uid"><code id="uid"></code><button class="btn" id="copyUid" type="button">Sao chép</button></div>
+<p>Xong thì tải lại trang này.</p>
+<button class="btn" type="button" onclick="location.reload()">Tải lại</button>
+</section>
+
+<section id="app" hidden>
+<div class="tabs" role="tablist">
+<button role="tab" id="t-lessons" aria-controls="p-lessons" aria-selected="true">Đóng/mở bài học</button>
+<button role="tab" id="t-hw" aria-controls="p-hw" aria-selected="false">Homework</button>
+</div>
+
+<div class="panel" id="p-lessons" role="tabpanel" aria-labelledby="t-lessons">
+<div class="summary">
+<div><div class="n"><span id="nOpen">0</span><small> / <span id="nBuilt">0</span></small></div>
+<div class="t">bài đã soạn đang mở cho học sinh</div></div>
+<div class="acts"><button class="btn" id="openAll" type="button">Mở tất cả bài đã soạn</button>
+<button class="btn" id="closeAll" type="button">Đóng tất cả</button></div>
+</div>
+<p class="status" id="status" role="status" aria-live="polite"></p>
+<div id="stages"></div>
+</div>
+
+<div class="panel" id="p-hw" role="tabpanel" aria-labelledby="t-hw" hidden>
+<div class="soonbox"><b>Quản lý homework</b>Phần này sẽ được xây dựng ở bước tiếp theo.</div>
+</div>
+</section>
+</div>
+
+<script type="module" src="assets/admin.js"></script>
+</body></html>

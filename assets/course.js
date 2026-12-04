@@ -1,0 +1,383 @@
+// Generated from the course homepage data. One entry per session (42).
+// href is null for lessons that are not written yet.
+export const LESSONS = [
+ {
+  "id": "01",
+  "vi": "Làm quen và thông tin cá nhân",
+  "en": "Personal Information",
+  "gram": "am/is/are; khẳng định, phủ định, câu hỏi",
+  "href": "lessons/Lesson01_Personal_Information.html",
+  "color": "#1f7a8c",
+  "icon": "👋"
+ },
+ {
+  "id": "02",
+  "vi": "Gia đình và các mối quan hệ",
+  "en": "Family & Relationships",
+  "gram": "Tính từ sở hữu; sở hữu cách 's",
+  "href": "lessons/Lesson02_Family_and_Relationships.html",
+  "color": "#6a4c93",
+  "icon": "👨‍👩‍👧‍👦"
+ },
+ {
+  "id": "03",
+  "vi": "Ngoại hình và cơ thể",
+  "en": "Appearance & the Body",
+  "gram": "have/has got; vị trí tính từ",
+  "href": "lessons/Lesson03_Appearance_and_the_Body.html",
+  "color": "#2a7f62",
+  "icon": "👀"
+ },
+ {
+  "id": "04",
+  "vi": "Quần áo và đồ cá nhân",
+  "en": "Clothes & Belongings",
+  "gram": "a/an; số ít/số nhiều; this/that/these/those",
+  "href": "lessons/Lesson04_Clothes_and_Personal_Belongings.html",
+  "color": "#3d5a99",
+  "icon": "👕"
+ },
+ {
+  "id": "05",
+  "vi": "Nhà ở và nội thất",
+  "en": "Home & Furniture",
+  "gram": "there is/are; giới từ vị trí",
+  "href": "lessons/Lesson05_Home_and_Furniture.html",
+  "color": "#4f7a5a",
+  "icon": "🏠"
+ },
+ {
+  "id": "06",
+  "vi": "Nghề nghiệp và nơi làm việc",
+  "en": "Jobs & Workplaces",
+  "gram": "Hiện tại đơn khẳng định/phủ định; s/es",
+  "href": "lessons/Lesson06_Jobs_and_Workplaces.html",
+  "color": "#2f6690",
+  "icon": "💼"
+ },
+ {
+  "id": "07",
+  "vi": "Sinh hoạt và thời gian",
+  "en": "Daily Routines & Time",
+  "gram": "Câu hỏi hiện tại đơn; tần suất; at/on/in",
+  "href": "lessons/Lesson07_Daily_Routines_and_Time.html",
+  "color": "#2f6690",
+  "icon": "⏰"
+ },
+ {
+  "id": "08",
+  "vi": "Ăn uống và nguyên liệu",
+  "en": "Food & Ingredients",
+  "gram": "Đếm được/không đếm được; some/any",
+  "href": "lessons/Lesson08_Food_and_Ingredients.html",
+  "color": "#3c8d2f",
+  "icon": "🍚"
+ },
+ {
+  "id": "09",
+  "vi": "Trong bếp và số lượng",
+  "en": "Kitchen & Quantities",
+  "gram": "much/many/a lot of; a little/a few",
+  "href": "lessons/Lesson09_Kitchen_and_Quantities.html",
+  "color": "#16707f",
+  "icon": "🍳"
+ },
+ {
+  "id": "10",
+  "vi": "Ăn ngoài và gọi món",
+  "en": "Eating Out & Ordering",
+  "gram": "would like; đại từ tân ngữ",
+  "href": "lessons/Lesson10_Eating_Out_and_Ordering.html",
+  "color": "#8c2f39",
+  "icon": "🍽️"
+ },
+ {
+  "id": "11",
+  "vi": "Mua sắm và sản phẩm",
+  "en": "Shopping & Products",
+  "gram": "mine/yours; one/ones; my/mine/me",
+  "href": "lessons/Lesson11_Shopping_and_Products.html",
+  "color": "#5b3fa0",
+  "icon": "🛍️"
+ },
+ {
+  "id": "12",
+  "vi": "Trường học và việc học",
+  "en": "School & Studying",
+  "gram": "can/cannot + V; nguyên mẫu",
+  "href": "lessons/Lesson12_School_and_Studying.html",
+  "color": "#2f5fa7",
+  "icon": "🏫"
+ },
+ {
+  "id": "13",
+  "vi": "Thể thao âm nhạc sở thích",
+  "en": "Sports, Music & Hobbies",
+  "gram": "like/enjoy + V-ing; want to V; go V-ing",
+  "href": "lessons/Lesson13_Sports_Music_and_Hobbies.html",
+  "color": "#2e8b57",
+  "icon": "⚽"
+ },
+ {
+  "id": "14",
+  "vi": "Cảm xúc và phản hồi",
+  "en": "Feelings & Responses",
+  "gram": "Đáp ngắn; too/either; so/neither",
+  "href": "lessons/Lesson14_Feelings_and_Responses.html",
+  "color": "#7b4fc9",
+  "icon": "😊"
+ },
+ {
+  "id": "15",
+  "vi": "Việc đang diễn ra",
+  "en": null,
+  "gram": "Hiện tại tiếp diễn và câu hỏi",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "16",
+  "vi": "Thói quen và hôm nay",
+  "en": null,
+  "gram": "Hiện tại đơn so với tiếp diễn; it",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "17",
+  "vi": "Thành phố và địa điểm",
+  "en": null,
+  "gram": "Giới từ nơi chốn; a/an/the",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "18",
+  "vi": "Đi lại và chỉ đường",
+  "en": null,
+  "gram": "to/in/at; across/along/through; How long does it take?",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "19",
+  "vi": "Điện thoại và trực tuyến",
+  "en": null,
+  "gram": "what/which/how; ôn câu hỏi và phủ định",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "20",
+  "vi": "Việc nhà và động từ thường gặp",
+  "en": null,
+  "gram": "do/make/have; tân ngữ cụm động từ",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "21",
+  "vi": "Khách sạn và yêu cầu lịch sự",
+  "en": null,
+  "gram": "Do you know where…?; give/bring hai tân ngữ",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "22",
+  "vi": "Kỷ niệm và sự kiện cuộc đời",
+  "en": null,
+  "gram": "was/were; was born",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "23",
+  "vi": "Cuối tuần đã qua",
+  "en": null,
+  "gram": "Quá khứ đơn khẳng định; V2",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "24",
+  "vi": "Kỳ nghỉ và quá khứ",
+  "en": null,
+  "gram": "did/did not; câu hỏi chủ ngữ Who",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "25",
+  "vi": "Sự cố và diễn biến",
+  "en": null,
+  "gram": "Quá khứ tiếp diễn/đơn; when/while",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "26",
+  "vi": "Ngày xưa và hiện nay",
+  "en": null,
+  "gram": "used to; không dùng the với danh từ khái quát",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "27",
+  "vi": "Trải nghiệm và giải trí",
+  "en": null,
+  "gram": "Hiện tại hoàn thành; ever/never",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "28",
+  "vi": "Tiến độ và thay đổi",
+  "en": null,
+  "gram": "just/already/yet/still; get theo cụm",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "29",
+  "vi": "Thời gian học và làm việc",
+  "en": null,
+  "gram": "How long; for/since/ago; from…to/until",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "30",
+  "vi": "Trải nghiệm và lần cụ thể",
+  "en": null,
+  "gram": "Hiện tại hoàn thành so với quá khứ đơn; be/have/do",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "31",
+  "vi": "Kế hoạch và hẹn gặp",
+  "en": null,
+  "gram": "be going to; tiếp diễn cho sắp xếp",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "32",
+  "vi": "Dự đoán và lời hứa",
+  "en": null,
+  "gram": "will; might",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "33",
+  "vi": "Sức khỏe và lời khuyên",
+  "en": null,
+  "gram": "should; too; enough",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "34",
+  "vi": "Quy định và nghĩa vụ",
+  "en": null,
+  "gram": "must/must not; have to/don't have to; needn't nhận biết",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "35",
+  "vi": "So sánh người vật địa điểm",
+  "en": null,
+  "gram": "So sánh hơn/nhất; not as…as",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "36",
+  "vi": "Cách làm và kỹ năng",
+  "en": null,
+  "gram": "Trạng từ; trật tự câu; cụm giới từ",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "37",
+  "vi": "Hợp tác và lựa chọn",
+  "en": null,
+  "gram": "every/all/most; both/either/neither",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "38",
+  "vi": "Đồ thất lạc và tự lập",
+  "en": null,
+  "gram": "Đại từ bất định; phản thân",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "39",
+  "vi": "Kế hoạch có điều kiện",
+  "en": null,
+  "gram": "Điều kiện loại 1; when; because/so; loại 2 mở rộng",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "40",
+  "vi": "Truyền thông và quy trình",
+  "en": null,
+  "gram": "Bị động hiện tại/quá khứ đơn; G22 và G37 mở rộng",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "41",
+  "vi": "Truyền đạt và mục đích",
+  "en": null,
+  "gram": "say/tell; ask/tell someone to V; to V mục đích",
+  "href": null,
+  "color": null,
+  "icon": null
+ },
+ {
+  "id": "42",
+  "vi": "Người địa điểm và câu chuyện",
+  "en": null,
+  "gram": "who/which/that; tên địa danh; G114 nhận biết",
+  "href": null,
+  "color": null,
+  "icon": null
+ }
+];
+export const BUILT_IDS = LESSONS.filter((l) => l.href).map((l) => l.id);
