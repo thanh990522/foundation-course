@@ -1,7 +1,7 @@
 // Admin page: sign in, then open/close lessons for every student.
-import { LESSONS, REVIEWS, LOCKABLE_IDS } from "./course.js";
-import { configured, auth, firestore, isAdmin } from "./fb.js";
-import { STATE_DOC, openSetFrom } from "./lesson-state.js";
+import { LESSONS, REVIEWS, LOCKABLE_IDS } from "./course.js?v=202612061018";
+import { configured, auth, firestore, isAdmin, withTimeout } from "./fb.js?v=202612061018";
+import { STATE_DOC, openSetFrom } from "./lesson-state.js?v=202612061018";
 
 const $ = (id) => document.getElementById(id);
 const VIEWS = ["loading", "setup", "login", "denied", "app"];
@@ -211,14 +211,24 @@ async function main() {
     if (!u) return show("login");
     show("loading");
     let ok = false;
-    try { ok = await isAdmin(u); } catch (err) { console.error(err); }
+    try {
+      ok = await withTimeout(isAdmin(u), 15000, "Hết thời gian chờ khi kiểm tra quyền admin (mạng chậm hoặc bị chặn).");
+    } catch (err) {
+      console.error(err);
+      return fail("Không kiểm tra được quyền admin: " + err.message);
+    }
     if (!ok) { $("uid").textContent = u.uid; return show("denied"); }
     if (!started) { started = true; await startApp(); } else show("app");
   });
 }
 
+function fail(detail) {
+  show("loading");
+  if (window.__adminFail) window.__adminFail(detail);
+  else $("loading").textContent = "Không mở được trang admin: " + detail;
+}
+
 main().catch((err) => {
   console.error(err);
-  $("loading").textContent = "Không tải được trang admin: " + err.message;
-  show("loading");
+  fail(err.message);
 });

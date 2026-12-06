@@ -80,7 +80,34 @@ code{background:#f1ede5;padding:1px 6px;border-radius:6px;font-size:.92em;word-b
 </div></header>
 
 <div class="wrap">
-<p class="box" id="loading" style="text-align:center">Đang tải…</p>
+<div class="box" id="loading" style="text-align:center"><p id="loadingMsg" style="margin:0">Đang tải…</p></div>
+<script>
+// If the admin code fails to load or hangs, explain instead of showing "Đang tải…" forever.
+(function () {
+  function fail(detail) {
+    var box = document.getElementById("loading");
+    if (!box || box.hidden || box.dataset.failed) return;
+    box.dataset.failed = "1";
+    box.style.textAlign = "left";
+    box.innerHTML = '<h1 style="font-family:Georgia,serif;font-size:24px;margin:0 0 8px">Không mở được trang admin</h1>' +
+      '<p style="color:#4a5263;margin:0 0 10px">Thử lần lượt: <b>Ctrl + F5</b> để tải lại hẳn trang · mở bằng <b>tab ẩn danh</b> · ' +
+      'tắt tiện ích chặn quảng cáo · đổi sang mạng khác (ví dụ 4G).</p>' +
+      '<p style="font-size:13px;color:#8a909c;margin:0 0 16px">Chi tiết lỗi (gửi cho người hỗ trợ): <code id="loadErr"></code></p>' +
+      '<button class="btn primary" type="button" onclick="location.reload()">Tải lại</button>';
+    document.getElementById("loadErr").textContent = detail;
+  }
+  window.__adminFail = fail;
+  window.addEventListener("error", function (e) {
+    var t = e.target;
+    if (t && t.tagName === "SCRIPT") fail("Không tải được " + (t.src || "script"));
+    else if (e.message) fail(e.message);
+  }, true);
+  window.addEventListener("unhandledrejection", function (e) {
+    fail(String((e.reason && e.reason.message) || e.reason));
+  });
+  setTimeout(function () { fail("Quá 20 giây vẫn chưa tải xong (mạng chậm hoặc bị chặn)."); }, 20000);
+})();
+</script>
 
 <section class="box wide" id="setup" hidden>
 <h1>Chưa kết nối Firebase</h1>
@@ -132,5 +159,5 @@ code{background:#f1ede5;padding:1px 6px;border-radius:6px;font-size:.92em;word-b
 </section>
 </div>
 
-<script type="module" src="assets/admin.js"></script>
+<script type="module" src="assets/admin.js?v=202612061018"></script>
 </body></html>
