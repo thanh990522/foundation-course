@@ -63,7 +63,7 @@ Muốn thêm admin khác thì lặp lại bước 3 (Add user) và bước 5 v�
 | Chưa thiết lập Firebase | Mọi bài đã soạn đều mở (như trước đây) |
 | Đã thiết lập, chưa bấm lưu lần nào | Mọi bài đã soạn đều mở |
 | Thầy đã đóng/mở bài | Chỉ những bài thầy bật **Mở** |
-| Soạn thêm bài mới (L15, L16…) | Bài mới **đóng** cho tới khi thầy bật trong admin |
+| Soạn thêm bài mới (L15, L16…) hoặc bài ôn tập mới | Bài mới **đóng** cho tới khi thầy bật trong admin |
 | Không tải được Firebase (mất mạng) | Bài bị chặn, có nút **Thử lại** |
 
 - Trên trang chủ, bài đang đóng hiện **🔒 Chưa mở** và không bấm vào được.

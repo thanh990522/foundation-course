@@ -55,12 +55,12 @@ code{background:#f1ede5;padding:1px 6px;border-radius:6px;font-size:.92em;word-b
 .stage h2{font-family:var(--serif);font-style:italic;font-weight:600;font-size:22px;margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between;align-items:baseline}
 .stage h2 small{font-family:var(--sans);font-style:normal;font-size:13px;color:var(--ink2);font-weight:400}
 .rows{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.row{display:grid;grid-template-columns:96px 44px 1fr auto;gap:14px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:96px 58px 1fr auto;gap:14px;align-items:center;padding:12px 16px;border-top:1px solid var(--line)}
 .row:first-child{border-top:0}
-.row .num{font-weight:700;font-size:13px;letter-spacing:.06em;color:var(--c,var(--mute))}
+.row .num{white-space:nowrap;font-weight:700;font-size:13px;letter-spacing:.06em;color:var(--c,var(--mute))}
 .row .ttl b{display:block;font-weight:600}.row .ttl span{font-size:13px;color:var(--ink2)}
 .row .ttl i{font-style:normal;font-size:12.5px;color:var(--mute)}
-.row.unbuilt{background:#fbfaf7}.row.unbuilt .ttl b{color:#6b7280}
+.row.unbuilt{background:#fbfaf7}.row.review{background:#f3f7fb}.row.unbuilt .ttl b{color:#6b7280}
 .row a{font-size:13.5px;color:var(--blue);font-weight:600;text-decoration:none;white-space:nowrap}
 .tag{font-size:12px;color:var(--mute);background:#efebe3;border-radius:999px;padding:3px 10px;white-space:nowrap}
 .sw{position:relative;width:48px;height:28px;border-radius:99px;border:0;background:#cfc9bd;padding:0;transition:background .15s}
@@ -118,8 +118,8 @@ code{background:#f1ede5;padding:1px 6px;border-radius:6px;font-size:.92em;word-b
 <div class="panel" id="p-lessons" role="tabpanel" aria-labelledby="t-lessons">
 <div class="summary">
 <div><div class="n"><span id="nOpen">0</span><small> / <span id="nBuilt">0</span></small></div>
-<div class="t">bài đã soạn đang mở cho học sinh</div></div>
-<div class="acts"><button class="btn" id="openAll" type="button">Mở tất cả bài đã soạn</button>
+<div class="t">bài (gồm ôn tập) đang mở cho học sinh</div></div>
+<div class="acts"><button class="btn" id="openAll" type="button">Mở tất cả</button>
 <button class="btn" id="closeAll" type="button">Đóng tất cả</button></div>
 </div>
 <p class="status" id="status" role="status" aria-live="polite"></p>

@@ -381,3 +381,18 @@ export const LESSONS = [
  }
 ];
 export const BUILT_IDS = LESSONS.filter((l) => l.href).map((l) => l.id);
+// Review lessons: shown after lesson `after`, not counted in the 42 sessions.
+export const REVIEWS = [
+ {
+  "id": "R14",
+  "after": 14,
+  "vi": "Ôn tập Lesson 01–14",
+  "en": "Review · Lessons 1–14",
+  "gram": "112 từ khóa · 15 điểm ngữ pháp · 4 kỹ năng",
+  "href": "lessons/Review_L01-L14.html",
+  "color": "#2b5c8a",
+  "icon": "📚"
+ }
+];
+// Everything the admin can open or close.
+export const LOCKABLE_IDS = [...BUILT_IDS, ...REVIEWS.map((r) => r.id)];

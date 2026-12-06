@@ -11,7 +11,7 @@ function apply(open) {
     if (!c.dataset.href) c.dataset.href = c.getAttribute("href");
     c.classList.toggle("locked", !isOpen);
     c.dataset.st = isOpen ? "open" : "locked";
-    c.querySelector(".go-t").textContent = isOpen ? "Vào học" : "🔒 Chưa mở";
+    c.querySelector(".go-t").textContent = isOpen ? (c.classList.contains("review") ? "Vào ôn tập" : "Vào học") : "🔒 Chưa mở";
     if (isOpen) {
       c.setAttribute("href", c.dataset.href);
       c.removeAttribute("aria-disabled");
@@ -21,7 +21,7 @@ function apply(open) {
     }
   }
   const nOpen = cards.filter((c) => c.dataset.st === "open").length;
-  document.getElementById("openCount").textContent = nOpen;
+  document.getElementById("openCount").textContent = cards.filter((c) => c.dataset.st === "open" && !c.classList.contains("review")).length;
   document.getElementById("nOpen").textContent = nOpen;
   document.getElementById("nClosed").textContent = cards.length - nOpen;
   document.getElementById("q").dispatchEvent(new Event("input")); // re-run current filter

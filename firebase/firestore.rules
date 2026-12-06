@@ -24,7 +24,7 @@ service cloud.firestore {
       allow write: if isAdmin()
         && request.resource.data.keys().hasOnly(['open', 'updatedAt', 'updatedBy'])
         && request.resource.data.open is map
-        && request.resource.data.open.size() <= 42
+        && request.resource.data.open.size() <= 60
         && request.resource.data.updatedAt == request.time;
     }
 

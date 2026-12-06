@@ -1,5 +1,5 @@
 // Admin page: sign in, then open/close lessons for every student.
-import { LESSONS, BUILT_IDS } from "./course.js";
+import { LESSONS, REVIEWS, LOCKABLE_IDS } from "./course.js";
 import { configured, auth, firestore, isAdmin } from "./fb.js";
 import { STATE_DOC, openSetFrom } from "./lesson-state.js";
 
@@ -27,6 +27,26 @@ function el(tag, attrs = {}, text) {
   return n;
 }
 
+function addSwitch(ctl, id, label) {
+  const sw = el("button", { class: "sw", type: "button", role: "switch", "aria-checked": "false", "aria-label": label });
+  sw.addEventListener("click", () => toggle(id));
+  const st = el("span", { class: "state" }, "Đóng");
+  ctl.append(sw, st);
+  switches.set(id, { sw, st });
+}
+
+function reviewRow(r) {
+  const row = el("div", { class: "row review" });
+  row.style.setProperty("--c", r.color);
+  const ctl = el("div", { class: "ctl" });
+  addSwitch(ctl, r.id, `Mở ${r.vi}`);
+  const ttl = el("div", { class: "ttl" });
+  ttl.append(el("b", {}, `${r.icon} ${r.vi}`), el("span", {}, r.en + " · "), el("i", {}, r.gram));
+  row.append(ctl, el("span", { class: "num" }, "Ôn tập"), ttl,
+    el("a", { href: r.href, target: "_blank", rel: "noopener" }, "Xem bài ↗"));
+  return row;
+}
+
 function renderRows() {
   const root = $("stages");
   root.innerHTML = "";
@@ -43,12 +63,7 @@ function renderRows() {
       if (l.color) row.style.setProperty("--c", l.color);
       const ctl = el("div", { class: "ctl" });
       if (l.href) {
-        const sw = el("button", { class: "sw", type: "button", role: "switch", "aria-checked": "false",
-          "aria-label": `Mở Lesson ${l.id}: ${l.vi}` });
-        sw.addEventListener("click", () => toggle(l.id));
-        const st = el("span", { class: "state" }, "Đóng");
-        ctl.append(sw, st);
-        switches.set(l.id, { sw, st });
+        addSwitch(ctl, l.id, `Mở Lesson ${l.id}: ${l.vi}`);
       } else {
         ctl.append(el("span", { class: "tag" }, "Chưa soạn"));
       }
@@ -61,10 +76,11 @@ function renderRows() {
       row.append(ctl, num, ttl, link);
       rows.append(row);
     }
+    for (const r of REVIEWS.filter((r) => r.after >= a && r.after <= b)) rows.append(reviewRow(r));
     sec.append(rows);
     root.append(sec);
   }
-  $("nBuilt").textContent = BUILT_IDS.length;
+  $("nBuilt").textContent = LOCKABLE_IDS.length;
 }
 
 function paint() {
@@ -77,11 +93,12 @@ function paint() {
   }
   for (const small of document.querySelectorAll("[data-stage-count]")) {
     const [a, b] = small.dataset.stageCount.split("-").map(Number);
-    const ids = BUILT_IDS.filter((id) => +id >= a && +id <= b);
+    const ids = [...LESSONS.filter((l) => l.href && +l.id >= a && +l.id <= b).map((l) => l.id),
+      ...REVIEWS.filter((r) => r.after >= a && r.after <= b).map((r) => r.id)];
     if (ids.length) small.textContent = `${ids.filter((id) => openNow.has(id)).length}/${ids.length} bài đang mở`;
   }
   $("nOpen").textContent = openNow.size;
-  $("openAll").disabled = saving || openNow.size === BUILT_IDS.length;
+  $("openAll").disabled = saving || openNow.size === LOCKABLE_IDS.length;
   $("closeAll").disabled = saving || openNow.size === 0;
 }
 
@@ -91,7 +108,7 @@ async function save(nextOpen, doneMsg) {
   paint();
   setStatus("Đang lưu…");
   try {
-    const open = Object.fromEntries(BUILT_IDS.map((id) => [id, nextOpen.has(id)]));
+    const open = Object.fromEntries(LOCKABLE_IDS.map((id) => [id, nextOpen.has(id)]));
     await fs.setDoc(fs.doc(db, ...STATE_DOC), { open, updatedAt: fs.serverTimestamp(), updatedBy: user.email || user.uid });
     openNow = new Set(nextOpen);
     setStatus(doneMsg, "ok");
@@ -111,7 +128,7 @@ function toggle(id) {
   const next = new Set(openNow);
   const opening = !next.has(id);
   opening ? next.add(id) : next.delete(id);
-  save(next, `Đã ${opening ? "mở" : "đóng"} Lesson ${id}.`);
+  save(next, `Đã ${opening ? "mở" : "đóng"} ${id.startsWith("R") ? "bài ôn tập" : "Lesson " + id}.`);
 }
 
 function fmtTime(ts) {
@@ -138,7 +155,7 @@ async function startApp() {
     setStatus("Không tải được trạng thái bài học: " + err.message, "bad");
   });
 
-  $("openAll").addEventListener("click", () => save(new Set(BUILT_IDS), "Đã mở tất cả bài đã soạn."));
+  $("openAll").addEventListener("click", () => save(new Set(LOCKABLE_IDS), "Đã mở tất cả bài đã soạn."));
   $("closeAll").addEventListener("click", () => {
     if (confirm("Đóng tất cả bài học? Học sinh sẽ không vào được bài nào cho đến khi bạn mở lại.")) {
       save(new Set(), "Đã đóng tất cả bài học.");

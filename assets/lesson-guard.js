@@ -52,7 +52,7 @@ try {
     let admin = false;
     try { admin = await isAdmin(await currentUser()); } catch (e) { console.warn(e); }
     if (admin) reveal("Bài này đang KHÓA với học sinh. Bạn đang xem bằng quyền admin.");
-    else block("Bài học chưa mở", `Lesson ${id} chưa được thầy mở. Khi đến buổi học, bài sẽ được mở để bạn vào học.`);
+    else block("Bài học chưa mở", `${id.startsWith("R") ? "Bài ôn tập này" : "Lesson " + id} chưa được thầy mở. Khi đến buổi học, bài sẽ được mở để bạn vào học.`);
   }
 } catch (err) {
   console.error(err);
