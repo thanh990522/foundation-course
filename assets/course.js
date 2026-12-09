@@ -130,11 +130,11 @@ export const LESSONS = [
  {
   "id": "15",
   "vi": "Việc đang diễn ra",
-  "en": null,
+  "en": "What's Happening Now",
   "gram": "Hiện tại tiếp diễn và câu hỏi",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson15_Whats_Happening_Now.html",
+  "color": "#c8456c",
+  "icon": "🏃"
  },
  {
   "id": "16",

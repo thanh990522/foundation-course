@@ -42,7 +42,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 60 từ mô tả hoạt động → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi đáp theo tranh → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 14
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (09/12/2026) · `lessons/Lesson15_Whats_Happening_Now.html` · Listening: VOA LLE Lesson 7 + Lesson 47 · Reading P3: ISS (Wikipedia, kiểm tra 09/12/2026)
 
 ### Lesson 16 · Thói quen và hôm nay
 

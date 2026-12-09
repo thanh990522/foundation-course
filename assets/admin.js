@@ -1,7 +1,7 @@
 // Admin page: sign in, then open/close lessons for every student.
-import { LESSONS, REVIEWS, LOCKABLE_IDS } from "./course.js?v=202612090751";
-import { configured, auth, firestore, isAdmin, withTimeout } from "./fb.js?v=202612090751";
-import { STATE_DOC, openSetFrom } from "./lesson-state.js?v=202612090751";
+import { LESSONS, REVIEWS, LOCKABLE_IDS } from "./course.js?v=202612091457";
+import { configured, auth, firestore, isAdmin, withTimeout } from "./fb.js?v=202612091457";
+import { STATE_DOC, openSetFrom } from "./lesson-state.js?v=202612091457";
 
 const $ = (id) => document.getElementById(id);
 const VIEWS = ["loading", "setup", "login", "denied", "app"];
