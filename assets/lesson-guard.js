@@ -1,7 +1,7 @@
 // Lesson pages: show the lesson only if the teacher has opened it.
 // An admin who is signed in on this browser can always preview it.
-import { loadOpenState } from "./lesson-state.js?v=202612061018";
-import { currentUser, isAdmin } from "./fb.js?v=202612061018";
+import { loadOpenState } from "./lesson-state.js?v=202612090740";
+import { currentUser, isAdmin } from "./fb.js?v=202612090740";
 
 const root = document.documentElement;
 const id = document.querySelector('meta[name="lesson-id"]')?.content || (location.pathname.match(/Lesson(\d{2})/) || [])[1];
@@ -52,7 +52,7 @@ try {
     let admin = false;
     try { admin = await isAdmin(await currentUser()); } catch (e) { console.warn(e); }
     if (admin) reveal("Bài này đang KHÓA với học sinh. Bạn đang xem bằng quyền admin.");
-    else block("Bài học chưa mở", `${id.startsWith("R") ? "Bài ôn tập này" : "Lesson " + id} chưa được thầy mở. Khi đến buổi học, bài sẽ được mở để bạn vào học.`);
+    else block("Bài học chưa mở", `${/^\d+$/.test(id) ? "Lesson " + id : "Bài này"} chưa được thầy mở. Khi đến buổi học, bài sẽ được mở để bạn vào học.`);
   }
 } catch (err) {
   console.error(err);

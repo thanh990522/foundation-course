@@ -1,5 +1,5 @@
 // Course homepage: lock the cards of lessons the teacher has not opened yet.
-import { loadOpenState } from "./lesson-state.js?v=202612061018";
+import { loadOpenState } from "./lesson-state.js?v=202612090740";
 
 const cards = [...document.querySelectorAll(".card[data-id]")];
 const notice = document.getElementById("notice");
@@ -11,7 +11,9 @@ function apply(open) {
     if (!c.dataset.href) c.dataset.href = c.getAttribute("href");
     c.classList.toggle("locked", !isOpen);
     c.dataset.st = isOpen ? "open" : "locked";
-    c.querySelector(".go-t").textContent = isOpen ? (c.classList.contains("review") ? "Vào ôn tập" : "Vào học") : "🔒 Chưa mở";
+    const go = c.querySelector(".go-t");
+    if (!c.dataset.go) c.dataset.go = go.textContent; // "Vào học", "Vào ôn tập", "Làm bài kiểm tra"
+    go.textContent = isOpen ? c.dataset.go : "🔒 Chưa mở";
     if (isOpen) {
       c.setAttribute("href", c.dataset.href);
       c.removeAttribute("aria-disabled");

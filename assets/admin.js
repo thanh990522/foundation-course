@@ -1,7 +1,7 @@
 // Admin page: sign in, then open/close lessons for every student.
-import { LESSONS, REVIEWS, LOCKABLE_IDS } from "./course.js?v=202612061018";
-import { configured, auth, firestore, isAdmin, withTimeout } from "./fb.js?v=202612061018";
-import { STATE_DOC, openSetFrom } from "./lesson-state.js?v=202612061018";
+import { LESSONS, REVIEWS, LOCKABLE_IDS } from "./course.js?v=202612090740";
+import { configured, auth, firestore, isAdmin, withTimeout } from "./fb.js?v=202612090740";
+import { STATE_DOC, openSetFrom } from "./lesson-state.js?v=202612090740";
 
 const $ = (id) => document.getElementById(id);
 const VIEWS = ["loading", "setup", "login", "denied", "app"];
@@ -42,7 +42,7 @@ function reviewRow(r) {
   addSwitch(ctl, r.id, `Mở ${r.vi}`);
   const ttl = el("div", { class: "ttl" });
   ttl.append(el("b", {}, `${r.icon} ${r.vi}`), el("span", {}, r.en + " · "), el("i", {}, r.gram));
-  row.append(ctl, el("span", { class: "num" }, "Ôn tập"), ttl,
+  row.append(ctl, el("span", { class: "num" }, r.label), ttl,
     el("a", { href: r.href, target: "_blank", rel: "noopener" }, "Xem bài ↗"));
   return row;
 }
@@ -128,7 +128,8 @@ function toggle(id) {
   const next = new Set(openNow);
   const opening = !next.has(id);
   opening ? next.add(id) : next.delete(id);
-  save(next, `Đã ${opening ? "mở" : "đóng"} ${id.startsWith("R") ? "bài ôn tập" : "Lesson " + id}.`);
+  const extra = REVIEWS.find((r) => r.id === id);
+  save(next, `Đã ${opening ? "mở" : "đóng"} ${extra ? extra.vi : "Lesson " + id}.`);
 }
 
 function fmtTime(ts) {

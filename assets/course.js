@@ -391,7 +391,21 @@ export const REVIEWS = [
   "gram": "112 từ khóa · 15 điểm ngữ pháp · 4 kỹ năng",
   "href": "lessons/Review_L01-L14.html",
   "color": "#2b5c8a",
-  "icon": "📚"
+  "icon": "📚",
+  "label": "Ôn tập",
+  "go": "Vào ôn tập"
+ },
+ {
+  "id": "T14",
+  "after": 14,
+  "vi": "Kiểm tra tiến độ Lesson 01–14",
+  "en": "Progress Test · Lessons 1–14",
+  "gram": "Từ vựng · Ngữ pháp · Đọc · Nghe — 140 câu · 90 phút",
+  "href": "lessons/Progress_Test_L01-L14.html",
+  "color": "#1e2a3a",
+  "icon": "📝",
+  "label": "Kiểm tra",
+  "go": "Làm bài kiểm tra"
  }
 ];
 // Everything the admin can open or close.
