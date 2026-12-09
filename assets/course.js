@@ -406,6 +406,18 @@ export const REVIEWS = [
   "icon": "📝",
   "label": "Kiểm tra",
   "go": "Làm bài kiểm tra"
+ },
+ {
+  "id": "W14",
+  "after": 14,
+  "vi": "Kiểm tra Viết & Nói Lesson 01–14",
+  "en": "Writing & Speaking Test · Lessons 1–14",
+  "gram": "Writing Task 1 + Task 2 · Speaking Part 1 + Part 3",
+  "href": "lessons/Writing_Speaking_Test_L01-L14.html",
+  "color": "#c8553d",
+  "icon": "✍️",
+  "label": "Kiểm tra",
+  "go": "Làm bài viết & nói"
  }
 ];
 // Everything the admin can open or close.

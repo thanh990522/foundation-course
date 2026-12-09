@@ -1,7 +1,7 @@
 // Lesson pages: show the lesson only if the teacher has opened it.
 // An admin who is signed in on this browser can always preview it.
-import { loadOpenState } from "./lesson-state.js?v=202612090740";
-import { currentUser, isAdmin } from "./fb.js?v=202612090740";
+import { loadOpenState } from "./lesson-state.js?v=202612090751";
+import { currentUser, isAdmin } from "./fb.js?v=202612090751";
 
 const root = document.documentElement;
 const id = document.querySelector('meta[name="lesson-id"]')?.content || (location.pathname.match(/Lesson(\d{2})/) || [])[1];

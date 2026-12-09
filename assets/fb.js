@@ -1,5 +1,5 @@
 // Lazy loader for the Firebase JS SDK (served from Google's CDN).
-import { firebaseConfig, emulator } from "./firebase-config.js?v=202612090740";
+import { firebaseConfig, emulator } from "./firebase-config.js?v=202612090751";
 
 const SDK = "https://www.gstatic.com/firebasejs/13.4.0/";
 export const configured = !!(firebaseConfig && firebaseConfig.apiKey && firebaseConfig.projectId);

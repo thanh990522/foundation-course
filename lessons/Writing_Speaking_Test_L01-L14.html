@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="lesson-id" content="W14">
+<style>html.lg-wait body{visibility:hidden}html.lg-wait body::before{content:"Đang mở bài học…";visibility:visible;position:fixed;inset:0;display:grid;place-items:center;padding:24px;text-align:center;font:600 16px/1.5 system-ui,-apple-system,sans-serif;color:#4a5263;background:#f7f4ee}html.lg-slow body::before{content:"Không tải được bài học. Hãy kiểm tra kết nối mạng rồi tải lại trang."}</style>
+<script>if(location.protocol!=="file:"){document.documentElement.classList.add("lg-wait");setTimeout(function(){var c=document.documentElement.classList;if(c.contains("lg-wait"))c.add("lg-slow")},15000)}</script>
+<script type="module" src="../assets/lesson-guard.js?v=202612090751"></script>
+<title>Writing &amp; Speaking Test · Lessons 1–14 · Thanh English</title>
+<style>
+:root{--ink:#1e2a3a;--soft:#56627a;--paper:#eef1f6;--card:#fff;--line:#d9dee8;--main:#2b5c8a;--main-dark:#1e2a3a;
+--gold:#ffd79a;--accent:#c8553d;--green:#2e7d4f;--red:#b3352d;--sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.6}
+button{font:inherit;cursor:pointer}
+button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+.topbar{position:sticky;top:0;z-index:20;background:var(--main-dark);color:#eef3f8;box-shadow:0 2px 6px rgba(0,0,0,.18)}
+.topbar .in{max-width:1180px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.brand b{display:block;font-size:17px}.brand span{font-size:12.5px;color:#b9c6d4}
+.name{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:14px;color:#cfd9e4}
+.name input{font:inherit;font-size:14px;padding:6px 10px;border-radius:8px;border:1px solid #33475e;background:#0f1722;color:#fff;width:190px}
+.tabs{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:var(--topH,58px);z-index:15}
+.tabs .in{max-width:1180px;margin:0 auto;padding:0 12px;display:flex;overflow-x:auto}
+.tabs button{flex:0 0 auto;background:none;border:0;border-bottom:3px solid transparent;padding:13px 16px;font-weight:600;color:var(--soft);font-size:15px}
+.tabs button[aria-selected=true]{color:var(--main);border-bottom-color:var(--main)}
+.tabs small{font-weight:600;color:var(--soft);background:#eef1f6;border-radius:999px;padding:1px 8px;margin-left:6px;font-size:12px}
+
+main{max-width:1180px;margin:0 auto;padding:22px 20px 80px}
+.sechead{display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 16px;border-bottom:2px solid var(--main-dark);padding-bottom:8px;margin-bottom:16px}
+.sechead h1{margin:0;font-family:var(--serif);font-size:30px;font-weight:600}
+.sechead .meta{color:var(--soft);font-size:14.5px}
+.intro{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 0 18px;font-size:15px;color:var(--soft)}
+.intro b{color:var(--ink)}
+
+.wgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px;align-items:start}
+@media(max-width:900px){.wgrid{grid-template-columns:1fr}}
+.task{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.task .lbl{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;color:#fff;background:var(--accent);border-radius:6px;padding:2px 9px;margin-bottom:10px}
+.task p{margin:0 0 10px}.task ul{margin:0 0 12px;padding-left:22px}.task li{margin:4px 0}
+.task .begin{font-style:italic}
+.task .limit{font-weight:700;color:var(--main)}
+.write{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.timer{display:inline-flex;align-items:center;gap:8px;background:var(--main-dark);color:#fff;border-radius:8px;padding:5px 12px;font-variant-numeric:tabular-nums;font-weight:700}
+.timer.over{background:var(--red)}
+.btn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:8px;padding:6px 12px;font-weight:600;font-size:14px}
+.btn:hover{border-color:var(--main)}.btn.primary{background:var(--main);border-color:var(--main);color:#fff}
+.wc{margin-left:auto;font-size:14px;font-weight:700;color:var(--soft);font-variant-numeric:tabular-nums}
+.wc.ok{color:var(--green)}.wc.low{color:var(--accent)}
+textarea{width:100%;min-height:360px;resize:vertical;font:inherit;font-family:var(--serif);font-size:17px;line-height:1.7;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fbfcfe;color:var(--ink)}
+.saved{font-size:12.5px;color:var(--soft);margin-top:6px;min-height:1.2em}
+
+.part{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:18px}
+.part h2{margin:0 0 4px;font-family:var(--serif);font-size:23px;font-weight:600}
+.part .how{margin:0 0 12px;color:var(--soft);font-size:15px}
+.part .how b{color:var(--ink)}
+.qs{list-style:none;margin:0;padding:0;counter-reset:q}
+.qs li{display:grid;grid-template-columns:34px 1fr auto auto;gap:10px;align-items:center;padding:11px 0;border-top:1px solid var(--line)}
+.qs li:first-child{border-top:0}
+.qs .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:6px;background:var(--main-dark);color:#fff;font-weight:700;font-size:14px}
+.qs .t{font-size:17px}
+.qs .say{border:1px solid var(--line);background:#fff;border-radius:8px;width:38px;height:34px}
+.qs .qt{min-width:86px;font-variant-numeric:tabular-nums}
+.qs .qt.run{background:var(--main-dark);color:#fff;border-color:var(--main-dark)}
+.qs .qt.over{background:var(--red);color:#fff;border-color:var(--red)}
+@media(max-width:640px){.qs li{grid-template-columns:30px 1fr;row-gap:6px}.qs .say{grid-column:2}.qs .qt{grid-column:2;justify-self:start}.name input{width:150px}}
+footer{max-width:1180px;margin:0 auto;padding:0 20px 30px;font-size:13px;color:var(--soft)}
+</style>
+</head>
+<body>
+<header class="topbar" id="topbar"><div class="in">
+<div class="brand"><b>Writing &amp; Speaking Test · Lessons 1–14</b><span>Thanh English · Foundation A1 → A2</span></div>
+<label class="name">Họ và tên <input id="stuName" type="text" autocomplete="name" placeholder="Nhập tên của bạn"></label>
+</div></header>
+<nav class="tabs" aria-label="Phần thi"><div class="in" role="tablist">
+<button role="tab" aria-selected="true" data-tab="w1">Writing Task 1 <small>15 phút</small></button>
+<button role="tab" aria-selected="false" data-tab="w2">Writing Task 2 <small>25 phút</small></button>
+<button role="tab" aria-selected="false" data-tab="sp">Speaking <small>Part 1 · Part 3</small></button>
+</div></nav>
+
+<main>
+<!-- ============ WRITING TASK 1 ============ -->
+<section data-panel="w1">
+<div class="sechead"><h1>Writing Task 1</h1><span class="meta">Letter · about 15 minutes · 80–100 words</span></div>
+<p class="intro">Bấm <b>▶ Bắt đầu</b> để chạy đồng hồ, rồi viết vào ô bên phải. Bài viết <b>tự lưu trên máy này</b>; làm xong bấm <b>Tải .txt</b> hoặc <b>Sao chép</b> để gửi cho thầy.</p>
+<div class="wgrid">
+<div class="task"><span class="lbl">TASK 1</span>
+<p>Your English friend, Tom, is coming to stay with your family for three days next month.</p>
+<p>Write a letter to Tom. In your letter:</p>
+<ul>
+<li>describe your home and the room where he can sleep</li>
+<li>tell him about a normal day in your family</li>
+<li>say what you can do together in your free time</li>
+</ul>
+<p>Begin your letter: <span class="begin">Dear Tom,</span></p>
+<p class="limit">Write 80–100 words.</p>
+</div>
+<div class="write" data-write="w1" data-min="80" data-max="100" data-sec="900">
+<div class="tools"><span class="timer" role="timer">⏱ <span class="tv">15:00</span></span>
+<button class="btn primary" type="button" data-act="start">▶ Bắt đầu</button>
+<button class="btn" type="button" data-act="reset">Đặt lại giờ</button>
+<span class="wc" aria-live="polite">0 words</span></div>
+<textarea aria-label="Your letter to Tom" placeholder="Dear Tom,"></textarea>
+<div class="tools" style="margin:8px 0 0"><button class="btn" type="button" data-act="download">⬇ Tải .txt</button>
+<button class="btn" type="button" data-act="copy">📋 Sao chép</button><span class="saved"></span></div>
+</div>
+</div>
+</section>
+
+<!-- ============ WRITING TASK 2 ============ -->
+<section data-panel="w2" hidden>
+<div class="sechead"><h1>Writing Task 2</h1><span class="meta">Opinion essay · about 25 minutes · 150–180 words</span></div>
+<p class="intro">Bấm <b>▶ Bắt đầu</b> để chạy đồng hồ, rồi viết vào ô bên phải. Bài viết <b>tự lưu trên máy này</b>; làm xong bấm <b>Tải .txt</b> hoặc <b>Sao chép</b> để gửi cho thầy.</p>
+<div class="wgrid">
+<div class="task"><span class="lbl">TASK 2</span>
+<p>Some people think that children should help their parents with the housework, such as cooking and cleaning. Others think that children should spend their free time studying and playing.</p>
+<p><b>What is your opinion?</b></p>
+<p>Give reasons for your answer and include any relevant examples from your own knowledge or experience.</p>
+<p class="limit">Write 150–180 words.</p>
+</div>
+<div class="write" data-write="w2" data-min="150" data-max="180" data-sec="1500">
+<div class="tools"><span class="timer" role="timer">⏱ <span class="tv">25:00</span></span>
+<button class="btn primary" type="button" data-act="start">▶ Bắt đầu</button>
+<button class="btn" type="button" data-act="reset">Đặt lại giờ</button>
+<span class="wc" aria-live="polite">0 words</span></div>
+<textarea aria-label="Your opinion essay"></textarea>
+<div class="tools" style="margin:8px 0 0"><button class="btn" type="button" data-act="download">⬇ Tải .txt</button>
+<button class="btn" type="button" data-act="copy">📋 Sao chép</button><span class="saved"></span></div>
+</div>
+</div>
+</section>
+
+<!-- ============ SPEAKING ============ -->
+<section data-panel="sp" hidden>
+<div class="sechead"><h1>Speaking</h1><span class="meta">Part 1 · 5 questions &nbsp;·&nbsp; Part 3 · 5 questions</span></div>
+<p class="intro">Thầy hỏi từng câu (hoặc bấm <b>🔊</b> để nghe câu hỏi). Bấm nút giờ bên cạnh câu hỏi khi bắt đầu trả lời.</p>
+
+<div class="part">
+<h2>Part 1 · Questions about you</h2>
+<p class="how">Answer each question in <b>2–3 sentences</b>: the answer + a reason or a detail. About <b>30 seconds</b> for each answer.</p>
+<ol class="qs" data-sec="30">
+<li><span class="n">1</span><span class="t">Where is your hometown?</span><button class="say" type="button" data-say="Where is your hometown?" aria-label="Listen">🔊</button><button class="btn qt" type="button">⏱ 0:30</button></li>
+<li><span class="n">2</span><span class="t">How many people are there in your family?</span><button class="say" type="button" data-say="How many people are there in your family?" aria-label="Listen">🔊</button><button class="btn qt" type="button">⏱ 0:30</button></li>
+<li><span class="n">3</span><span class="t">What do you usually wear at the weekend?</span><button class="say" type="button" data-say="What do you usually wear at the weekend?" aria-label="Listen">🔊</button><button class="btn qt" type="button">⏱ 0:30</button></li>
+<li><span class="n">4</span><span class="t">What food do you really like?</span><button class="say" type="button" data-say="What food do you really like?" aria-label="Listen">🔊</button><button class="btn qt" type="button">⏱ 0:30</button></li>
+<li><span class="n">5</span><span class="t">What is your favourite subject? Why?</span><button class="say" type="button" data-say="What is your favourite subject? Why?" aria-label="Listen">🔊</button><button class="btn qt" type="button">⏱ 0:30</button></li>
+</ol>
+</div>
+
+<div class="part">
+<h2>Part 3 · Discussion</h2>
+<p class="how">Answer each question in <b>4–5 sentences</b>: your opinion + a reason + an example. Then add the other side (<i>However, …</i>). About <b>1 minute</b> for each answer.</p>
+<ol class="qs" data-sec="60">
+<li><span class="n">1</span><span class="t">Why do people like to visit other countries?</span><button class="say" type="button" data-say="Why do people like to visit other countries?" aria-label="Listen">🔊</button><button class="btn qt" type="button">⏱ 1:00</button></li>
+<li><span class="n">2</span><span class="t">Should all students wear a school uniform?</span><button class="say" type="button" data-say="Should all students wear a school uniform?" aria-label="Listen">🔊</button><button class="btn qt" type="button">⏱ 1:00</button></li>
+<li><span class="n">3</span><span class="t">Is a good salary more important than an interesting job?</span><button class="say" type="button" data-say="Is a good salary more important than an interesting job?" aria-label="Listen">🔊</button><button class="btn qt" type="button">⏱ 1:00</button></li>
+<li><span class="n">4</span><span class="t">Why is online shopping so popular?</span><button class="say" type="button" data-say="Why is online shopping so popular?" aria-label="Listen">🔊</button><button class="btn qt" type="button">⏱ 1:00</button></li>
+<li><span class="n">5</span><span class="t">How can technology help students learn?</span><button class="say" type="button" data-say="How can technology help students learn?" aria-label="Listen">🔊</button><button class="btn qt" type="button">⏱ 1:00</button></li>
+</ol>
+</div>
+</section>
+</main>
+<footer>Thanh English · Writing &amp; Speaking Test · Lessons 1–14 · Câu hỏi Speaking lấy từ bài Ôn tập Lesson 01–14.</footer>
+
+<script>
+"use strict";
+(function () {
+  var KEY = "ws-test-L01-L14";
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { store = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); return true; } catch (e) { return false; } }
+  function fmt(s) { var a = Math.abs(s); return (s < 0 ? "-" : "") + Math.floor(a / 60) + ":" + String(a % 60).padStart(2, "0"); }
+  function words(t) { var m = t.trim().match(/[A-Za-zÀ-ỹ0-9’']+/g); return m ? m.length : 0; }
+
+  // keep the tab bar right under the (wrapping) top bar
+  function topH() { document.documentElement.style.setProperty("--topH", document.getElementById("topbar").offsetHeight + "px"); }
+  addEventListener("resize", topH); topH();
+
+  // tabs
+  var tabs = [].slice.call(document.querySelectorAll("[data-tab]"));
+  tabs.forEach(function (b) {
+    b.addEventListener("click", function () {
+      tabs.forEach(function (x) { x.setAttribute("aria-selected", x === b ? "true" : "false"); });
+      [].forEach.call(document.querySelectorAll("[data-panel]"), function (p) { p.hidden = p.dataset.panel !== b.dataset.tab; });
+      scrollTo(0, 0);
+    });
+  });
+
+  // student name
+  var nameIn = document.getElementById("stuName");
+  nameIn.value = store.name || "";
+  nameIn.addEventListener("input", function () { store.name = nameIn.value; save(); });
+
+  // writing tasks: countdown timer, word count, autosave, download, copy
+  [].forEach.call(document.querySelectorAll("[data-write]"), function (box) {
+    var id = box.dataset.write, min = +box.dataset.min, max = +box.dataset.max, total = +box.dataset.sec;
+    var ta = box.querySelector("textarea"), wc = box.querySelector(".wc"), tv = box.querySelector(".tv"),
+        timer = box.querySelector(".timer"), startBtn = box.querySelector('[data-act="start"]'), savedEl = box.querySelector(".saved");
+    var st = store[id] || (store[id] = { text: "", left: total, running: false });
+    var tick = null;
+    ta.value = st.text || "";
+
+    function paintWords() {
+      var n = words(ta.value);
+      wc.textContent = n + " words (" + min + "–" + max + ")";
+      wc.className = "wc" + (n >= min && n <= max ? " ok" : n > 0 && n < min ? " low" : "");
+    }
+    function paintTime() {
+      tv.textContent = fmt(st.left);
+      timer.classList.toggle("over", st.left <= 0);
+      startBtn.textContent = st.running ? "⏸ Tạm dừng" : (st.left < total ? "▶ Tiếp tục" : "▶ Bắt đầu");
+    }
+    function run() {
+      clearInterval(tick);
+      if (!st.running) return;
+      tick = setInterval(function () { st.left -= 1; paintTime(); if (st.left % 5 === 0) save(); }, 1000);
+    }
+    startBtn.addEventListener("click", function () { st.running = !st.running; save(); paintTime(); run(); if (st.running) ta.focus(); });
+    box.querySelector('[data-act="reset"]').addEventListener("click", function () {
+      if (st.left !== total && !confirm("Đặt lại đồng hồ về " + fmt(total) + "? (Bài viết vẫn giữ nguyên.)")) return;
+      st.running = false; st.left = total; save(); paintTime(); run();
+    });
+    var t = null;
+    ta.addEventListener("input", function () {
+      st.text = ta.value; paintWords();
+      clearTimeout(t);
+      t = setTimeout(function () {
+        savedEl.textContent = save() ? "Đã lưu trên máy này lúc " + new Date().toLocaleTimeString("vi-VN") : "Không lưu được trên máy này. Hãy tải .txt để giữ bài.";
+      }, 400);
+    });
+    function fullText() {
+      var head = "Writing & Speaking Test · Lessons 1–14 · " + (id === "w1" ? "Writing Task 1" : "Writing Task 2") +
+        "\nHọ và tên: " + (nameIn.value || "") + "\nSố từ: " + words(ta.value) + "\nThời gian đã dùng: " + fmt(total - st.left) + "\n\n";
+      return head + ta.value;
+    }
+    box.querySelector('[data-act="download"]').addEventListener("click", function () {
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([fullText()], { type: "text/plain;charset=utf-8" }));
+      a.download = ((nameIn.value || "bai-viet").trim().replace(/\s+/g, "_")) + "_" + (id === "w1" ? "Task1" : "Task2") + ".txt";
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+    });
+    box.querySelector('[data-act="copy"]').addEventListener("click", function () {
+      var done = function () { savedEl.textContent = "Đã sao chép bài viết."; };
+      if (navigator.clipboard) navigator.clipboard.writeText(fullText()).then(done, function () { savedEl.textContent = "Không sao chép được, hãy dùng Tải .txt."; });
+      else { ta.select(); document.execCommand("copy"); done(); }
+    });
+    paintWords(); paintTime(); run();
+  });
+
+  // speaking: per-question answer timer
+  var active = null;
+  [].forEach.call(document.querySelectorAll(".qs"), function (list) {
+    var total = +list.dataset.sec;
+    [].forEach.call(list.querySelectorAll(".qt"), function (btn) {
+      var left = total, iv = null;
+      function paint() { btn.textContent = (iv ? "⏹ " : "⏱ ") + fmt(left); btn.classList.toggle("run", !!iv && left > 0); btn.classList.toggle("over", left <= 0); }
+      function stop() { clearInterval(iv); iv = null; paint(); }
+      btn.stop = stop;
+      btn.addEventListener("click", function () {
+        if (iv) { stop(); return; }
+        if (active && active !== btn) active.stop();
+        active = btn; left = total;
+        iv = setInterval(function () { left -= 1; paint(); }, 1000);
+        paint();
+      });
+    });
+  });
+
+  // read the question aloud (same voice settings as the review lesson)
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest(".say");
+    if (!b || !("speechSynthesis" in window)) return;
+    speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(b.dataset.say), v = speechSynthesis.getVoices();
+    var voice = v.find(function (x) { return /^en-GB/i.test(x.lang); }) || v.find(function (x) { return /^en/i.test(x.lang); });
+    if (voice) u.voice = voice;
+    u.lang = "en-GB"; u.rate = .88;
+    speechSynthesis.speak(u);
+  });
+  if ("speechSynthesis" in window) speechSynthesis.getVoices();
+})();
+</script>
+</body>
+</html>
