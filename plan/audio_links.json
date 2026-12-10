@@ -246,5 +246,21 @@
   "local": "audio/L15_p2.mp3",
   "voa_mp3": "https://voa-audio.voanews.eu/vle/2017/03/03/8511524b-9e6f-4e73-9fa1-cd3f6b32b495.mp3",
   "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-47-how-can-i-help/3737352.html"
+ },
+ {
+  "lesson": 16,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · Let’s Learn English, Lesson 9: Is It Cold?",
+  "local": "audio/L16_p1.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/04/01/fe67e651-87d0-4b62-9c68-749b2d3c2f21.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-9-is-it-cold/3261789.html"
+ },
+ {
+  "lesson": 16,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · Let’s Learn English Level 2, Lesson 11: The Big Snow",
+  "local": "audio/L16_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2017/11/21/0117495a-4165-48c3-8972-61491413ad7a.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-level-2-lesson-11-the-big-snow/4102755.html"
  }
 ]

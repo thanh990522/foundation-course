@@ -1,7 +1,7 @@
 // Admin page: sign in, then open/close lessons for every student.
-import { LESSONS, REVIEWS, LOCKABLE_IDS } from "./course.js?v=202612091457";
-import { configured, auth, firestore, isAdmin, withTimeout } from "./fb.js?v=202612091457";
-import { STATE_DOC, openSetFrom } from "./lesson-state.js?v=202612091457";
+import { LESSONS, REVIEWS, LOCKABLE_IDS } from "./course.js?v=202612101448";
+import { configured, auth, firestore, isAdmin, withTimeout } from "./fb.js?v=202612101448";
+import { STATE_DOC, openSetFrom } from "./lesson-state.js?v=202612101448";
 
 const $ = (id) => document.getElementById(id);
 const VIEWS = ["loading", "setup", "login", "denied", "app"];
@@ -147,7 +147,7 @@ async function startApp() {
     if (!saving) openNow = openSetFrom(data);
     paint();
     if (first || !saving) {
-      if (!data) setStatus("Chưa lưu lần nào: học sinh đang thấy mặc định là mở tất cả bài đã soạn.");
+      if (!data) setStatus("Chưa lưu lần nào: học sinh đang thấy mặc định là mở tất cả bài đã soạn, trừ bài nháp (ví dụ Lesson 16) — bài nháp chỉ mở khi thầy bật.");
       else if (first) setStatus(`Cập nhật lần cuối ${fmtTime(data.updatedAt)}${data.updatedBy ? " bởi " + data.updatedBy : ""}.`);
     }
     first = false;

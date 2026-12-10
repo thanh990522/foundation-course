@@ -139,11 +139,12 @@ export const LESSONS = [
  {
   "id": "16",
   "vi": "Thói quen và hôm nay",
-  "en": null,
+  "en": "Usually vs. Today",
   "gram": "Hiện tại đơn so với tiếp diễn; it",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson16_Usually_vs_Today.html",
+  "color": "#1f78b4",
+  "icon": "🌦️",
+  "draft": true
  },
  {
   "id": "17",
@@ -381,6 +382,9 @@ export const LESSONS = [
  }
 ];
 export const BUILT_IDS = LESSONS.filter((l) => l.href).map((l) => l.id);
+// Draft lessons: written but kept closed to students until the admin opens them
+// (also while settings/lessons has never been saved). Admins can still preview them.
+export const DRAFT_IDS = LESSONS.filter((l) => l.href && l.draft).map((l) => l.id);
 // Review lessons: shown after lesson `after`, not counted in the 42 sessions.
 export const REVIEWS = [
  {

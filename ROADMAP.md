@@ -53,7 +53,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 60–70 từ đối chiếu → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** So sánh 2 tình huống → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 15
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (10/12/2026) · `lessons/Lesson16_Usually_vs_Today.html` · **bài nháp: đóng với học sinh, chỉ admin xem được** (mở trong trang admin) · Listening: VOA LLE Lesson 9 + LLE Level 2 Lesson 11 · Reading P3: Hanoi, Ho Chi Minh City climate (Wikipedia, kiểm tra 10/12/2026)
 
 ### Lesson 17 · Thành phố và địa điểm
 
