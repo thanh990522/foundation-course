@@ -64,7 +64,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 60–70 từ → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi vị trí 4 nơi → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 16
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (11/12/2026) · `lessons/Lesson17_Around_Town.html` · **bài nháp: đóng với học sinh, chỉ admin xem được** (mở trong trang admin) · Listening: VOA LLE Lesson 6 + Lesson 30 · Reading P3: Ben Thanh Market, HCMC City Hall, Notre-Dame Cathedral, Saigon Central Post Office (Wikipedia, kiểm tra 11/12/2026)
 
 ### Lesson 18 · Đi lại và chỉ đường
 

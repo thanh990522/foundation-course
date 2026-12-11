@@ -149,11 +149,12 @@ export const LESSONS = [
  {
   "id": "17",
   "vi": "Thành phố và địa điểm",
-  "en": null,
+  "en": "Around Town",
   "gram": "Giới từ nơi chốn; a/an/the",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson17_Around_Town.html",
+  "color": "#2a7f62",
+  "icon": "🏙️",
+  "draft": true
  },
  {
   "id": "18",
