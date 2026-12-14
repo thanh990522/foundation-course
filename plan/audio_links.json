@@ -278,5 +278,83 @@
   "local": "audio/L17_p2.mp3",
   "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/09/27/a8dbb32b-ada5-4441-a2d1-340924241a4b.mp3",
   "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-30-rolling-river/3522798.html"
+ },
+ {
+  "lesson": 18,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · Lesson 10: Come Over to My Place",
+  "local": "audio/L18_p1.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/04/14/442a6a50-693e-411f-8cff-99e40d16614c.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-10/3285228.html"
+ },
+ {
+  "lesson": 18,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · Lesson 31: Take Me Out to the Ball Game",
+  "local": "audio/L18_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/10/06/81890cf1-5a16-4426-87db-fdb240c750cc.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-31-take-me-out-to-the-ball-game/3535235.html"
+ },
+ {
+  "lesson": 19,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · Lesson 27: I Can't Come In",
+  "local": "audio/L19_p1.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/08/30/4b0918a8-33b1-4b9d-8d88-f54d8a1be9ea.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-27-i-cant-come-in/3457316.html"
+ },
+ {
+  "lesson": 19,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · Lesson 43: Time for Plan B",
+  "local": "audio/L19_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2017/01/18/b97c84f3-f68d-4b35-bf71-9c369a107e82.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-43-time-for-plan-b/3666458.html"
+ },
+ {
+  "lesson": 20,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · Lesson 35: Let’s Make Dinner!",
+  "local": "audio/L20_p1.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/11/02/0c67a47c-b66d-4d36-85f5-41dca2d12bde.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-35-lets-make-dinner/3571922.html"
+ },
+ {
+  "lesson": 20,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · Lesson 36: I Can Fix This!",
+  "local": "audio/L20_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/11/14/65b768cd-1b20-4074-beb4-3279d8f8e715.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-36-i-can-fix-this/3568962.html"
+ },
+ {
+  "lesson": 21,
+  "part": "Part 1 · Q1–10",
+  "episode": "Thanh English · Checking a Reservation",
+  "local": "audio/L21_p1.mp3",
+  "source_type": "original_synthetic"
+ },
+ {
+  "lesson": 21,
+  "part": "Part 2 · Q11–17",
+  "episode": "Thanh English · Arriving and Asking for Help",
+  "local": "audio/L21_p2.mp3",
+  "source_type": "original_synthetic"
+ },
+ {
+  "lesson": 22,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · Lesson 29: A Long Time Ago",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/09/15/e7c6ba11-8320-4bcc-8fc5-27fa4e385e23.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-29-a-long-time-ago/3509519.html",
+  "source_type": "voa_stream"
+ },
+ {
+  "lesson": 22,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · Lesson 38: She's My Best Friend!",
+  "local": "audio/L22_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/12/01/7b357de6-9247-45fd-8e49-77197599f6d5.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-38-shes-my-best-friend/3591967.html"
  }
 ]

@@ -159,47 +159,52 @@ export const LESSONS = [
  {
   "id": "18",
   "vi": "Đi lại và chỉ đường",
-  "en": null,
+  "en": "Getting Around & Giving Directions",
   "gram": "to/in/at; across/along/through; How long does it take?",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson18_Getting_Around_and_Giving_Directions.html",
+  "color": "#2f6690",
+  "icon": "🚌",
+  "draft": true
  },
  {
   "id": "19",
   "vi": "Điện thoại và trực tuyến",
-  "en": null,
+  "en": "Phones & Online Life",
   "gram": "what/which/how; ôn câu hỏi và phủ định",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson19_Phones_and_Online_Life.html",
+  "color": "#5b3fa0",
+  "icon": "📱",
+  "draft": true
  },
  {
   "id": "20",
   "vi": "Việc nhà và động từ thường gặp",
-  "en": null,
+  "en": "Household Chores & Everyday Verbs",
   "gram": "do/make/have; tân ngữ cụm động từ",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson20_Household_Chores_and_Everyday_Verbs.html",
+  "color": "#4f7a5a",
+  "icon": "🧹",
+  "draft": true
  },
  {
   "id": "21",
   "vi": "Khách sạn và yêu cầu lịch sự",
-  "en": null,
+  "en": "Hotels & Polite Requests",
   "gram": "Do you know where…?; give/bring hai tân ngữ",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson21_Hotels_and_Polite_Requests.html",
+  "color": "#8c5a2b",
+  "icon": "🛎️",
+  "draft": true
  },
  {
   "id": "22",
   "vi": "Kỷ niệm và sự kiện cuộc đời",
-  "en": null,
+  "en": "Memories & Life Events",
   "gram": "was/were; was born",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson22_Memories_and_Life_Events.html",
+  "color": "#87633b",
+  "icon": "📷",
+  "draft": true
  },
  {
   "id": "23",

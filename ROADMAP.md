@@ -75,7 +75,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 60–70 từ chỉ đường → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Chỉ đường và hỏi thời gian → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 17
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson18_Getting_Around_and_Giving_Directions.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 10 + Lesson 31 · Reading P3: Transport for London · Tube maps and step-free guide
 
 ### Lesson 19 · Điện thoại và trực tuyến
 
@@ -86,7 +86,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 60–70 từ → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Phỏng vấn 5 thói quen → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 18
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson19_Phones_and_Online_Life.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 27 + Lesson 43 · Reading P3: Smithsonian Institution · Telephones Through Time
 
 ### Lesson 20 · Việc nhà và động từ thường gặp
 
@@ -97,7 +97,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 6–8 câu hướng dẫn → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Chia việc nhà → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 19
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson20_Household_Chores_and_Everyday_Verbs.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 35 + Lesson 36 · Reading P3: ENERGY STAR · Dishwashers
 
 ### Lesson 21 · Khách sạn và yêu cầu lịch sự
 
@@ -108,7 +108,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 60–70 từ hỏi phòng → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Đóng vai nhận phòng → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 20
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson21_Hotels_and_Polite_Requests.html` · **bài nháp: đóng với học sinh** · Listening: 2 hội thoại khách sạn do Thanh English biên soạn, giọng tổng hợp · Reading P3: U.S. National Park Service · Yellowstone lodging
 
 ### Lesson 22 · Kỷ niệm và sự kiện cuộc đời
 
@@ -119,7 +119,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 60–70 từ → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi về nơi sinh và kỷ niệm → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 21
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson22_Memories_and_Life_Events.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 29 (phát từ nguồn VOA) + Lesson 38 · Reading P3: U.S. National Park Service · Ellis Island Oral Histories
 
 ### Lesson 23 · Cuối tuần đã qua
 
