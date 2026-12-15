@@ -130,7 +130,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** Nhật ký 70 từ → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Kể theo 4 mốc → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 22
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson23_Last_Weekend.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 24 + Lesson 28 · Reading P3: Smithsonian’s National Zoo · Visit the Zoo
 
 ### Lesson 24 · Kỳ nghỉ và quá khứ
 
@@ -141,7 +141,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** Email 70–80 từ → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Phỏng vấn 5 câu → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 23
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson24_A_Holiday_to_Remember.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 22 + Lesson 45 · Reading P3: UNESCO World Heritage Centre · Hoi An Ancient Town
 
 ### Lesson 25 · Sự cố và diễn biến
 
@@ -152,7 +152,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 70–80 từ kể chuyện → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Kể theo 4 tranh → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 24
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson25_What_Was_Happening.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 42 + Lesson 25 · Reading P3: NOAA · Stellwagen Bank National Marine Sanctuary, Steamship Portland
 
 ### Lesson 26 · Ngày xưa và hiện nay
 
@@ -163,7 +163,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 70–80 từ đối chiếu → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** So sánh trước và nay → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 25
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson26_Then_and_Now.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 11 + Lesson 13 · Reading P3: English Heritage · History of Iron Bridge
 
 ### Lesson 27 · Trải nghiệm và giải trí
 
@@ -174,7 +174,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 70–80 từ → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Khảo sát Have you ever…? → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 26
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson27_Have_You_Ever_Tried_It.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 48 + Lesson 40 · Reading P3: Library of Congress · How to Nominate Films
 
 ### Lesson 28 · Tiến độ và thay đổi
 
@@ -185,7 +185,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 70–80 từ cập nhật → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi tiến độ và chia việc → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 27
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson28_Progress_and_Change.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 41 + Lesson 52 · Reading P3: NASA · Webb Telescope Mirror Deployment
 
 ### Lesson 29 · Thời gian học và làm việc
 

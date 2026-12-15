@@ -356,5 +356,101 @@
   "local": "audio/L22_p2.mp3",
   "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/12/01/7b357de6-9247-45fd-8e49-77197599f6d5.mp3",
   "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-38-shes-my-best-friend/3591967.html"
+ },
+ {
+  "lesson": 23,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · Lesson 24 · Yesterday Was Amazing!",
+  "local": "audio/L23_p1.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/07/29/7202578e-98dd-4e93-8a9b-166c72f520ea.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-24-yesterday-was-amazing/3439164.html"
+ },
+ {
+  "lesson": 23,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · Lesson 28 · I Passed It!",
+  "local": "audio/L23_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/09/08/a087a1f8-4939-4f40-8612-e99605e88caf.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-28-i-passed-it/3487865.html"
+ },
+ {
+  "lesson": 24,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · Lesson 22 · Next Summer...",
+  "local": "audio/L24_p1.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/07/25/2dc70acb-f8c2-4e93-9e8d-e3d37348d819.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-22/3397314.html"
+ },
+ {
+  "lesson": 24,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · Lesson 45 · This Land is Your Land",
+  "local": "audio/L24_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2017/02/07/1fb535dc-77e2-4e0e-930e-b50fab4e45cd.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lesson-45-this-land-is-your-land/3710209.html"
+ },
+ {
+  "lesson": 25,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · Lesson 42 · I Was Minding My Own Business",
+  "local": "audio/L25_p1.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2017/01/12/51393a0f-7412-4703-8f47-866cfd57955c.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-42-i-was-minding-my-own-business/3647264.html"
+ },
+ {
+  "lesson": 25,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · Lesson 25 · Watch Out!",
+  "local": "audio/L25_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/08/16/c98eed28-bb2e-4055-9d08-6f7834b85aa9.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-25-watch-out/3431138.html"
+ },
+ {
+  "lesson": 26,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · Lesson 11 · This Is My Neighborhood",
+  "local": "audio/L26_p1.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/04/20/de238e35-97b9-4c21-81e3-e3c26fbeccaa.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-11-this-is-my-neighborhood/3293986.html"
+ },
+ {
+  "lesson": 26,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · Lesson 13 · Happy Birthday, William Shakespeare!",
+  "local": "audio/L26_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/05/05/a7673055-e023-4593-9372-06d61ee8afd9.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-13-happy-birthday-william-shakespeare/3312239.html"
+ },
+ {
+  "lesson": 27,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · Lesson 48 · Have You Ever ...?",
+  "local": "audio/L27_p1.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2017/03/09/d11896f1-be6c-47bf-acbc-968ebda02e96.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-48-have-you-ever/3753664.html"
+ },
+ {
+  "lesson": 27,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · Lesson 40 · The Woods Are Alive",
+  "local": "audio/L27_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/12/29/b24ae633-80a3-46e9-afc8-5e2719ed1fa7.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-40-the-woods-are-alive/3630341.html"
+ },
+ {
+  "lesson": 28,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · Lesson 41 · Teamwork Works Best With a Team",
+  "local": "audio/L28_p1.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2017/01/05/64e9d749-33ff-4b41-934d-9f44e81cfea0.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-41-teamwork/3635015.html"
+ },
+ {
+  "lesson": 28,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · Lesson 52 · Taking Chances",
+  "local": "audio/L28_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2017/04/14/8259e341-9066-4896-af3d-f62d738d0948.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-52-taking-chances/3805454.html"
  }
 ]

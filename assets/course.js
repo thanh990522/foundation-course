@@ -209,56 +209,62 @@ export const LESSONS = [
  {
   "id": "23",
   "vi": "Cuối tuần đã qua",
-  "en": null,
+  "en": "Last Weekend",
   "gram": "Quá khứ đơn khẳng định; V2",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson23_Last_Weekend.html",
+  "color": "#206885",
+  "icon": "📚",
+  "draft": true
  },
  {
   "id": "24",
   "vi": "Kỳ nghỉ và quá khứ",
-  "en": null,
+  "en": "A Holiday to Remember",
   "gram": "did/did not; câu hỏi chủ ngữ Who",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson24_A_Holiday_to_Remember.html",
+  "color": "#876136",
+  "icon": "🧳",
+  "draft": true
  },
  {
   "id": "25",
   "vi": "Sự cố và diễn biến",
-  "en": null,
+  "en": "What Was Happening?",
   "gram": "Quá khứ tiếp diễn/đơn; when/while",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson25_What_Was_Happening.html",
+  "color": "#9c4a42",
+  "icon": "🚲",
+  "draft": true
  },
  {
   "id": "26",
   "vi": "Ngày xưa và hiện nay",
-  "en": null,
+  "en": "Then and Now",
   "gram": "used to; không dùng the với danh từ khái quát",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson26_Then_and_Now.html",
+  "color": "#447444",
+  "icon": "🌾",
+  "draft": true
  },
  {
   "id": "27",
   "vi": "Trải nghiệm và giải trí",
-  "en": null,
+  "en": "Have You Ever Tried It?",
   "gram": "Hiện tại hoàn thành; ever/never",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson27_Have_You_Ever_Tried_It.html",
+  "color": "#745298",
+  "icon": "🎬",
+  "draft": true
  },
  {
   "id": "28",
   "vi": "Tiến độ và thay đổi",
-  "en": null,
+  "en": "Progress and Change",
   "gram": "just/already/yet/still; get theo cụm",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson28_Progress_and_Change.html",
+  "color": "#296a72",
+  "icon": "📋",
+  "draft": true
  },
  {
   "id": "29",

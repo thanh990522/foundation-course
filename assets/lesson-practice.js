@@ -5,7 +5,9 @@ function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor
 function norm(s){return (s||"").toLowerCase().replace(/[’‘']/g,"'").replace(/[.!?]+$/,"").replace(/\s+/g," ").trim();}
 function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n;}
 
-const { vocab, matching, bank } = JSON.parse(document.getElementById("practice-data").textContent);
+// The access check may replace the page before this deferred script runs.
+const practiceData = document.getElementById("practice-data");
+const { vocab, matching, bank } = practiceData ? JSON.parse(practiceData.textContent) : {};
 const VOCAB_GROUPS = vocab;
 const MATCH_EX = window.MATCH_EX = matching;
 const BANK_EX = window.BANK_EX = bank;
@@ -343,6 +345,7 @@ document.addEventListener('click',e=>{
 
 /* ================= boot ================= */
 window.addEventListener('DOMContentLoaded',()=>{
+  if (!practiceData?.isConnected) return;
   Object.keys(VOCAB_GROUPS).forEach(sel=>VOCAB_GROUPS[sel].forEach(g=>buildVocabGroup(sel,g.title,g.words)));
   Object.keys(BANK_EX).forEach(id=>buildBank(id,BANK_EX[id]));
   Object.keys(MATCH_EX).forEach(id=>buildMatch(id,MATCH_EX[id]));
