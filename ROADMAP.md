@@ -2,7 +2,9 @@
 
 Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản upload mới nhất 29/10/2026). Dữ liệu đầy đủ (20 từ + nghĩa, bài đọc gốc, 20 bài tập/lesson) nằm trong `plan/syllabus_42.json`.
 
-## Khung chuẩn mỗi lesson (format mới nhất, như L01–L14)
+## Khung chuẩn mỗi lesson (format mới nhất, như L14–L28)
+
+> Số lượng chính xác từng phần, quy trình build và các lỗi cần tránh: xem **`CLAUDE.md`** (bắt buộc đọc trước khi soạn bài). Công cụ build/kiểm tra: `tools/lesson_builder/`.
 
 | Phần | Nội dung |
 |---|---|
@@ -29,7 +31,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 1. Lấy đúng 20 từ, V/G units, ngữ pháp, chủ đề đọc từ `plan/syllabus_42.json`.
 2. Chọn audio VOA Learning English khớp chủ đề/ngữ pháp → tải mp3 vào `audio/LNN_p1.mp3`, `LNN_p2.mp3`; kiểm tra HTTP 200 + nghe/transcribe để viết câu hỏi đúng.
 3. Nghiên cứu dữ kiện cho Reading Passage 3 (ghi nguồn ở dòng phụ đề).
-4. Build HTML, chạy test tự động (đáp án, test 20/20, đếm chữ, mobile, lỗi JS), rồi đẩy lên `lessons/` và cập nhật `index.html`.
+4. Viết `tools/lesson_builder/content_NN.py`, build bằng `tools/lesson_builder/run.sh NN`, chạy test tự động (đáp án, test 20/20, đếm chữ, mobile, lỗi JS), rồi đẩy lên `lessons/` và cập nhật `index.html`.
 
 ## Kế hoạch chi tiết từng lesson
 

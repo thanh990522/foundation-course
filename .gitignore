@@ -1,2 +1,6 @@
 # Firebase emulator logs
 *-debug.log
+
+# Lesson builder output (screenshots)
+tools/lesson_builder/out/
+__pycache__/

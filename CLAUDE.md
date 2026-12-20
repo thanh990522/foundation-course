@@ -1,0 +1,96 @@
+# CLAUDE.md · Quy tắc bắt buộc khi làm việc với repo FOUNDATION A1→A2
+
+Đây là "bộ nhớ" của dự án: quy tắc, template chuẩn và các lỗi đã gặp.
+Phải đọc và làm theo file này mỗi lần soạn, sửa hoặc cập nhật bài.
+Thầy yêu cầu (20/12/2026): "lần sau làm thì phải ghi nhớ". Mọi bài mới phải đúng template dưới đây ngay từ đầu, không để thầy phải nhắc lại.
+
+## 1. Quy tắc chung
+
+- **Trả lời thầy bằng tiếng Việt**, chi tiết, phân tích kỹ yêu cầu.
+- **Dữ liệu thật, không bịa:**
+  - Listening viết từ transcript VOA thật.
+  - Reading Passage 3 dùng dữ kiện thật, có ghi nguồn.
+  - Chưa kiểm chứng được điều gì thì nói rõ là chưa kiểm chứng.
+- **Push lên web:**
+  - Commit và push thẳng lên `main` (GitHub Pages build từ `main`).
+  - Rồi kiểm tra build bằng lệnh sau, phải ra `conclusion: success` đúng commit vừa push:
+    `gh api "repos/thanh990522/foundation-course/actions/runs?per_page=1" --jq '.workflow_runs[0] | {status, conclusion, head_sha}'`
+- **Giữ nguyên `README.md`** (một dòng).
+- **Tên bài không có chữ "IELTS".**
+- **Bài mới build xong luôn là bản nháp đóng với học sinh:**
+  - Đặt `"draft": true` trong mục của bài ở `assets/course.js` (gồm id, vi, en, gram, href, color, icon).
+  - Thầy mở bài trong `admin.html`. Firebase lưu trạng thái ở Firestore `settings/lessons` = `{open: {id: bool}}`; xem `ADMIN_SETUP.md`.
+  - Không tự mở bài và không bỏ `draft` nếu thầy chưa yêu cầu.
+- **Đổi JS/CSS dùng chung xong** phải chạy `python3 tools/bump_asset_version.py` để trình duyệt tải bản mới.
+- **Quản lý homework:** chưa làm, chờ thầy yêu cầu.
+
+## 2. Template chuẩn mỗi lesson (khung L14, áp dụng cho L14–L28 và mọi bài sau)
+
+- **Khung trang:**
+  - Toàn bộ CSS/JS và thanh tab lấy từ `lessons/Lesson14_Feelings_and_Responses.html`.
+  - Builder copy phần đầu (dòng 1–477) rồi sinh phần thân.
+  - Mỗi bài chỉ đổi màu `main`; các màu khác tự sinh.
+- **8 tab:** Start · Vocabulary · Grammar · Listening · Reading · Writing · Speaking · Test.
+
+| Tab | Bắt buộc |
+|---|---|
+| Start | 10 câu trắc nghiệm ôn **bài trước**, mỗi câu có giải thích (why) |
+| Vocabulary | **23 thẻ từ** trong **5 nhóm** theo nghĩa, mỗi thẻ một icon **khác nhau**; gồm đủ 10 từ core + 10 từ extension của syllabus và 3 từ thêm. Mỗi thẻ có IPA, nghĩa Việt, định nghĩa tiếng Anh dễ, câu ví dụ. **P1 Matching 10** (10 từ extension) · **P2 Spell it 10** (V1–V5 + 5 từ khác) · **P3 Word bank 10** (10 từ core) |
+| Grammar | 3 bảng lý thuyết (đáp án tô bằng `[[...]]`) + "Lỗi hay gặp" 6 dòng · luyện tập gp1 **8 MCQ** · gp1b **8 câu gõ** (có G1–G6 của syllabus) · gp2 **6 câu viết lại** · gp3 **6 câu sửa lỗi** |
+| Listening | **Audio VOA thật**, lưu ở `audio/LNN_p1.mp3`, `audio/LNN_p2.mp3` (24 kHz mono 40 kbps: `ffmpeg -ar 24000 -ac 1 -b:a 40k`). **Part 1: 1 ví dụ + 10 chỗ trống** (3 nhóm) · **Part 2: 7 câu A/B/C** · mỗi part có transcript, tô `<mark>` đúng chỗ có đáp án |
+| Reading | **P1** = bài đọc syllabus + đoạn viết tiếp, **215–270 từ**: 6 TFNG (R4 nằm trong đây) + 6 điền câu (R2, R3). **P2** = **274–309 từ**, đoạn A–E: 5 câu nối đoạn + tóm tắt 5 chỗ trống với word list A–H. **P3** = **380–420 từ**, dữ kiện thật có nguồn: 5 câu nối vế A–G + 4 MCQ |
+| Writing | Chỉ bảng outline 5 dòng (không role-play) · **Task 1 thư/email 80–100 từ** · **Task 2 opinion 150–180 từ** · đồng hồ, đếm chữ, ô feedback, bài mẫu đúng độ dài |
+| Speaking | **Part 1: 5 câu** · **Part 2: cue card** (3 gạch đầu dòng + "and explain …"), 4 dòng gợi ý và bài mẫu khoảng 140–170 từ · **Part 3: 3 câu**. Mỗi câu có 4 cụm `.wl` và câu mẫu |
+| Test | **20 câu**, gắn mã syllabus **V1–V5, G1–G6, T1, T2**; câu gõ chấp nhận các cách viết đúng (didn't / did not …) |
+
+- **Tổng mỗi bài:** **46 ô gõ + 50 câu trắc nghiệm**. Script kiểm tra phải ra đúng 46/46 và 50/50.
+- **Độ dài cho L29–L42** (gợi ý trong `ROADMAP.md`, thầy duyệt trước khi build): P3 420–480 từ, Task 1 100–120 từ, Task 2 180–220 từ.
+
+## 3. Quy trình build một bài (công cụ ở `tools/lesson_builder/`)
+
+1. **Đọc dữ liệu syllabus** của bài trong `plan/syllabus_42.json`:
+   - 20 từ (`vocab_core` + `vocab_extension`), ngữ pháp, chủ đề;
+   - bài đọc gốc (`reading_text`) và 20 bài tập (V1–V5, G1–G6, R1–R5, T1–T2, W, S).
+   - Với L18–L28 có thêm bản nháp cũ: `python3 tools/lesson_builder/show.py NN`.
+2. **Chọn audio VOA Learning English** khớp chủ đề và ngữ pháp:
+   - **Tra `plan/audio_links.json` để không dùng lại tập đã có ở bài khác.**
+   - Tải mp3 vào `audio/`, kiểm tra HTTP 200 và thời lượng.
+   - Lưu transcript vào `tools/lesson_builder/voa/NN_p1.txt`, `NN_p2.txt`: dòng 1 là URL trang, dòng 2 là URL mp3, sau đó là transcript. Có thể dùng `voa_fetch.py`.
+   - Ghi nguồn vào `plan/audio_links.json` (episode, local, voa_mp3, voa_page, note nếu cắt đoạn).
+3. **Nghiên cứu dữ kiện thật cho P3** và ghi nguồn ở dòng phụ đề `Passage 3 · adapted from …`.
+4. **Viết `tools/lesson_builder/content_NN.py`:**
+   - Theo đúng cấu trúc các file `content_18.py` … `content_28.py`.
+   - Các biến cần có: `LESSON, WARMUP, VOCAB, MATCH, SPELL, BANK, GRAMMAR, ERRORS, GP1, GP1B, GP2, GP3, LIS1, LIS1_SCRIPT, LIS2, LIS2_SCRIPT, P1_TITLE, P1, P1_TFNG, P1_SC, P2_TITLE, P2, P2_MATCH, P2_WORDS, P2_SUMMARY_TITLE, P2_SUMMARY, P2_SUMMARY_KEY, P3_TITLE, P3_SRC, P3, P3_ENDINGS, P3_STEMS, P3_MCQ, W1, W2, SP1, CUE, SP3, TEST`.
+   - Bài mới (từ L29) không có `drafts.json`, nên viết thẳng WARMUP, GP1, P3 và bài mẫu writing trong file.
+5. **Build và kiểm tra:** `tools/lesson_builder/run.sh NN`.
+   - Lệnh này ghi `lessons/LessonNN_*.html`, in số chữ P1/P2/P3/W1/W2/cue, kiểm tra từ vựng không trùng.
+   - Rồi chạy Playwright (`check.js`). Kết quả phải đủ cả các điều sau:
+     - `typed 46, typedBad []`, `mcq 50, mcqBad []`;
+     - `matchOk 10`, `bankOk 10`, `Score: 20 / 20`;
+     - `vocabCards 23`, 23 icon khác nhau;
+     - `dupIds []`, `mobile overflow []`, `non-CORS errors []`;
+     - audio có thời lượng thật.
+   - Lỗi CORS khi mở bằng `file://` là bình thường.
+   - Thiếu hoặc thừa chữ thì sửa nội dung rồi build lại.
+6. **Cập nhật repo:**
+   - Thêm hoặc sửa mục bài trong `assets/course.js` (`"draft": true`).
+   - Cập nhật dòng "Trạng thái" của bài trong `ROADMAP.md`.
+   - Chạy `bump_asset_version.py`, commit, push `main`, kiểm tra Pages build.
+7. **Báo cáo thầy bằng tiếng Việt:**
+   - đã làm gì, kết quả kiểm tra, nguồn (link VOA, nguồn P3);
+   - điều gì chưa kiểm chứng; tập VOA nào bị trùng (nếu có).
+
+## 4. Lỗi đã gặp, không được lặp lại
+
+- **L18–L28 từng bị soạn lệch template** (thiếu nhóm từ, số câu khác, layout khác) và phải dựng lại toàn bộ ngày 20/12/2026. Bài mới phải dùng builder ở trên, không tự viết HTML theo kiểu khác.
+- **Hàm `norm()` của trang giữ dấu phẩy.** Builder đã có `expand()` tự thêm biến thể có/không dấu phẩy. Vẫn cần liệt kê thêm các cách viết đúng bằng `|` (don't|do not, số "three|3").
+- **Đáp án mẫu của câu gõ** là lựa chọn đầu tiên trước dấu `|`, nên phải đặt cách viết chuẩn lên đầu.
+- **`script()` tìm các cụm cần tô (marks) theo thứ tự xuất hiện trong transcript.**
+  - Thứ tự câu hỏi phải theo thứ tự trong audio, nếu sai builder báo `mark not found`.
+  - Cụm đánh dấu phải khớp đúng ký tự của transcript (dấu nháy cong ’ hoặc thẳng ').
+- **Câu hỏi listening phải đối chiếu lại với transcript.** Không viết theo trí nhớ, không dùng đáp án hai từ khi đề yêu cầu một từ.
+- **Không dùng audio giọng tổng hợp khi có VOA thật** (L21 từng phải thay). Cần cắt đoạn thì ghi rõ giây bắt đầu và kết thúc trong `audio_links.json`.
+- **Đã có các tập VOA bị dùng lại giữa các bài** (L18↔L05/L13, L19↔L03, L20↔L09, L22↔L02, L26↔Progress Test L01–L14). Bài mới phải tránh.
+- **Lệnh mạng:**
+  - Wikipedia cần User-Agent mô tả rõ.
+  - Nhiều trang nguồn (TfL, Smithsonian, NPS…) có thể bị chặn trong phiên cloud. Khi đó nói rõ với thầy là chưa kiểm chứng lại được.
