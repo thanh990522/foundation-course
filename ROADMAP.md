@@ -75,7 +75,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 60–70 từ chỉ đường → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Chỉ đường và hỏi thời gian → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 17
-- **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson18_Getting_Around_and_Giving_Directions.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 10 + Lesson 31 · Reading P3: Transport for London · Tube maps and step-free guide
+- **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson18_Getting_Around_and_Giving_Directions.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 10 + Lesson 31 · Reading P3: Transport for London · Tube maps and step-free guide · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
 
 ### Lesson 19 · Điện thoại và trực tuyến
 
@@ -86,7 +86,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 60–70 từ → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Phỏng vấn 5 thói quen → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 18
-- **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson19_Phones_and_Online_Life.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 27 + Lesson 43 · Reading P3: Smithsonian Institution · Telephones Through Time
+- **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson19_Phones_and_Online_Life.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 27 + Lesson 43 · Reading P3: Smithsonian Institution · Telephones Through Time · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
 
 ### Lesson 20 · Việc nhà và động từ thường gặp
 
@@ -97,7 +97,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 6–8 câu hướng dẫn → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Chia việc nhà → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 19
-- **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson20_Household_Chores_and_Everyday_Verbs.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 35 + Lesson 36 · Reading P3: ENERGY STAR · Dishwashers
+- **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson20_Household_Chores_and_Everyday_Verbs.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 35 + Lesson 36 · Reading P3: ENERGY STAR · Dishwashers · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
 
 ### Lesson 21 · Khách sạn và yêu cầu lịch sự
 
@@ -108,7 +108,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 60–70 từ hỏi phòng → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Đóng vai nhận phòng → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 20
-- **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson21_Hotels_and_Polite_Requests.html` · **bài nháp: đóng với học sinh** · Listening: 2 hội thoại khách sạn do Thanh English biên soạn, giọng tổng hợp · Reading P3: U.S. National Park Service · Yellowstone lodging
+- **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson21_Hotels_and_Polite_Requests.html` · **bài nháp: đóng với học sinh** · Listening: VOA Everyday Grammar “Reservations and Rentals” + VOA “You Can Learn English for a Hotel Job” (cắt đoạn role-play lễ tân 286–485 s) · Reading P3: U.S. National Park Service · Yellowstone lodging · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
 
 ### Lesson 22 · Kỷ niệm và sự kiện cuộc đời
 
@@ -119,7 +119,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 60–70 từ → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi về nơi sinh và kỷ niệm → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 21
-- **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson22_Memories_and_Life_Events.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 29 (phát từ nguồn VOA) + Lesson 38 · Reading P3: U.S. National Park Service · Ellis Island Oral Histories
+- **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson22_Memories_and_Life_Events.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 29 + Lesson 38 · Reading P3: U.S. National Park Service · Ellis Island Oral Histories · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
 
 ### Lesson 23 · Cuối tuần đã qua
 
@@ -130,7 +130,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** Nhật ký 70 từ → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Kể theo 4 mốc → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 22
-- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson23_Last_Weekend.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 24 + Lesson 28 · Reading P3: Smithsonian’s National Zoo · Visit the Zoo
+- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson23_Last_Weekend.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 24 + Lesson 28 · Reading P3: Smithsonian’s National Zoo · Visit the Zoo · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
 
 ### Lesson 24 · Kỳ nghỉ và quá khứ
 
@@ -141,7 +141,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** Email 70–80 từ → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Phỏng vấn 5 câu → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 23
-- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson24_A_Holiday_to_Remember.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 22 + Lesson 45 · Reading P3: UNESCO World Heritage Centre · Hoi An Ancient Town
+- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson24_A_Holiday_to_Remember.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 22 + Lesson 45 · Reading P3: UNESCO World Heritage Centre · Hoi An Ancient Town · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
 
 ### Lesson 25 · Sự cố và diễn biến
 
@@ -152,7 +152,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 70–80 từ kể chuyện → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Kể theo 4 tranh → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 24
-- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson25_What_Was_Happening.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 42 + Lesson 25 · Reading P3: NOAA · Stellwagen Bank National Marine Sanctuary, Steamship Portland
+- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson25_What_Was_Happening.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 42 + Lesson 25 · Reading P3: NOAA · Stellwagen Bank National Marine Sanctuary, Steamship Portland · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
 
 ### Lesson 26 · Ngày xưa và hiện nay
 
@@ -163,7 +163,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 70–80 từ đối chiếu → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** So sánh trước và nay → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 25
-- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson26_Then_and_Now.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 11 + Lesson 13 · Reading P3: English Heritage · History of Iron Bridge
+- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson26_Then_and_Now.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 11 + Lesson 13 · Reading P3: English Heritage · History of Iron Bridge · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
 
 ### Lesson 27 · Trải nghiệm và giải trí
 
@@ -174,7 +174,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 70–80 từ → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Khảo sát Have you ever…? → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 26
-- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson27_Have_You_Ever_Tried_It.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 48 + Lesson 40 · Reading P3: Library of Congress · How to Nominate Films
+- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson27_Have_You_Ever_Tried_It.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 48 + Lesson 40 · Reading P3: Library of Congress · How to Nominate Films · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
 
 ### Lesson 28 · Tiến độ và thay đổi
 
@@ -185,7 +185,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 70–80 từ cập nhật → nâng thành Task 1 thư + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi tiến độ và chia việc → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 27
-- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson28_Progress_and_Change.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 41 + Lesson 52 · Reading P3: NASA · Webb Telescope Mirror Deployment
+- **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson28_Progress_and_Change.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 41 + Lesson 52 · Reading P3: NASA · Webb Telescope Mirror Deployment · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
 
 ### Lesson 29 · Thời gian học và làm việc
 

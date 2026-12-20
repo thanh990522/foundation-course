@@ -330,24 +330,27 @@
  {
   "lesson": 21,
   "part": "Part 1 · Q1–10",
-  "episode": "Thanh English · Checking a Reservation",
+  "episode": "VOA Learning English · Everyday Grammar: Reservations and Rentals",
   "local": "audio/L21_p1.mp3",
-  "source_type": "original_synthetic"
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2024/06/18/01000000-0aff-0242-5f18-08dc8f80a084.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/reservations-and-rentals/7660423.html"
  },
  {
   "lesson": 21,
   "part": "Part 2 · Q11–17",
-  "episode": "Thanh English · Arriving and Asking for Help",
+  "episode": "VOA Learning English · You Can Learn English for a Hotel Job (front-desk role-play)",
   "local": "audio/L21_p2.mp3",
-  "source_type": "original_synthetic"
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2019/06/11/33ff4d29-8896-4db5-8350-0a0f5c25d639.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/learn-english-for-a-job-in-hotels/4947339.html",
+  "note": "Trimmed to 286.2–484.9 s of the original episode (the role-play only)."
  },
  {
   "lesson": 22,
   "part": "Part 1 · Q1–10",
   "episode": "VOA Learning English · Lesson 29: A Long Time Ago",
+  "local": "audio/L22_p1.mp3",
   "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/09/15/e7c6ba11-8320-4bcc-8fc5-27fa4e385e23.mp3",
-  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-29-a-long-time-ago/3509519.html",
-  "source_type": "voa_stream"
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-29-a-long-time-ago/3509519.html"
  },
  {
   "lesson": 22,
