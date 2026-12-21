@@ -13,8 +13,8 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 | Grammar | Bảng lý thuyết + “Lỗi hay gặp” · luyện tập · sửa lỗi sai |
 | Listening | Audio VOA thật (lưu trong `audio/`, phát trực tiếp) · Part 1 notes completion · Part 2 MCQ · script tô đáp án |
 | Reading | 3 passage tăng dần độ khó, mỗi passage 2 dạng câu IELTS; Passage 3 có dữ kiện thật, đã kiểm chứng nguồn |
-| Writing | Chỉ bảng outline · Task 1 thư · Task 2 opinion · đồng hồ, đếm chữ, ô feedback, bài mẫu |
-| Speaking | Part 1 · Part 2 (cue card) · Part 3 — không role-play |
+| Writing | Chỉ bảng outline (mỗi dòng có 🔑 Keywords) · Task 1 letter (Dear …) · Task 2 opinion theo đề IELTS · đồng hồ, đếm chữ, ô feedback, bài mẫu đúng format IELTS |
+| Speaking | Part 1 · Part 2 (cue card “Describe …”) · Part 3 — không role-play, không dùng tranh / bảng vẽ |
 | Test | 20 câu |
 
 Độ dài đề xuất (theo dải reading của syllabus: 119–131 → 150–159 → 182–193 từ):
@@ -42,7 +42,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **20 từ:** wear, sit, stand, read, cook, wash clothes, clean, talk, watch TV, listen · carry (mang), hold (cầm), wait (chờ), smile (mỉm cười), laugh (cười), run (chạy), draw (vẽ), write (viết), prepare (chuẩn bị), at the moment (ngay lúc này)
 - **Đọc (syllabus):** Sáng chủ nhật — 154 từ; xem Reading_42
 - **Sản phẩm viết (syllabus):** 60 từ mô tả hoạt động → nâng thành Task 1 thư + Task 2 opinion
-- **Sản phẩm nói (syllabus):** Hỏi đáp theo tranh → lồng vào Speaking Part 1–3
+- **Sản phẩm nói (syllabus):** Hỏi đáp theo tranh → chuyển thành câu hỏi Speaking Part 1–3 (không dùng tranh)
 - **Warm-up:** ôn Lesson 14
 - **Trạng thái:** ✅ đã build (09/12/2026) · `lessons/Lesson15_Whats_Happening_Now.html` · Listening: VOA LLE Lesson 7 + Lesson 47 · Reading P3: ISS (Wikipedia, kiểm tra 09/12/2026)
 
@@ -152,7 +152,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **20 từ:** thief, steal, police, prison, guilty, break, repair, noise, accident, lose · witness (nhân chứng), report (báo cáo), emergency (tình huống khẩn cấp), injured (bị thương), ambulance (xe cứu thương), cross the road (băng qua đường), slip (trượt chân), fall down (ngã), happen (xảy ra), immediately (ngay lập tức)
 - **Đọc (syllabus):** Sự cố trên đường — 151 từ; xem Reading_42
 - **Sản phẩm viết (syllabus):** 70–80 từ kể chuyện → nâng thành Task 1 thư + Task 2 opinion
-- **Sản phẩm nói (syllabus):** Kể theo 4 tranh → lồng vào Speaking Part 1–3
+- **Sản phẩm nói (syllabus):** Kể theo 4 tranh → chuyển thành cue card “Describe …” (không dùng tranh)
 - **Warm-up:** ôn Lesson 24
 - **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson25_What_Was_Happening.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 42 + Lesson 25 · Reading P3: NOAA · Stellwagen Bank National Marine Sanctuary, Steamship Portland · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
 

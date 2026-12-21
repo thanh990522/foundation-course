@@ -12,6 +12,23 @@ print('P1',sum(wc(p) for p in C.P1),'P2',sum(wc(p[1]) for p in C.P2),'P3',sum(wc
  '| W1',sum(wc(p) for p in C.W1['model']),'W2',sum(wc(p) for p in C.W2['model']),'| cue',wc(C.CUE['model']),'| scripts',len(C.LIS1_SCRIPT),len(C.LIS2_SCRIPT))
 words=[w[0] for g in C.VOCAB for w in g[1]]; assert len(set(words))==len(words),'dup vocab'
 assert all(w in words for w in C.MATCH['left']), 'match word not in vocab'
+# IELTS format of Writing / Speaking models (CLAUDE.md §2b)
+n=int(sys.argv[1]); lo1,hi1,lo2,hi2=(100,120,180,220) if n>=29 else (80,100,150,180); iel=[]
+w1=sum(wc(p) for p in C.W1['model']); w2=sum(wc(p) for p in C.W2['model'])
+if not lo1<=w1<=hi1: iel.append(f'W1 {w1} words')
+if not lo2<=w2<=hi2: iel.append(f'W2 {w2} words')
+if len(C.W1['model'])!=7 or not C.W1['model'][0].startswith('Dear ') or '<br>' not in C.W1['model'][-1]: iel.append('W1 = Dear … / opening / P1 / P2 / P3 / closing sentence / sign-off<br>name')
+if 'letter' not in C.W1['task'] or 'email' in C.W1['task'].lower(): iel.append('W1 task must say "letter" (not email)')
+if len(C.W2['model'])!=5 or not C.W2['model'][-1].startswith('In conclusion'): iel.append('W2 = intro / body 1 / body 2 / other view / "In conclusion" paragraph')
+if 'Give reasons for your answer and include any relevant examples from your own knowledge or experience.' not in C.W2['task']: iel.append('W2 task needs the IELTS sentence "Give reasons for your answer …"')
+if any(len(r)<4 or not r[3] for r in C.W1['outline']+C.W2['outline']): iel.append('every outline row needs keywords (4th item)')
+sp1=[wc(x[4]) for x in C.SP1]; sp3=[wc(x[4]) for x in C.SP3]; cue=wc(C.CUE['model'])
+if min(sp1)<20: iel.append(f'SP1 samples need 20+ words {sp1}')
+if not C.CUE['card'].startswith('Describe') or not C.CUE['explain'].startswith('and explain') or len(C.CUE['points'])!=3: iel.append('cue card = "Describe …" + 3 points + "and explain …"')
+if not 140<=cue<=180: iel.append(f'cue model {cue} words (140–170)')
+if min(sp3)<38 or max(sp3)>65: iel.append(f'SP3 samples 38–65 words {sp3}')
+if getattr(C,'PICTURE',None) or getattr(C,'PIC_QA',None): iel.append('no picture tasks in Speaking')
+print('IELTS check:', 'OK' if not iel else 'FIX ' + ' | '.join(iel))
 PY
 f=$(ls "$REPO"/lessons/Lesson$1_*.html)
 node check.js "$f" out/l$1 2>&1 | python3 -c "

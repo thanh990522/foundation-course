@@ -274,8 +274,13 @@ pb = card("r3b15", "Questions 28–31", "Multiple choice") + ibox("QUESTIONS 28�
 out.append(qt(["Questions 23–27", "Questions 28–31"], [pa, pb]) + "</div></div></section>")
 
 # ================= WRITING =================
+def kw(words):
+    """Keyword chips under "What to write" (IELTS phrases + lesson words)."""
+    return ('<div class="kw"><span class="kw-h">🔑 Keywords</span>' + "".join(f"<span>{w}</span>" for w in words) + "</div>") if words else ""
+
+
 def writing(sid, W, wid, kind, on):
-    rows = "".join(f"<tr><td><b>{p}</b></td><td>{w}</td><td>{a}</td></tr>" for p, w, a in W["outline"])
+    rows = "".join(f"<tr><td><b>{r[0]}</b></td><td>{r[1]}{kw(r[3] if len(r) > 3 else [])}</td><td>{r[2]}</td></tr>" for r in W["outline"])
     mins = W["secs"] // 60
     model = "".join(f"<p>{p}</p>" for p in W["model"])
     return (sub(sid, "Writing", W["sub"], on) + f'<article class="card"><p class="strand">Writing {kind} · about {mins} minutes</p><h3>{W["h"]}</h3>'
@@ -305,17 +310,10 @@ def wl(n, q, vn, frame, chips, sample):
             f'<div class="line-model" hidden><span class="tag">SAMPLE</span>{E(sample)} <button class="sound" type="button" data-say="{E(sample)}">▶ Listen</button></div></div>')
 
 
-PIC = getattr(C, "PICTURE", None)
-out.append(panel("p-speaking", "Speaking", ("Picture Q&amp;A · " if PIC else "") + "Part 1 · Part 2 · Part 3"))
+# Speaking has no picture / drawing activities (teacher 21/12/2026): Part 1 · Part 2 cue card · Part 3 only.
+out.append(panel("p-speaking", "Speaking", "Part 1 · Part 2 · Part 3"))
 out.append(subtabs("speaking", [("sp1", L["sp1_label"]), ("sp2", "Part 2 · cue card"), ("sp3", "Part 3 · discussion")]))
-out.append(sub("sp1", "Speaking", ("Picture Q&amp;A + " if PIC else "") + "Part 1 · Questions about you", True))
-zones = ""
-for zi, (zh, items) in enumerate(PIC["zones"] if PIC else []):
-    its = "".join(f'<div class="item"><span aria-hidden="true">{em}</span>{E(nm)}<small>{E(v)}</small></div>' for em, nm, v in items)
-    zones += f'<div class="zone {"ab"[zi]}"><h5>{E(zh)}</h5><div class="items">{its}</div></div>'
-if PIC: out.append('<article class="card"><p class="strand">Warm-up · picture Q&amp;A (' + PIC['code'] + ') · work in pairs, then swap roles</p><h3>Look at the picture. What are they doing?</h3>'
-           + ibox("TASK", "Look at the picture. The small word under each person is the action. Ask and answer with a partner: <b>What is … doing?</b> · <b>Is … -ing?</b> Use at least 3 words from this lesson.")
-           + f'<div class="scene">{zones}</div>' + "".join(wl(i + 1, q, "· hỏi đáp theo tranh", fr, ch, s) for i, (q, fr, ch, s) in enumerate(C.PIC_QA)) + "</article>")
+out.append(sub("sp1", "Speaking", "Part 1 · Questions about you", True))
 out.append('<article class="card"><p class="strand">Speaking Part 1 · 4–5 minutes</p><h3>' + L['sp1_h3'] + '</h3>'
            + ibox("TASK", "Answer the questions about yourself. Give <b>2–3 sentences</b> for each answer.")
            + "".join(wl(i + 1, q, vn, fr, ch, s) for i, (q, vn, fr, ch, s) in enumerate(C.SP1)) + "</article></div>")
@@ -328,7 +326,7 @@ out.append(sub("sp2", "Speaking", "Part 2 · Long turn") + f'<article class="car
            + '<h3 class="sec">Talk now</h3><p><span class="timer" data-secs="60">⏱ <span>prepare</span><output>1:00</output><button type="button" data-start>▶ Start</button><button type="button" data-stop>Reset</button></span> '
            '<span class="timer" data-secs="120">⏱ <span>talk</span><output>2:00</output><button type="button" data-start>▶ Start</button><button type="button" data-stop>Reset</button></span></p>'
            '<div class="fbbox"><textarea class="notes" id="sp2-fb" aria-label="Feedback" placeholder="Feedback: one strong sentence ✔ · one to improve ✎ · one new word ➕"></textarea></div>'
-           f'<details class="model"><summary>💬 Bài nói mẫu (khoảng 1 phút)</summary><div class="answer"><p>{E(cu["model"])}</p><button class="sound" type="button" data-say="{E(cu["model"])}">▶ Listen</button></div></details></article></div>')
+           f'<details class="model"><summary>💬 Bài nói mẫu (khoảng 1–2 phút)</summary><div class="answer"><p>{E(cu["model"])}</p><button class="sound" type="button" data-say="{E(cu["model"])}">▶ Listen</button></div></details></article></div>')
 out.append(sub("sp3", "Speaking", "Part 3 · Discussion") + '<article class="card"><p class="strand">Speaking Part 3 · 4–5 minutes</p><h3>Part 3 · Discussion</h3>'
            + ibox("TASK", "Answer the questions. Give your opinion, a reason and an example.")
            + "".join(wl(i + 1, q, vn, fr, ch, s) for i, (q, vn, fr, ch, s) in enumerate(C.SP3)) + "</article></div></div></section>")
