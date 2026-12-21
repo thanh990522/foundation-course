@@ -4,6 +4,7 @@ Listening: VOA LLE Lesson 42 + Lesson 25 transcripts (voa/25_p1.txt, 25_p2.txt).
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
+from chart import task_text  # Writing Task 1 prompt (IELTS Academic, basic level)
 
 N = 25
 LESSON = dict(
@@ -275,28 +276,26 @@ P3_MCQ = [
 
 # ---------------- writing ----------------
 W1 = dict(
-    sub='Task 1 · Letter to the magazine editor (80–100 words)', h='Task 1 · What I saw at the concert',
-    task='Your school magazine is collecting eyewitness accounts.<br>Write a letter to the editor about a small incident at a school event. In your letter:<ul><li>describe where you were and what was happening (<b>was / were + V-ing</b>)</li><li>say what happened suddenly (<b>when / while</b>)</li><li>explain how it ended</li></ul>Begin your letter <b>Dear Editor,</b><br><i>Write 80–100 words.</i>',
+    sub='Task 1 · What were they doing at 8 p.m.? (80–100 words)', h='Task 1 · At eight o’clock last night',
+    task=task_text('The bar chart below shows what the 30 students in Class 9A were doing at 8 p.m. last night.'),
+    chart=dict(kind='bar', title='What the 30 students in Class 9A were doing at 8 p.m. last night', unit='Number of students', what='students',
+               cat_head='Activity', cats=['Doing homework', 'Watching TV', 'Playing games', 'Chatting online', 'Having dinner'],
+               series=[('Students', [11, 8, 5, 4, 2])], max=12, step=2),
     outline=[
-        ('Opening', 'Say why you are writing.', 'Which event am I writing about?',
-         ['Dear Editor,', 'I am writing about …', 'at Friday’s school concert']),
-        ('Paragraph 1<br>Where I was', 'Say where you were and what people were doing (<b>was / were + V-ing</b>).', 'Where was I standing? What were others doing?',
-         ['I was standing beside …', 'when I heard …', 'Two students were …ing']),
-        ('Paragraph 2<br>What happened', 'Say what happened suddenly (<b>when / while</b>).', 'What fell? What did I see?',
-         ['Suddenly, …', 'fell off / rolled across', 'One cup came out under …']),
-        ('Paragraph 3<br>How it ended', 'Explain how the incident ended.', 'Who helped? When did the concert start?',
-         ['Our teacher checked …', 'While we were waiting, …', 'started five minutes later']),
-        ('Closing', 'End politely (<b>Yours faithfully</b>) and write your full name.', 'How do I end a formal letter?',
-         ['I hope this helps with your story.', 'Yours faithfully,', 'your full name']),
+        ('Introduction', 'One sentence: what does the chart show? Use the past continuous (<b>were doing</b>).', 'What does the chart show? When?',
+         ['The bar chart shows what … were doing at …']),
+        ('Overview', 'Start with <b>Overall, …</b> Say the most and the least common activity. No numbers here.', 'What is the main point?',
+         ['Overall, doing homework was the most common activity', '… was the least common']),
+        ('Details 1<br>Top activities', 'Give the numbers for the top three activities. Use <b>was / were + V-ing</b>.', 'What were most students doing?',
+         ['Eleven students were doing their homework', 'eight students were watching TV', 'Five students were playing games.']),
+        ('Details 2<br>Other activities', 'Give the other numbers and finish with one comment.', 'What were the other students doing?',
+         ['Four students were chatting online', 'only two students were still having dinner', 'most of the students were using a screen']),
     ],
     model=[
-        'Dear Editor,',
-        'I am writing about the small accident at Friday’s school concert.',
-        'I was standing beside the stage when I heard a crash. Two students were moving a table behind the curtain.',
-        'Suddenly, a metal box fell off the table, and several cups rolled across the floor. One cup came out under the curtain and stopped beside my chair.',
-        'Our teacher checked that everyone was fine. While we were waiting, the students collected the other cups. The concert started five minutes later.',
-        'I hope this helps with your story.',
-        'Yours faithfully,<br>Tran Son',
+        'The bar chart shows what the 30 students in Class 9A were doing at eight o’clock last night.',
+        'Overall, doing homework was the most common activity, and having dinner was the least common.',
+        'Eleven students were doing their homework at that time, and eight students were watching TV. Five students were playing games.',
+        'Four students were chatting online, and only two students were still having dinner at eight o’clock. So, most of the students were using a screen at that time.',
     ], secs=900, mn=80, mx=100,
 )
 W2 = dict(

@@ -4,6 +4,7 @@ Listening: VOA LLE Lesson 41 + Lesson 52 transcripts (voa/28_p1.txt, 28_p2.txt).
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
+from chart import task_text  # Writing Task 1 prompt (IELTS Academic, basic level)
 
 N = 28
 LESSON = dict(
@@ -275,28 +276,26 @@ P3_MCQ = [
 
 # ---------------- writing ----------------
 W1 = dict(
-    sub='Task 1 · Progress update letter (80–100 words)', h='Task 1 · Our exhibition: where are we now?',
-    task='Your classmate, Ben, was absent this week.<br>Write a letter to Ben with an update on your class exhibition. In your letter:<ul><li>mention two tasks you have <b>already / just</b> finished</li><li>describe a problem that is still there</li><li>ask Ben to do one job before the deadline and ask a question with <b>yet</b></li></ul>Begin your letter <b>Dear Ben,</b><br><i>Write 80–100 words.</i>',
+    sub='Task 1 · Finishing an online course (80–100 words)', h='Task 1 · Who has finished the course?',
+    task=task_text('The line graph below shows how many students in Class A and Class B have finished an online English course at the end of each week. There are 30 students in each class.'),
+    chart=dict(kind='line', title='Students who have finished an online English course: Class A and Class B', unit='Number of students (30 in each class), at the end of each week',
+               what='students', cat_head='Week', cats=['Week 1', 'Week 2', 'Week 3', 'Week 4', 'Week 5', 'Week 6'],
+               series=[('Class A', [5, 10, 20, 25, 30, 30]), ('Class B', [0, 5, 5, 10, 15, 20])], max=30, step=5),
     outline=[
-        ('Opening', 'Say why you are writing and give the deadline.', 'Why am I writing? When is the deadline?',
-         ['Dear Ben,', 'I am writing to give you an update on …', 'The deadline is …']),
-        ('Paragraph 1<br>Finished tasks', 'Mention two tasks you have <b>already / just</b> finished.', 'What is done?',
-         ['We have already finished …', '… has just printed …']),
-        ('Paragraph 2<br>A problem', 'Describe a problem that is still there.', 'What haven’t we done yet? Why?',
-         ['However, we still haven’t …', 'because we need …']),
-        ('Paragraph 3<br>Ben’s job', 'Ask Ben to do one job before the deadline and ask a question with <b>yet</b>.', 'What can Ben do? By when?',
-         ['Could you … by Thursday morning?', 'I can print … at lunchtime', 'Have you … yet?']),
-        ('Closing', 'Thank him and sign your name.', 'How do I end a letter to a classmate?',
-         ['Thanks for your help.', 'Best wishes,', 'your first name']),
+        ('Introduction', 'One sentence: what does the line graph show? Use the present perfect (<b>have finished</b>).', 'What does the graph show? Which two classes?',
+         ['The line graph shows how many students in … have finished …', 'week by week']),
+        ('Overview', 'Start with <b>Overall, …</b> Say the main trend and the main difference. No numbers here.', 'What is the main point?',
+         ['Overall, the numbers in both classes have gone up', 'but only Class A has already finished …']),
+        ('Details 1<br>Class A', 'Give the numbers for Class A. Use <b>already</b>.', 'When did Class A finish?',
+         ['In Class A, the number went up quickly from … to …', 'so all 30 students have already finished']),
+        ('Details 2<br>Class B', 'Give the numbers for Class B. Use <b>still</b> and <b>yet</b>.', 'How many students have not finished yet?',
+         ['In Class B, nobody finished in Week 1', 'the number stayed at five …', '… still have not finished / have not finished yet']),
     ],
     model=[
-        'Dear Ben,',
-        'I am writing to give you an update on our class exhibition. The deadline is Friday afternoon.',
-        'We have already finished the main poster, and Lan has just printed the photos.',
-        'However, we still haven’t put the photos on the board, because we need short labels.',
-        'Could you write a sentence for each photo and send the file by Thursday morning? I can print the labels at lunchtime. Have you checked the names in the group photo yet?',
-        'Thanks for your help.',
-        'Best wishes,<br>Mai',
+        'The line graph shows how many students in Class A and Class B have finished an online English course, week by week.',
+        'Overall, the numbers in both classes have gone up, but only Class A has already finished the course.',
+        'In Class A, the number went up quickly from five in Week 1 to 30 in Week 5, so all 30 students have already finished.',
+        'In Class B, nobody finished in Week 1, and the number stayed at five in Weeks 2 and 3. Now, 20 students have finished, but ten students still have not finished the course.',
     ], secs=900, mn=80, mx=100,
 )
 W2 = dict(

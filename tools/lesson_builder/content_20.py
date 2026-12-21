@@ -4,6 +4,7 @@ Listening: VOA LLE Lesson 35 + Lesson 36 transcripts (voa/20_p1.txt, 20_p2.txt).
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
+from chart import task_text  # Writing Task 1 prompt (IELTS Academic, basic level)
 
 N = 20
 LESSON = dict(
@@ -281,28 +282,26 @@ P3_MCQ = [
 
 # ---------------- writing ----------------
 W1 = dict(
-    sub='Task 1 · Instructions for a friend (80–100 words)', h='Task 1 · Can you look after my flat?',
-    task='Your friend, Jo, is staying in your flat this weekend while you are away.<br>Write a letter to Jo. In your letter:<ul><li>explain three household jobs</li><li>say in which order to do them (<b>Before …, After …, Finally …</b>)</li><li>tell Jo where to find things</li></ul>Use <b>do / make / have</b> and at least one phrasal verb with <b>it / them</b> (e.g. <i>put them away</i>).<br>Begin your letter <b>Dear Jo,</b><br><i>Write 80–100 words.</i>',
+    sub='Task 1 · Housework that students do (80–100 words)', h='Task 1 · Which chores do they do?',
+    task=task_text('The bar chart below shows the household chores that 30 students do at home. The students could choose more than one answer.'),
+    chart=dict(kind='bar', title='Household chores that 30 students do at home', unit='Number of students (one student can choose more than one chore)',
+               what='students', cat_head='Chore', cats=['Make the bed', 'Wash the dishes', 'Take out the rubbish', 'Sweep the floor', 'Do the washing'],
+               series=[('Students', [22, 18, 15, 9, 6])], max=25, step=5),
     outline=[
-        ('Opening', 'Thank Jo for looking after the flat.', 'Why am I writing?',
-         ['Dear Jo,', 'Thank you for looking after …', 'this weekend']),
-        ('Paragraph 1<br>Jobs 1–2', 'Explain two jobs in order. Say where things are.', 'What first? Where is the broom / the cupboard?',
-         ['Before you …, please …', 'After dinner, …', 'wash the dishes and put them away', 'The … is behind / above …']),
-        ('Paragraph 2<br>Job 3', 'Explain the third job and when to do it.', 'Which day? Which bin?',
-         ['On Sunday evening, could you …?', 'take out the rubbish', 'the green bin outside …']),
-        ('Paragraph 3<br>Last step &amp; help', 'Add one last instruction and offer help.', 'Turn the lights off … · Send me a message if …',
-         ['Finally, please …', 'turn the lights off', 'If you cannot find something, …']),
-        ('Closing', 'Wish Jo a nice weekend and sign your name.', 'How do I end a friendly letter?',
-         ['Make yourself at home', 'have a nice weekend', 'Best wishes,']),
+        ('Introduction', 'One or two sentences: what does the chart show? Say that students could choose more than one answer.', 'What does the chart show? Who answered?',
+         ['The bar chart shows which household chores …', 'The students could choose more than one answer.']),
+        ('Overview', 'Start with <b>Overall, …</b> Say the most common and the least common chore. No numbers here.', 'What is the main point?',
+         ['Overall, making the bed is the most common chore', '… is the least common']),
+        ('Details 1<br>Common chores', 'Give the numbers for the top three chores. Use <b>make / do / wash</b> correctly.', 'How many students make their bed?',
+         ['Twenty-two of the 30 students make their bed', 'eighteen students wash the dishes', 'Half of the class takes out the rubbish.']),
+        ('Details 2<br>Less common chores', 'Give the other numbers and finish with one comment.', 'Which chores do only a few students do?',
+         ['Only nine students sweep the floor', 'just six students do the washing', 'so … is not a common chore']),
     ],
     model=[
-        'Dear Jo,',
-        'Thank you for looking after the flat this weekend.',
-        'Before you mop the kitchen, please sweep the floor. The broom is behind the door. After dinner, wash the dishes and put them away. The plates go in the cupboard above the sink.',
-        'On Sunday evening, could you take out the rubbish? Use the green bin outside the back door.',
-        'Finally, please turn the lights off when you leave. If you cannot find something, send me a message and I will help.',
-        'Make yourself at home and have a nice weekend!',
-        'Best wishes,<br>Mia',
+        'The bar chart shows which household chores 30 students do at home. The students could choose more than one answer.',
+        'Overall, making the bed is the most common chore, and doing the washing is the least common.',
+        'Twenty-two of the 30 students make their bed, and eighteen students wash the dishes. Half of the class takes out the rubbish.',
+        'Only nine students sweep the floor, and just six students do the washing for their families. So, the washing is not a common chore for these students.',
     ], secs=900, mn=80, mx=100,
 )
 W2 = dict(

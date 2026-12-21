@@ -39,19 +39,26 @@ Thầy yêu cầu (20/12/2026): "lần sau làm thì phải ghi nhớ". Mọi b�
 | Grammar | 3 bảng lý thuyết (đáp án tô bằng `[[...]]`) + "Lỗi hay gặp" 6 dòng · luyện tập gp1 **8 MCQ** · gp1b **8 câu gõ** (có G1–G6 của syllabus) · gp2 **6 câu viết lại** · gp3 **6 câu sửa lỗi** |
 | Listening | **Audio VOA thật**, lưu ở `audio/LNN_p1.mp3`, `audio/LNN_p2.mp3` (24 kHz mono 40 kbps: `ffmpeg -ar 24000 -ac 1 -b:a 40k`). **Part 1: 1 ví dụ + 10 chỗ trống** (3 nhóm) · **Part 2: 7 câu A/B/C** · mỗi part có transcript, tô `<mark>` đúng chỗ có đáp án |
 | Reading | **P1** = bài đọc syllabus + đoạn viết tiếp, **215–270 từ**: 6 TFNG (R4 nằm trong đây) + 6 điền câu (R2, R3). **P2** = **274–309 từ**, đoạn A–E: 5 câu nối đoạn + tóm tắt 5 chỗ trống với word list A–H. **P3** = **380–420 từ**, dữ kiện thật có nguồn: 5 câu nối vế A–G + 4 MCQ |
-| Writing | Chỉ bảng outline 5 dòng (không role-play), **mỗi dòng có 🔑 Keywords** ở cột What to write · **Task 1 letter 80–100 từ** · **Task 2 150–180 từ** · đồng hồ, đếm chữ, ô feedback, bài mẫu đúng độ dài và đúng format IELTS (mục 2b) |
+| Writing | Chỉ bảng outline (không role-play), **mỗi dòng có 🔑 Keywords** ở cột What to write · **Task 1 = mô tả biểu đồ kiểu IELTS Academic, mức cơ bản, 80–100 từ** (cột / đường / bảng, số liệu khảo sát mẫu; outline 4 dòng) · **Task 2 opinion 150–180 từ** (outline 5 dòng) · đồng hồ, đếm chữ, ô feedback, bài mẫu đúng độ dài và đúng format IELTS (mục 2b) |
 | Speaking | **Part 1: 5 câu** · **Part 2: cue card "Describe …"** (3 gạch đầu dòng + "and explain …"), 4 dòng gợi ý và bài mẫu khoảng 140–170 từ · **Part 3: 3 câu**. Mỗi câu có 4 cụm `.wl` và câu mẫu. **Không dùng tranh, bảng vẽ, trò đoán, khảo sát** (mục 2b) |
 | Test | **20 câu**, gắn mã syllabus **V1–V5, G1–G6, T1, T2**; câu gõ chấp nhận các cách viết đúng (didn't / did not …) |
 
 - **Tổng mỗi bài:** **46 ô gõ + 50 câu trắc nghiệm**. Script kiểm tra phải ra đúng 46/46 và 50/50.
-- **Độ dài cho L29–L42** (gợi ý trong `ROADMAP.md`, thầy duyệt trước khi build): P3 420–480 từ, Task 1 100–120 từ, Task 2 180–220 từ.
+- **Độ dài cho L29–L42** (gợi ý trong `ROADMAP.md`, thầy duyệt trước khi build): P3 420–480 từ, Task 1 (biểu đồ) 100–120 từ, Task 2 180–220 từ.
 
 ## 2b. Chuẩn IELTS cho bài mẫu Writing & Speaking (thầy yêu cầu 21/12/2026, áp dụng cho mọi bài)
 
-- **Outline Writing:** mỗi dòng là tuple 4 phần `(Part, What to write, Ask yourself, [keywords])`. Keywords gồm cụm IELTS (Dear …, Firstly, …, Of course, … However, …, In conclusion, …) và từ/ngữ pháp của bài. Builder tự hiện thành chip "🔑 Keywords"; CSS `.kw` nằm sẵn trong phần đầu L14 mà builder copy.
-- **Task 1 (thư GT):** đề ghi **"Write a letter to …"** và "Begin your letter **Dear …,**" (không "email", không "Hi …").
-  - Bài mẫu đúng 7 đoạn, khớp 5 dòng outline: `Dear X,` / câu mở (lý do viết) / đoạn 1 / đoạn 2 / đoạn 3 (mỗi gạch đầu dòng một đoạn) / câu kết / chào kết `<br>` tên.
-  - Chào kết: **Dear Sir or Madam / Dear Editor → Yours faithfully + họ tên**; **người có tên, trang trọng (thầy cô) → Yours sincerely + họ tên**; **bạn bè, người thân → Best wishes / Love + tên**.
+- **Outline Writing:** mỗi dòng là tuple 4 phần `(Part, What to write, Ask yourself, [keywords])`. Keywords gồm cụm IELTS (The bar chart shows …, Overall, …, Firstly, …, Of course, … However, …, In conclusion, …) và từ/ngữ pháp của bài. Builder tự hiện thành chip "🔑 Keywords"; CSS `.kw` nằm sẵn trong phần đầu L14 mà builder copy.
+- **Task 1 = mô tả biểu đồ kiểu IELTS Academic, mức cơ bản** (thầy đổi từ thư GT sang biểu đồ ngày 21/12/2026, áp dụng L01–L28, Review và mọi bài sau):
+  - **Số liệu là khảo sát mẫu** (lớp học, trường, gia đình…), tự đặt cho hợp chủ đề bài, **không phải thống kê thật**; dưới biểu đồ luôn có dòng `Practice data · Số liệu khảo sát mẫu …` (chart.py tự thêm). Không đưa số liệu "thật" khi chưa có nguồn.
+  - Khai báo trong `W1['chart']` (xem đầu `tools/lesson_builder/chart.py`): `kind='bar'` (cột ngang, 1–2 nhóm, ≤ 6 mục), `'line'` (1–2 đường, 4–6 mốc) hoặc `'table'`. Mục không có thứ tự thì xếp từ lớn đến nhỏ ("Nothing / Did not …" để cuối); mục có thứ tự (giờ, tháng, tuần) giữ thứ tự. Biểu đồ đường: chọn giá trị nằm đúng vạch lưới (`step`).
+  - Màu cố định đã kiểm tra bằng validator của skill dataviz: xanh `#257de0` (nhóm 1), cam `#f47230` (nhóm 2). Cam dưới 3:1 nên cột nào cũng có số ở đầu cột và biểu đồ nào cũng có "📋 Bảng số liệu". Không thêm màu khác, không biểu đồ tròn, không hai trục.
+  - Đề: `task_text('The bar chart / line graph / table below shows …')` → tự thêm câu IELTS "**Summarise the information by selecting and reporting the main features, and make comparisons where relevant.**" + "Write 80–100 words." + dòng gợi ý tiếng Việt.
+  - Outline **4 dòng**: `Introduction` / `Overview` / `Details 1` / `Details 2` (có thể thêm `<br>nhãn`, ví dụ `Details 1<br>Weekdays`).
+  - Bài mẫu **đúng 4 đoạn**: câu giới thiệu diễn đạt lại đề (The bar chart shows …) / đoạn tổng quan bắt đầu "**Overall, …**" (không số) / chi tiết 1 / chi tiết 2. Không có kết luận, không lời chào, không giải thích ngoài số liệu.
+  - **Mọi con số trong bài mẫu phải khớp biểu đồ** (hoặc là tổng/hiệu/"half" suy ra được, ghi vào `W1['extra']`). `run.sh` in dòng `W1 numbers not in the chart …` để soát tay.
+  - Ngữ pháp theo bài: bài đầu dùng be / there is / have got; hiện tại tiếp diễn từ L15; quá khứ từ L22–L23 (biểu đồ đường "went up / went down" từ L23); used to L26; hiện tại hoàn thành L27–L28. "the most popular / the least popular", "more than half" dùng như cụm cố định; so sánh hơn chính thức ở L35.
+  - L01–L17 không có content file: dữ liệu nằm ở `task1_L01_L17.py`, ghi vào HTML bằng `python3 tools/lesson_builder/patch_task1.py` (cả 3 đề Task 1 của trang Review). Sửa số liệu thì sửa file này rồi chạy lại lệnh.
 - **Task 2:** đề theo mẫu IELTS: một nhận định + "**Do you agree or disagree?**" (hoặc "What is your opinion?" khi nêu hai quan điểm) + câu "**Give reasons for your answer and include any relevant examples from your own knowledge or experience.**"
   - Outline 5 dòng: Introduction / Body 1 / Body 2 / Other view / Conclusion (L01–L13 có 4 dòng, khi đó nhượng bộ nằm cuối Body 2).
   - Bài mẫu: mở bài (diễn đạt lại đề + quan điểm) / Firstly … / Secondly … / Of course … However … / đoạn riêng "**In conclusion, …**". Không gộp nhượng bộ với kết luận.
@@ -78,6 +85,7 @@ Thầy yêu cầu (20/12/2026): "lần sau làm thì phải ghi nhớ". Mọi b�
    - Các biến cần có: `LESSON, WARMUP, VOCAB, MATCH, SPELL, BANK, GRAMMAR, ERRORS, GP1, GP1B, GP2, GP3, LIS1, LIS1_SCRIPT, LIS2, LIS2_SCRIPT, P1_TITLE, P1, P1_TFNG, P1_SC, P2_TITLE, P2, P2_MATCH, P2_WORDS, P2_SUMMARY_TITLE, P2_SUMMARY, P2_SUMMARY_KEY, P3_TITLE, P3_SRC, P3, P3_ENDINGS, P3_STEMS, P3_MCQ, W1, W2, SP1, CUE, SP3, TEST`.
    - Bài mới (từ L29) không có `drafts.json`, nên viết thẳng WARMUP, GP1, P3 trong file.
    - Bài mẫu writing luôn viết thẳng trong `W1['model']`, `W2['model']` (danh sách đoạn; L18–L28 đã bỏ `writing_models()`).
+   - `W1` phải có `chart=dict(...)` và `task=task_text('…')` (`from chart import task_text`, xem `content_28.py`).
 5. **Build và kiểm tra:** `tools/lesson_builder/run.sh NN`.
    - Lệnh này ghi `lessons/LessonNN_*.html`, in số chữ P1/P2/P3/W1/W2/cue, kiểm tra từ vựng không trùng.
    - Rồi chạy Playwright (`check.js`). Kết quả phải đủ cả các điều sau:
@@ -86,7 +94,7 @@ Thầy yêu cầu (20/12/2026): "lần sau làm thì phải ghi nhớ". Mọi b�
      - `vocabCards 23`, 23 icon khác nhau;
      - `dupIds []`, `mobile overflow []`, `non-CORS errors []`;
      - audio có thời lượng thật;
-     - `IELTS check: OK` (chuẩn mục 2b).
+     - `IELTS check: OK` (chuẩn mục 2b) và dòng `W1 numbers not in the chart` chỉ còn số suy ra hợp lệ (tổng, hiệu, mốc của nhóm).
    - Lỗi CORS khi mở bằng `file://` là bình thường.
    - Thiếu hoặc thừa chữ thì sửa nội dung rồi build lại.
 6. **Cập nhật repo:**
@@ -101,6 +109,7 @@ Thầy yêu cầu (20/12/2026): "lần sau làm thì phải ghi nhớ". Mọi b�
 
 - **L18–L28 từng bị soạn lệch template** (thiếu nhóm từ, số câu khác, layout khác) và phải dựng lại toàn bộ ngày 20/12/2026. Bài mới phải dùng builder ở trên, không tự viết HTML theo kiểu khác.
 - **Bài mẫu Writing/Speaking từng lệch format IELTS** (sửa toàn bộ L01–L28 và trang Review ngày 21/12/2026): thư viết liền một khối, "email/Hi …", kết luận Task 2 gộp với nhượng bộ, câu mẫu Part 1/Part 3 quá ngắn, cue card kiểu "đừng nói tên / đoán nghề / kể theo 4 tranh / khảo sát", Speaking có hỏi đáp theo tranh và bảng vẽ. Bài mới phải theo mục 2b ngay từ đầu.
+- **Writing Task 1 đổi từ thư sang mô tả biểu đồ** (21/12/2026, L01–L28 + Review). Lỗi đã gặp khi làm: lớp `ch-bar` của khung trùng lớp của thanh cột (khung bị `position:absolute`, nay khung dùng `ch-is-bar`); trang bài đã dùng `data-v` cho nút trắc nghiệm nên biểu đồ dùng `data-cv`/`data-ct`; nhãn trục X biểu đồ đường từng chồng nhau trên điện thoại. Sửa `chart.py` xong phải chụp màn hình cả desktop và mobile.
 - **Hàm `norm()` của trang giữ dấu phẩy.** Builder đã có `expand()` tự thêm biến thể có/không dấu phẩy. Vẫn cần liệt kê thêm các cách viết đúng bằng `|` (don't|do not, số "three|3").
 - **Đáp án mẫu của câu gõ** là lựa chọn đầu tiên trước dấu `|`, nên phải đặt cách viết chuẩn lên đầu.
 - **`script()` tìm các cụm cần tô (marks) theo thứ tự xuất hiện trong transcript.**

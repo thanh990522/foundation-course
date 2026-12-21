@@ -4,6 +4,7 @@ Listening: VOA LLE Lesson 48 + Lesson 40 transcripts (voa/27_p1.txt, 27_p2.txt).
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
+from chart import task_text  # Writing Task 1 prompt (IELTS Academic, basic level)
 
 N = 27
 LESSON = dict(
@@ -274,28 +275,26 @@ P3_MCQ = [
 
 # ---------------- writing ----------------
 W1 = dict(
-    sub='Task 1 · Letter to the club leader (80–100 words)', h='Task 1 · An idea for our English club',
-    task='Your English club wants to try something new.<br>Write a letter to the club leader, Hoa. In your letter:<ul><li>describe an experience you have had</li><li>say something you have never tried</li><li>recommend a project and ask Hoa a <b>Have you ever …?</b> question</li></ul>Begin your letter <b>Dear Hoa,</b><br><i>Write 80–100 words.</i>',
+    sub='Task 1 · Experiences in Class 10A (80–100 words)', h='Task 1 · What have they done?',
+    task=task_text('The bar chart below shows how many of the 30 students in Class 10A have done five different things.'),
+    chart=dict(kind='bar', title='Things the 30 students in Class 10A have done', unit='Number of students (one student can choose more than one answer)',
+               what='students', cat_head='Experience', cats=['Visited a museum', 'Been on a plane', 'Travelled abroad', 'Seen snow', 'Ridden a horse'],
+               series=[('Students', [22, 15, 8, 5, 3])], max=25, step=5),
     outline=[
-        ('Opening', 'Greet Hoa and say why you are writing.', 'Why am I writing?',
-         ['Dear Hoa,', 'I am writing because I have an idea for …']),
-        ('Paragraph 1<br>My experience', 'Describe an experience you have had and something you have never tried.', 'What have I done? What have I never done?',
-         ['I have acted in …', 'but I have never …', 'In our last play, I was …']),
-        ('Paragraph 2<br>My idea', 'Recommend a project for the club.', 'What can our club make? How?',
-         ['Could our club …?', 'We could use a phone and …', 'I can write … this weekend']),
-        ('Paragraph 3<br>A question', 'Ask Hoa a <b>Have you ever …?</b> question.', 'What do I want to know about her?',
-         ['Have you ever …?', 'directed a film / written a play']),
-        ('Closing', 'Say you want to hear her ideas and sign your name.', 'How do I end a friendly letter?',
-         ['I would love to hear your ideas.', 'Best wishes,', 'your first name']),
+        ('Introduction', 'One sentence: what does the chart show? Use the present perfect (<b>have done</b>).', 'What does the chart show? Who answered?',
+         ['The bar chart shows how many of … have done …', 'in their lives']),
+        ('Overview', 'Start with <b>Overall, …</b> Say the most and the least common experience. No numbers here.', 'What is the main point?',
+         ['Overall, visiting a museum is the most common experience', '… is the least common']),
+        ('Details 1<br>Common experiences', 'Give the numbers for the top three. Use <b>have + V3</b> and <b>never</b>.', 'How many students have visited a museum?',
+         ['Twenty-two students have visited a museum', 'only eight students have never …', 'Half of the class has been on a plane.']),
+        ('Details 2<br>Rare experiences', 'Give the other numbers. Use <b>ever</b> and <b>never</b>.', 'Which experiences are rare?',
+         ['Only five students have seen snow', 'just three students have ever ridden a horse', '… have never ridden one']),
     ],
     model=[
-        'Dear Hoa,',
-        'I am writing because I have an idea for our English club.',
-        'I have acted in two school plays, but I have never made a short film. In our last play, I was a visitor who got lost in a busy market, and the audience laughed a lot.',
-        'Could our club film a short comedy about two visitors in town? We could use a phone and add English subtitles. I can write the first scene this weekend.',
-        'Have you ever directed a film?',
-        'I would love to hear your ideas.',
-        'Best wishes,<br>Nam',
+        'The bar chart shows how many of the 30 students in Class 10A have done five different things in their lives.',
+        'Overall, visiting a museum is the most common experience, and riding a horse is the least common.',
+        'Twenty-two students have visited a museum, so only eight students have never been to one. Half of the class has been on a plane, and eight students have travelled abroad.',
+        'Only five students have seen snow, and just three students have ever ridden a horse. This means that twenty-seven students have never ridden one.',
     ], secs=900, mn=80, mx=100,
 )
 W2 = dict(

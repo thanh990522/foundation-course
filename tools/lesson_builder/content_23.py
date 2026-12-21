@@ -4,6 +4,7 @@ Listening: VOA LLE Lesson 24 + Lesson 28 transcripts (voa/23_p1.txt, 23_p2.txt).
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
+from chart import task_text  # Writing Task 1 prompt (IELTS Academic, basic level)
 
 N = 23
 LESSON = dict(
@@ -277,28 +278,26 @@ P3_MCQ = [
 
 # ---------------- writing ----------------
 W1 = dict(
-    sub='Task 1 · Letter about your Saturday (80–100 words)', h='Task 1 · You missed a great day!',
-    task='Your friend, Sam, could not come on your Saturday outing.<br>Write a letter to Sam. In your letter:<ul><li>say what you planned to do</li><li>say what changed and what you did (use the <b>past simple</b>)</li><li>say which part you enjoyed most and why</li></ul>Begin your letter <b>Dear Sam,</b><br><i>Write 80–100 words.</i>',
+    sub='Task 1 · A busy Saturday at the swimming pool (80–100 words)', h='Task 1 · How many people were in the pool?',
+    task=task_text('The line graph below shows how many people were in the city swimming pool at different times last Saturday. Students in Class 8A counted them.'),
+    chart=dict(kind='line', title='Number of people in the city swimming pool last Saturday', unit='Number of people (counted by Class 8A)', what='people',
+               cat_head='Time', cats=['8 a.m.', '10 a.m.', '12 p.m.', '2 p.m.', '4 p.m.', '6 p.m.'],
+               series=[('People', [20, 50, 30, 20, 60, 40])], max=70, step=10),
     outline=[
-        ('Opening', 'Greet Sam and say why you are writing.', 'Why am I writing?',
-         ['Dear Sam,', 'I am sorry you couldn’t come on …']),
-        ('Paragraph 1<br>The plan', 'Say what you planned to do and what changed.', 'What did we plan? What went wrong?',
-         ['We planned to …', 'But I left … at home', 'so we went back and missed …', 'While we waited, …']),
-        ('Paragraph 2<br>What we did', 'Say what you did instead (<b>past simple</b>).', 'Where did we go? What did we see?',
-         ['At noon we visited …', 'Later we sat … and watched …']),
-        ('Paragraph 3<br>The best part', 'Say which part you enjoyed most and why.', 'What was my favourite moment?',
-         ['That was my favourite part because …', 'he let me try …', 'I painted / I bought / I saw …']),
-        ('Closing', 'Invite Sam next time and sign your name.', 'How do I end a letter to a friend?',
-         ['Can you join us next …?', 'Best wishes,', 'your first name']),
+        ('Introduction', 'One sentence: what does the line graph show? Use the past simple (<b>were</b>).', 'What does the graph show? When?',
+         ['The line graph shows how many people were in …', 'at different times last Saturday']),
+        ('Overview', 'Start with <b>Overall, …</b> Say when the pool was busy and when it was quiet. No numbers here.', 'What is the main point?',
+         ['Overall, the pool was busy in …', 'but quiet in the middle of the day']),
+        ('Details 1<br>Morning', 'Give the numbers from 8 a.m. to 2 p.m. Use <b>went up to / went down to</b>.', 'Did the number go up or down?',
+         ['At 8 a.m., there were 20 people', 'The number went up to …', 'Then it went down to …']),
+        ('Details 2<br>Afternoon', 'Give the numbers for 4 p.m. and 6 p.m. Say the busiest time.', 'When was the busiest time?',
+         ['After that, the number rose quickly.', 'this was the busiest time of the day', 'the number fell to …']),
     ],
     model=[
-        'Dear Sam,',
-        'I am sorry you couldn’t come on Saturday.',
-        'We planned to catch the early bus into town. But I left my camera at home, so we went back and missed the bus. While we waited for the next one, we bought some bread for lunch.',
-        'At noon we visited a street market. Later we sat by the river and watched a man paint the boats.',
-        'That was my favourite part because he let me try his brushes. I painted a tiny blue boat!',
-        'Can you join us next Saturday?',
-        'Best wishes,<br>Mai',
+        'The line graph shows how many people were in the city swimming pool at different times last Saturday.',
+        'Overall, the pool was busy in the morning and the late afternoon, but quiet in the middle of the day.',
+        'At 8 a.m., there were 20 people. The number went up to 50 at 10 a.m. Then it went down to 30 at noon and to 20 at 2 p.m.',
+        'After that, the number rose quickly. At 4 p.m., there were 60 people, and this was the busiest time of the day. At 6 p.m., the number fell to 40.',
     ], secs=900, mn=80, mx=100,
 )
 W2 = dict(

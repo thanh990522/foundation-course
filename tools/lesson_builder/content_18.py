@@ -5,6 +5,7 @@ Passage 3 text is kept from the draft (Transport for London)."""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
+from chart import task_text  # Writing Task 1 prompt (IELTS Academic, basic level)
 
 N = 18
 LESSON = dict(
@@ -288,28 +289,26 @@ P3_MCQ = [
 
 # ---------------- writing ----------------
 W1 = dict(
-    sub='Task 1 · Give directions to your house (80–100 words)', h='Task 1 · How do I get to your house?',
-    task='Your cousin, Mia, is visiting you for the first time next Saturday. She wrote: <i>“I’m arriving at Green Station at 10 a.m. How do I get to your house? How long does it take?”</i><br>Write a letter to Mia. In your letter:<ul><li>tell her which bus to take and where to get off</li><li>give walking directions (use <b>along, across, turn left / right</b>)</li><li>say how long the journey takes and where you can meet</li></ul>Begin your letter <b>Dear Mia,</b><br><i>Write 80–100 words.</i>',
+    sub='Task 1 · How long is the journey to school? (80–100 words)', h='Task 1 · How long does it take?',
+    task=task_text('The bar chart below shows how long it takes 30 students to get to school in the morning.'),
+    chart=dict(kind='bar', title='How long it takes 30 students to get to school in the morning', unit='Number of students', what='students',
+               cat_head='Journey time', cats=['Less than 10 minutes', '10–20 minutes', '20–30 minutes', 'More than 30 minutes'],
+               series=[('Students', [7, 13, 8, 2])], max=14, step=2),
     outline=[
-        ('Opening', 'Greet Mia. Thank her for her letter and say you are happy she is coming.', 'How do I start a friendly letter?',
-         ['Dear Mia,', 'Thank you for your letter.', 'I’m so happy you are coming on …']),
-        ('Paragraph 1<br>By bus', 'Which bus? Where does she get on and get off?', 'Take bus number … . Get off at / opposite …',
-         ['From … , take bus number …', 'outside the main entrance', 'Get off opposite / at …']),
-        ('Paragraph 2<br>On foot', 'Give 2–3 walking directions with <b>along, across, turn left / right</b>.', 'What does she pass? Where does she turn?',
-         ['Then walk along … Street', 'cross the bridge / the road', 'turn left / right at the …', 'It’s the second house on the right.']),
-        ('Paragraph 3<br>Time &amp; meeting', 'Say how long it takes (<b>It takes …</b>) and where you can meet.', 'How long does it take? What if she gets lost?',
-         ['The whole journey takes about …', 'If you get lost, call me', 'I will meet you at …']),
-        ('Closing', 'End the letter and sign your name.', 'How do I end a letter to a friend?',
-         ['See you on Saturday!', 'Best wishes,', 'your first name']),
+        ('Introduction', 'One sentence: what does the chart show? Use your own words, do not copy the title.', 'What does the chart show? Who answered?',
+         ['The bar chart shows how long it takes … to …']),
+        ('Overview', 'Start with <b>Overall, …</b> Say the most common journey time. No numbers here.', 'What is the main point?',
+         ['Overall, the journey takes less than half an hour for most students', 'the most common time is …']),
+        ('Details 1<br>Short journeys', 'Give the numbers for the two shortest journey times. Use <b>It takes …</b>.', 'How many students need 10–20 minutes?',
+         ['For thirteen students, it takes between … and … minutes', 'it takes seven students less than …']),
+        ('Details 2<br>Long journeys', 'Give the numbers for the longer journeys.', 'Who travels for a long time?',
+         ['The journey takes between … and … minutes for …', 'Only two students travel for more than …']),
     ],
     model=[
-        'Dear Mia,',
-        'Thank you for your letter. I’m so happy you are coming on Saturday!',
-        'From Green Station, take bus number six outside the main entrance. Get off opposite the park.',
-        'Then walk along River Street, cross the bridge and turn left at the bakery. Our house is the second one on the right.',
-        'The whole journey takes about twenty-five minutes. I will send you a map on Friday. If you get lost, call me and I will meet you at the bakery.',
-        'See you on Saturday!',
-        'Best wishes,<br>Linh',
+        'The bar chart shows how long it takes 30 students to get to school in the morning.',
+        'Overall, the journey takes less than half an hour for most students, and the most common time is between 10 and 20 minutes.',
+        'For thirteen students, it takes between 10 and 20 minutes to get to school, and it takes seven students less than 10 minutes.',
+        'The journey takes between 20 and 30 minutes for eight students. Only two students travel for more than 30 minutes every morning.',
     ], secs=900, mn=80, mx=100,
 )
 W2 = dict(

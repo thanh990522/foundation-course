@@ -13,7 +13,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 | Grammar | Bảng lý thuyết + “Lỗi hay gặp” · luyện tập · sửa lỗi sai |
 | Listening | Audio VOA thật (lưu trong `audio/`, phát trực tiếp) · Part 1 notes completion · Part 2 MCQ · script tô đáp án |
 | Reading | 3 passage tăng dần độ khó, mỗi passage 2 dạng câu IELTS; Passage 3 có dữ kiện thật, đã kiểm chứng nguồn |
-| Writing | Chỉ bảng outline (mỗi dòng có 🔑 Keywords) · Task 1 letter (Dear …) · Task 2 opinion theo đề IELTS · đồng hồ, đếm chữ, ô feedback, bài mẫu đúng format IELTS |
+| Writing | Chỉ bảng outline (mỗi dòng có 🔑 Keywords) · Task 1 mô tả biểu đồ kiểu IELTS Academic mức cơ bản (cột / đường / bảng, số liệu khảo sát mẫu) · Task 2 opinion theo đề IELTS · đồng hồ, đếm chữ, ô feedback, bài mẫu đúng format IELTS |
 | Speaking | Part 1 · Part 2 (cue card “Describe …”) · Part 3 — không role-play, không dùng tranh / bảng vẽ |
 | Test | 20 câu |
 
@@ -41,7 +41,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** Hiện tại tiếp diễn và câu hỏi
 - **20 từ:** wear, sit, stand, read, cook, wash clothes, clean, talk, watch TV, listen · carry (mang), hold (cầm), wait (chờ), smile (mỉm cười), laugh (cười), run (chạy), draw (vẽ), write (viết), prepare (chuẩn bị), at the moment (ngay lúc này)
 - **Đọc (syllabus):** Sáng chủ nhật — 154 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 60 từ mô tả hoạt động → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 60 từ mô tả hoạt động → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi đáp theo tranh → chuyển thành câu hỏi Speaking Part 1–3 (không dùng tranh)
 - **Warm-up:** ôn Lesson 14
 - **Trạng thái:** ✅ đã build (09/12/2026) · `lessons/Lesson15_Whats_Happening_Now.html` · Listening: VOA LLE Lesson 7 + Lesson 47 · Reading P3: ISS (Wikipedia, kiểm tra 09/12/2026)
@@ -52,7 +52,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** Hiện tại đơn so với tiếp diễn; it
 - **20 từ:** sunny, rainy, cloudy, windy, snow, storm, cold, hot, today, usually · temperature (nhiệt độ), forecast (dự báo), wet (ướt), dry (khô), warm (ấm), cool (mát), foggy (có sương mù), umbrella (ô), raincoat (áo mưa), season (mùa)
 - **Đọc (syllabus):** Ngày mưa khác thường — 152 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 60–70 từ đối chiếu → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 60–70 từ đối chiếu → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** So sánh 2 tình huống → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 15
 - **Trạng thái:** ✅ đã build (10/12/2026) · `lessons/Lesson16_Usually_vs_Today.html` · **bài nháp: đóng với học sinh, chỉ admin xem được** (mở trong trang admin) · Listening: VOA LLE Lesson 9 + LLE Level 2 Lesson 11 · Reading P3: Hanoi, Ho Chi Minh City climate (Wikipedia, kiểm tra 10/12/2026)
@@ -63,7 +63,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** Giới từ nơi chốn; a/an/the
 - **20 từ:** bank, post office, railway station, town hall, supermarket, library, middle, front, corner, centre · pharmacy (hiệu thuốc), bakery (tiệm bánh), cinema (rạp chiếu phim), police station (đồn cảnh sát), bus stop (trạm xe buýt), traffic lights (đèn giao thông), square (quảng trường), neighbourhood (khu phố), nearby (ở gần), entrance (lối vào)
 - **Đọc (syllabus):** Khu phố của tôi — 152 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 60–70 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 60–70 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi vị trí 4 nơi → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 16
 - **Trạng thái:** ✅ đã build (11/12/2026) · `lessons/Lesson17_Around_Town.html` · **bài nháp: đóng với học sinh, chỉ admin xem được** (mở trong trang admin) · Listening: VOA LLE Lesson 6 + Lesson 30 · Reading P3: Ben Thanh Market, HCMC City Hall, Notre-Dame Cathedral, Saigon Central Post Office (Wikipedia, kiểm tra 11/12/2026)
@@ -74,7 +74,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** to/in/at; across/along/through; How long does it take?
 - **20 từ:** train, bus, plane, flight, ticket, map, walk, drive, fly, cross · platform (sân ga), station (nhà ga), single ticket (vé một chiều), return ticket (vé khứ hồi), fare (giá vé), change trains (đổi tàu), get on (lên xe), get off (xuống xe), turn left (rẽ trái), go straight (đi thẳng)
 - **Đọc (syllabus):** Đường đến trường — 153 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 60–70 từ chỉ đường → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 60–70 từ chỉ đường → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Chỉ đường và hỏi thời gian → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 17
 - **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson18_Getting_Around_and_Giving_Directions.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 10 + Lesson 31 · Reading P3: Transport for London · Tube maps and step-free guide · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
@@ -85,7 +85,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** what/which/how; ôn câu hỏi và phủ định
 - **20 từ:** address, email, computer, screen, keyboard, app, text, voicemail, phone number, message · password (mật khẩu), username (tên người dùng), contact (người liên hệ), attachment (tệp đính kèm), download (tải xuống), upload (tải lên), Wi-Fi (mạng không dây), charger (bộ sạc), battery (pin), notification (thông báo)
 - **Đọc (syllabus):** Cách dùng điện thoại — 153 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 60–70 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 60–70 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Phỏng vấn 5 thói quen → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 18
 - **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson19_Phones_and_Online_Life.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 27 + Lesson 43 · Reading P3: Smithsonian Institution · Telephones Through Time · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
@@ -96,7 +96,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** do/make/have; tân ngữ cụm động từ
 - **20 từ:** do the washing, do homework, make a mistake, make coffee, have a shower, have a rest, get up, put on, turn off, tidy up · sweep the floor (quét sàn), mop the floor (lau sàn), wash the dishes (rửa bát), take out the rubbish (đổ rác), make the bed (dọn giường), set the table (dọn bàn ăn), hang up clothes (treo quần áo), put away (cất đi), switch on (bật), pick up (nhặt lên)
 - **Đọc (syllabus):** Công việc buổi sáng — 153 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 6–8 câu hướng dẫn → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 6–8 câu hướng dẫn → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Chia việc nhà → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 19
 - **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson20_Household_Chores_and_Everyday_Verbs.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 35 + Lesson 36 · Reading P3: ENERGY STAR · Dishwashers · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
@@ -107,7 +107,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** Do you know where…?; give/bring hai tân ngữ
 - **20 từ:** single room, double room, reception, key, luggage, lift, reservation, bring, take, towel · check in (nhận phòng), check out (trả phòng), guest (khách lưu trú), balcony (ban công), air conditioning (điều hòa), room service (dịch vụ phòng), receptionist (lễ tân), passport (hộ chiếu), included (đã bao gồm), extra charge (phụ phí)
 - **Đọc (syllabus):** Nhận phòng khách sạn — 150 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 60–70 từ hỏi phòng → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 60–70 từ hỏi phòng → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Đóng vai nhận phòng → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 20
 - **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson21_Hotels_and_Polite_Requests.html` · **bài nháp: đóng với học sinh** · Listening: VOA Everyday Grammar “Reservations and Rentals” + VOA “You Can Learn English for a Hotel Job” (cắt đoạn role-play lễ tân 286–485 s) · Reading P3: U.S. National Park Service · Yellowstone lodging · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
@@ -118,7 +118,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** was/were; was born
 - **20 từ:** birthday, be born, single, married, wedding, bride, groom, honeymoon, die, funeral · childhood (thời thơ ấu), memory (kỷ niệm), ceremony (buổi lễ), celebration (lễ kỷ niệm), anniversary (ngày kỷ niệm), guest (khách mời), invitation (thiệp mời), couple (cặp đôi), grow up (lớn lên), photo album (album ảnh)
 - **Đọc (syllabus):** Kỷ niệm của ông bà — 151 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 60–70 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 60–70 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi về nơi sinh và kỷ niệm → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 21
 - **Trạng thái:** ✅ đã build (14/12/2026) · `lessons/Lesson22_Memories_and_Life_Events.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 29 + Lesson 38 · Reading P3: U.S. National Park Service · Ellis Island Oral Histories · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
@@ -129,7 +129,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** Quá khứ đơn khẳng định; V2
 - **20 từ:** go out, go for a walk, go shopping, take the bus, take a photo, take an exam, visit, buy, meet, stay · yesterday (hôm qua), last weekend (cuối tuần trước), in the end (cuối cùng), spend money (tiêu tiền), catch a bus (bắt xe buýt), miss a bus (lỡ xe buýt), explore (khám phá), relax (thư giãn), invite (mời), enjoy yourself (tận hưởng thời gian vui vẻ)
 - **Đọc (syllabus):** Một ngày thứ bảy — 150 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** Nhật ký 70 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** Nhật ký 70 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Kể theo 4 mốc → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 22
 - **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson23_Last_Weekend.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 24 + Lesson 28 · Reading P3: Smithsonian’s National Zoo · Visit the Zoo · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
@@ -140,7 +140,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** did/did not; câu hỏi chủ ngữ Who
 - **20 từ:** holiday, passport, visa, currency, suitcase, journey, airport, beach, museum, souvenir · accommodation (chỗ ở), itinerary (lịch trình), sightseeing (tham quan), local food (đồ ăn địa phương), guided tour (chuyến tham quan có hướng dẫn), travel insurance (bảo hiểm du lịch), boarding pass (thẻ lên máy bay), departure (khởi hành), arrival (đến nơi), delay (sự chậm trễ)
 - **Đọc (syllabus):** Kỳ nghỉ trên đảo — 155 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** Email 70–80 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** Email 70–80 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Phỏng vấn 5 câu → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 23
 - **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson24_A_Holiday_to_Remember.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 22 + Lesson 45 · Reading P3: UNESCO World Heritage Centre · Hoi An Ancient Town · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
@@ -151,7 +151,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** Quá khứ tiếp diễn/đơn; when/while
 - **20 từ:** thief, steal, police, prison, guilty, break, repair, noise, accident, lose · witness (nhân chứng), report (báo cáo), emergency (tình huống khẩn cấp), injured (bị thương), ambulance (xe cứu thương), cross the road (băng qua đường), slip (trượt chân), fall down (ngã), happen (xảy ra), immediately (ngay lập tức)
 - **Đọc (syllabus):** Sự cố trên đường — 151 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 70–80 từ kể chuyện → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 70–80 từ kể chuyện → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Kể theo 4 tranh → chuyển thành cue card “Describe …” (không dùng tranh)
 - **Warm-up:** ôn Lesson 24
 - **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson25_What_Was_Happening.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 42 + Lesson 25 · Reading P3: NOAA · Stellwagen Bank National Marine Sanctuary, Steamship Portland · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
@@ -162,7 +162,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** used to; không dùng the với danh từ khái quát
 - **20 từ:** village, farm, field, river, hill, countryside, festival, fireworks, roast beef, Christmas · traditional (truyền thống), modern (hiện đại), peaceful (yên bình), crowded (đông đúc), neighbour (hàng xóm), custom (phong tục), harvest (vụ thu hoạch), village life (cuộc sống làng quê), move house (chuyển nhà), keep in touch (giữ liên lạc)
 - **Đọc (syllabus):** Làng quê trước đây — 159 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 70–80 từ đối chiếu → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 70–80 từ đối chiếu → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** So sánh trước và nay → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 25
 - **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson26_Then_and_Now.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 11 + Lesson 13 · Reading P3: English Heritage · History of Iron Bridge · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
@@ -173,7 +173,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** Hiện tại hoàn thành; ever/never
 - **20 từ:** cinema, film star, director, comedy, cartoon, western, travel abroad, visit a museum, holiday, trip · experience (trải nghiệm), achievement (thành tựu), adventure (cuộc phiêu lưu), audience (khán giả), scene (cảnh phim), character (nhân vật), subtitles (phụ đề), documentary (phim tài liệu), recommend (giới thiệu), memorable (đáng nhớ)
 - **Đọc (syllabus):** Trải nghiệm du lịch và phim — 157 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 70–80 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 70–80 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Khảo sát Have you ever…? → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 26
 - **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson27_Have_You_Ever_Tried_It.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 48 + Lesson 40 · Reading P3: Library of Congress · How to Nominate Films · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
@@ -184,7 +184,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** just/already/yet/still; get theo cụm
 - **20 từ:** get tired, get better, get worse, get home, get ready, finish, repair, broken, untidy, problem · complete (hoàn thành), in progress (đang thực hiện), task (nhiệm vụ), deadline (hạn chót), update (cập nhật), checklist (danh sách kiểm tra), organise (tổ chức), solve a problem (giải quyết vấn đề), run out of (cạn hết), get organised (sắp xếp công việc ngăn nắp)
 - **Đọc (syllabus):** Chuẩn bị tiệc — 157 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 70–80 từ cập nhật → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 70–80 từ cập nhật → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi tiến độ và chia việc → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 27
 - **Trạng thái:** ✅ đã build (15/12/2026) · `lessons/Lesson28_Progress_and_Change.html` · **bài nháp: đóng với học sinh** · Listening: VOA LLE Lesson 41 + Lesson 52 · Reading P3: NASA · Webb Telescope Mirror Deployment · 🔁 dựng lại đúng template L14–L17 (20/12/2026): 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu
@@ -195,7 +195,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** How long; for/since/ago; from…to/until
 - **20 từ:** course, lesson, study, learn, work, live, month, year, since, for · enrol (đăng ký học), attend (tham dự), qualification (bằng cấp), skill (kỹ năng), progress (tiến bộ), beginner (người mới bắt đầu), intermediate (trung cấp), full-time (toàn thời gian), part-time (bán thời gian), colleague (đồng nghiệp)
 - **Đọc (syllabus):** Lịch sử học tiếng Anh — 185 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 80 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 80 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi thời gian đã học/làm → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 28
 - **Trạng thái:** ⏳ chưa build
@@ -206,7 +206,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** Hiện tại hoàn thành so với quá khứ đơn; be/have/do
 - **20 từ:** come from, come back, come in, go away, go home, take a photo, take a train, arrive, leave, return · recently (gần đây), so far (cho đến nay), once (một lần), twice (hai lần), several times (vài lần), first visit (lần thăm đầu), return journey (chuyến về), travel diary (nhật ký du lịch), highlight (điểm nổi bật), discover (khám phá)
 - **Đọc (syllabus):** Hai lần đến Huế — 185 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 80–90 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 80–90 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi trải nghiệm rồi hỏi chi tiết → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 29
 - **Trạng thái:** ⏳ chưa build
@@ -217,7 +217,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** be going to; tiếp diễn cho sắp xếp
 - **20 từ:** book a room, pack, suitcase, ticket, reservation, weekend, tomorrow, next month, stay, visit · arrangement (sự sắp xếp), appointment (cuộc hẹn), confirm (xác nhận), cancel (hủy), available (rảnh), meet up (gặp nhau), pick someone up (đón ai), set off (khởi hành), budget (ngân sách), plan ahead (lên kế hoạch trước)
 - **Đọc (syllabus):** Chuyến đi cuối tuần — 185 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** Tin nhắn 80 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** Tin nhắn 80 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Thống nhất chuyến đi → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 30
 - **Trạng thái:** ⏳ chưa build
@@ -228,7 +228,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** will; might
 - **20 từ:** storm, flood, hurricane, drought, war, strike, rain, wind, help, safe · possibility (khả năng xảy ra), probably (có lẽ), perhaps (có lẽ), definitely (chắc chắn), promise (lời hứa), offer (đề nghị), prepare for (chuẩn bị cho), warning (cảnh báo), cancel a trip (hủy chuyến đi), stay indoors (ở trong nhà)
 - **Đọc (syllabus):** Chuẩn bị khi thời tiết thay đổi — 185 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 80 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 80 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** 2 dự đoán và 2 lời hứa → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 31
 - **Trạng thái:** ⏳ chưa build
@@ -239,7 +239,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** should; too; enough
 - **20 từ:** headache, stomachache, toothache, cold, cough, pain, exercise, rest, tired, ill · symptom (triệu chứng), temperature (nhiệt độ), appointment (cuộc hẹn), healthy diet (chế độ ăn lành mạnh), regular exercise (tập luyện đều đặn), get enough sleep (ngủ đủ), balanced (cân bằng), recover (hồi phục), stress (căng thẳng), take care of (chăm sóc)
 - **Đọc (syllabus):** Người bạn mệt mỏi — 185 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** Email 80 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** Email 80 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi thăm và góp ý → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 32
 - **Trạng thái:** ⏳ chưa build
@@ -250,7 +250,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** must/must not; have to/don't have to; needn't nhận biết
 - **20 từ:** rule, uniform, permission, safe, unsafe, possible, impossible, tidy, untidy, dangerous · compulsory (bắt buộc), optional (không bắt buộc), prohibited (bị cấm), allowed (được phép), protective clothing (quần áo bảo hộ), safety sign (biển an toàn), instruction (hướng dẫn), responsibility (trách nhiệm), obey (tuân theo), permission slip (phiếu cho phép)
 - **Đọc (syllabus):** Tham quan nhà máy — 182 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** Thông báo 80–90 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** Thông báo 80–90 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Giải thích nội quy → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 33
 - **Trạng thái:** ⏳ chưa build
@@ -261,7 +261,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** So sánh hơn/nhất; not as…as
 - **20 từ:** cheap, expensive, good, bad, lovely, awful, comfortable, noisy, quiet, beautiful · affordable (giá phải chăng), convenient (tiện lợi), spacious (rộng rãi), reliable (đáng tin cậy), value for money (đáng tiền), quality (chất lượng), option (lựa chọn), advantage (ưu điểm), disadvantage (nhược điểm), compare (so sánh)
 - **Đọc (syllabus):** Chọn khách sạn — 182 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 90 từ so sánh → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 90 từ so sánh → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Chọn theo 3 tiêu chí → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 34
 - **Trạng thái:** ⏳ chưa build
@@ -272,7 +272,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** Trạng từ; trật tự câu; cụm giới từ
 - **20 từ:** slowly, quickly, carefully, loudly, quietly, swimmer, useful, useless, good at, listen to · accurately (chính xác), patiently (kiên nhẫn), politely (lịch sự), confidently (tự tin), fluently (trôi chảy), effectively (hiệu quả), improvement (sự cải thiện), strength (điểm mạnh), weakness (điểm yếu), feedback (phản hồi)
 - **Đọc (syllabus):** Cách rèn kỹ năng — 184 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 90 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 90 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hướng dẫn 5 bước → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 35
 - **Trạng thái:** ⏳ chưa build
@@ -283,7 +283,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** every/all/most; both/either/neither
 - **20 từ:** team, player, activity, quiet, quite, lend, borrow, cook, cooker, practise · survey (khảo sát), result (kết quả), majority (đa số), minority (thiểu số), preference (sở thích lựa chọn), agree (đồng ý), disagree (không đồng ý), vote (bỏ phiếu), take turns (thay phiên), decision (quyết định)
 - **Đọc (syllabus):** Khảo sát sở thích lớp — 185 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 90 từ tổng hợp khảo sát → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 90 từ tổng hợp khảo sát → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Thống nhất hoạt động → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 36
 - **Trạng thái:** ⏳ chưa build
@@ -294,7 +294,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** Đại từ bất định; phản thân
 - **20 từ:** bag, wallet, key, phone, receipt, pocket, lost, find, return, help · lost property (đồ thất lạc), belongings (đồ đạc cá nhân), description (mô tả), identify (nhận dạng), claim (nhận lại), owner (chủ sở hữu), valuable (có giá trị), search for (tìm kiếm), look after (trông nom), by yourself (một mình)
 - **Đọc (syllabus):** Tìm ví thất lạc — 183 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** Tin nhắn 90 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** Tin nhắn 90 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Báo mất đồ → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 37
 - **Trạng thái:** ⏳ chưa build
@@ -305,7 +305,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** Điều kiện loại 1; when; because/so; loại 2 mở rộng
 - **20 từ:** forest, river, farm, animal, bird, horse, elephant, protect, clean, pollution · recycle (tái chế), reduce (giảm), reuse (tái sử dụng), waste (rác thải), wildlife (động vật hoang dã), habitat (môi trường sống), volunteer (tình nguyện viên), community (cộng đồng), plant trees (trồng cây), clean up (dọn sạch)
 - **Đọc (syllabus):** Dọn sạch dòng sông — 187 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 90–100 từ, 2 phương án → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 90–100 từ, 2 phương án → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Lập kế hoạch cộng đồng → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 38
 - **Trạng thái:** ⏳ chưa build
@@ -316,7 +316,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** Bị động hiện tại/quá khứ đơn; G22 và G37 mở rộng
 - **20 từ:** newspaper, magazine, TV channel, programme, news, article, journalist, print, publish, report · headline (tiêu đề báo), editor (biên tập viên), interview (phỏng vấn), source (nguồn), fact (sự thật), opinion (ý kiến), broadcast (phát sóng), advertisement (quảng cáo), website (trang web), audience (độc giả hoặc khán giả)
 - **Đọc (syllabus):** Tạp chí trường — 186 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 90–100 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 90–100 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Giải thích 5 bước → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 39
 - **Trạng thái:** ⏳ chưa build
@@ -327,7 +327,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** say/tell; ask/tell someone to V; to V mục đích
 - **20 từ:** say, tell, ask, speak, talk, message, instruction, invite, bring, come back · announcement (thông báo), remind (nhắc nhở), explain (giải thích), request (yêu cầu), permission (sự cho phép), apologise (xin lỗi), arrange (sắp xếp), inform (thông báo cho), repeat (nhắc lại), clarify (làm rõ)
 - **Đọc (syllabus):** Chuẩn bị cuộc họp — 191 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** Tin nhắn 90–100 từ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** Tin nhắn 90–100 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Truyền đạt chỉ dẫn → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 40
 - **Trạng thái:** ⏳ chưa build
@@ -338,7 +338,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Ngữ pháp:** who/which/that; tên địa danh; G114 nhận biết
 - **20 từ:** actor, director, country, festival, museum, visitor, tradition, because, before, after · heritage (di sản), exhibition (triển lãm), landmark (địa danh nổi bật), guide (hướng dẫn viên), resident (cư dân), culture (văn hóa), historic (có giá trị lịch sử), preserve (bảo tồn), recommendation (lời giới thiệu), destination (điểm đến)
 - **Đọc (syllabus):** Thăm bảo tàng văn hóa — 193 từ; xem Reading_42
-- **Sản phẩm viết (syllabus):** 100 từ, 2 mệnh đề quan hệ → nâng thành Task 1 thư + Task 2 opinion
+- **Sản phẩm viết (syllabus):** 100 từ, 2 mệnh đề quan hệ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Trình bày 90 giây; 2 câu hỏi → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 41
 - **Trạng thái:** ⏳ chưa build

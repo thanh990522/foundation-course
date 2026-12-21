@@ -7,6 +7,7 @@ Transcripts: voa/21_p1.txt, 21_p2.txt (from the VOA pages). Passage 3 kept from 
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
+from chart import task_text  # Writing Task 1 prompt (IELTS Academic, basic level)
 
 N = 21
 LESSON = dict(
@@ -285,28 +286,26 @@ P3_MCQ = [
 
 # ---------------- writing ----------------
 W1 = dict(
-    sub='Task 1 · Letter to a hotel (80–100 words)', h='Task 1 · Asking a hotel for information',
-    task='You and a friend are going to stay at Harbour Hotel.<br>Write a letter to the hotel. In your letter:<ul><li>ask about a double room for two nights and give the dates</li><li>ask if breakfast is included (<b>Do you know if …? / Could you tell me if …?</b>)</li><li>ask where you can leave your luggage before check-in</li></ul>Begin your letter <b>Dear Sir or Madam,</b><br><i>Write 80–100 words.</i>',
+    sub='Task 1 · What hotel guests want (80–100 words)', h='Task 1 · What is most important in a hotel?',
+    task=task_text('The table below shows what 40 hotel guests think is the most important thing in a hotel: 20 business travellers and 20 families.'),
+    chart=dict(kind='table', title='The most important thing in a hotel: answers of 40 guests', unit='Number of guests',
+               cols=['Most important thing', 'Business travellers', 'Families', 'Total'],
+               rows=[['Free Wi-Fi', 10, 3, 13], ['Breakfast included', 3, 7, 10], ['A swimming pool', 0, 6, 6], ['A quiet room', 5, 1, 6], ['A balcony', 2, 3, 5]]),
     outline=[
-        ('Opening', 'Say why you are writing.', 'Why am I writing?',
-         ['Dear Sir or Madam,', 'I am writing because …', 'would like to stay at your hotel']),
-        ('Paragraph 1<br>Room &amp; dates', 'Ask about a double room for two nights. Give the dates.', 'Which room? Which dates?',
-         ['We would like a double room', 'for two nights, from … to …', 'Could you tell me if … is available?']),
-        ('Paragraph 2<br>Breakfast', 'Ask if breakfast is included (<b>Do you know if …? / Could you tell me if …?</b>).', 'What do I want to know about meals?',
-         ['Do you know if …?', 'breakfast is included in the price']),
-        ('Paragraph 3<br>Luggage', 'Say when you arrive and ask where you can leave your luggage before check-in.', 'What time do we arrive? Where can we leave our bags?',
-         ['Our train arrives before noon', 'before our room is ready', 'Could you let us know where …?', 'until check-in']),
-        ('Closing', 'Thank them, end politely (<b>Yours faithfully</b>) and write your full name.', 'How do I end a formal letter?',
-         ['Thank you for your help.', 'Yours faithfully,', 'your full name']),
+        ('Introduction', 'One sentence: what does the table show? Who answered?', 'What does the table show? Which two groups?',
+         ['The table shows the answers of 40 hotel guests', 'to one question: …']),
+        ('Overview', 'Start with <b>Overall, …</b> Say the top answer for each group. No numbers here.', 'What is the main point?',
+         ['Overall, free Wi-Fi is the most important thing for …', 'but families think … is …']),
+        ('Details 1<br>Business travellers', 'Give the numbers for business travellers.', 'What do business travellers want?',
+         ['Ten business travellers choose free Wi-Fi', 'five want a quiet room', 'none of them choose …']),
+        ('Details 2<br>Families', 'Give the numbers for families and show the difference.', 'What do families want?',
+         ['For families, seven guests choose …', 'Only three families want …', 'just one family wants …']),
     ],
     model=[
-        'Dear Sir or Madam,',
-        'I am writing because my friend and I would like to stay at your hotel.',
-        'We would like a double room for two nights, from 12 to 14 June. Could you tell me if a room with a balcony is available?',
-        'Do you know if breakfast is included in the price?',
-        'Our train arrives before noon, so we may get to the hotel before our room is ready. Could you let us know where we can leave our luggage until check-in?',
-        'Thank you for your help.',
-        'Yours faithfully,<br>Sara Lee',
+        'The table shows the answers of 40 hotel guests to one question: what is the most important thing in a hotel?',
+        'Overall, free Wi-Fi is the most important thing for business travellers, but families think that breakfast is the most important.',
+        'Ten business travellers choose free Wi-Fi, and five want a quiet room. Only three want breakfast included, and none of them choose a swimming pool.',
+        'For families, seven guests choose breakfast included, and six choose a swimming pool. Only three families want free Wi-Fi, and just one family wants a quiet room.',
     ], secs=900, mn=80, mx=100,
 )
 W2 = dict(

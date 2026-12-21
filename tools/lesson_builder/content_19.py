@@ -4,6 +4,7 @@ Listening: VOA LLE Lesson 27 + Lesson 43 transcripts (voa/19_p1.txt, 19_p2.txt).
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
+from chart import task_text  # Writing Task 1 prompt (IELTS Academic, basic level)
 
 N = 19
 LESSON = dict(
@@ -277,28 +278,26 @@ P3_MCQ = [
 
 # ---------------- writing ----------------
 W1 = dict(
-    sub='Task 1 · Letter: I sent the wrong file (80–100 words)', h='Task 1 · Sorry, wrong file!',
-    task='This afternoon you sent your classmate, Leo, the wrong file for your Friday project.<br>Write a letter to Leo. In your letter:<ul><li>say sorry and explain what you sent by mistake</li><li>tell him about the correct file</li><li>ask him one clear question (use <b>which / how / what</b>)</li></ul>Begin your letter <b>Dear Leo,</b><br><i>Write 80–100 words.</i>',
+    sub='Task 1 · Phone time on school days and at the weekend (80–100 words)', h='Task 1 · How long do they use their phones?',
+    task=task_text('The bar chart below shows how many hours a day 30 students use their phones on school days and at the weekend.'),
+    chart=dict(kind='bar', title='How many hours a day 30 students use their phones', unit='Number of students', what='students',
+               cat_head='Phone time a day', cats=['Less than 1 hour', '1–2 hours', '2–3 hours', 'More than 3 hours'],
+               series=[('On school days', [8, 12, 7, 3]), ('At the weekend', [2, 7, 11, 10])], max=12, step=2),
     outline=[
-        ('Opening', 'Greet Leo and say sorry.', 'Why am I writing?',
-         ['Dear Leo,', 'I am writing to say sorry about …', 'the file I sent you this afternoon']),
-        ('Paragraph 1<br>The mistake', 'Say what you sent by mistake and tell him about the correct file.', 'Which file did I send? What is the right file called?',
-         ['I attached … by mistake', 'I have now sent you the right …', 'It is called …', 'a PDF / a Word file']),
-        ('Paragraph 2<br>A question', 'Ask one clear question with <b>Which / How / What</b>.', 'What do I need Leo to do?',
-         ['Could you check which …?', 'What time …?', 'How many …?']),
-        ('Paragraph 3<br>Help', 'Offer help if the file does not open.', 'Can I send a text or bring a printed copy?',
-         ['If the file does not open, …', 'send me a text', 'I can bring a printed copy']),
-        ('Closing', 'Thank him and sign your name.', 'How do I end a letter to a classmate?',
-         ['Thanks for your help.', 'Best wishes,', 'your first name']),
+        ('Introduction', 'One sentence: what does the chart show? Use your own words, do not copy the title.', 'What does the chart show? Which two times?',
+         ['The bar chart shows how long … use their phones', 'on school days and at the weekend']),
+        ('Overview', 'Start with <b>Overall, …</b> Say the most common phone time for each part of the week.', 'What is the main point?',
+         ['Overall, phone time is usually … on school days', 'but … at the weekend']),
+        ('Details 1<br>School days', 'Give the numbers for school days.', 'How many students use their phones for 1–2 hours?',
+         ['On school days, twelve students use their phones for …', 'eight use them for less than one hour', 'Only three students …']),
+        ('Details 2<br>Weekend', 'Give the numbers for the weekend.', 'What changes at the weekend?',
+         ['At the weekend, eleven students …', 'ten use them for over three hours', 'Only two students …']),
     ],
     model=[
-        'Dear Leo,',
-        'I am writing to say sorry about the file I sent you this afternoon.',
-        'I checked my first message and saw that I attached last week’s notes by mistake. I have now sent you the right document. It is called Friday Project, and it is a PDF.',
-        'Could you check which picture we need to add to the first page?',
-        'If the file does not open on your phone, please send me a text. I can bring a printed copy to school tomorrow.',
-        'Thanks for your help.',
-        'Best wishes,<br>Nhi',
+        'The bar chart shows the daily phone time of 30 students on school days and at the weekend.',
+        'Overall, phone time is usually one to two hours on school days, but two to three hours at the weekend.',
+        'On school days, twelve students use their phones for one to two hours, and eight use them for less than one hour. Only three use them for over three hours.',
+        'At the weekend, eleven students use their phones for two to three hours, and ten use them for over three hours. Only two use them for less than an hour.',
     ], secs=900, mn=80, mx=100,
 )
 W2 = dict(

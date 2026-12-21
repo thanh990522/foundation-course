@@ -5,6 +5,7 @@ Passage 3 kept from the draft (U.S. National Park Service, Ellis Island)."""
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
+from chart import task_text  # Writing Task 1 prompt (IELTS Academic, basic level)
 
 N = 22
 LESSON = dict(
@@ -284,28 +285,26 @@ P3_MCQ = [
 
 # ---------------- writing ----------------
 W1 = dict(
-    sub='Task 1 · Letter about an old family photo (80–100 words)', h='Task 1 · Look what I found!',
-    task='You found an old family photo.<br>Write a letter to your cousin, Mai. In your letter:<ul><li>say who was in the photo</li><li>say when or where it was taken (use <b>was / were</b>)</li><li>tell her one thing you learned about a person in the photo, and ask her a question</li></ul>Begin your letter <b>Dear Mai,</b><br><i>Write 80–100 words.</i>',
+    sub='Task 1 · When were they born? (80–100 words)', h='Task 1 · Months of birth in Class 9C',
+    task=task_text('The bar chart below shows the months when the 30 students in Class 9C were born.'),
+    chart=dict(kind='bar', title='When the 30 students in Class 9C were born', unit='Number of students, by months of birth', what='students',
+               cat_head='Months of birth', cats=['January–March', 'April–June', 'July–September', 'October–December'],
+               series=[('Students', [9, 7, 10, 4])], max=12, step=2),
     outline=[
-        ('Opening', 'Greet Mai and say why you are writing.', 'What did I find?',
-         ['Dear Mai,', 'I am writing because I found …', 'in the old family album']),
-        ('Paragraph 1<br>The photo', 'Say who was in the photo and when or where it was taken (<b>was / were</b>).', 'Who was there? When was it?',
-         ['It was from …', 'The bride was … / The groom was …', 'The other people were …']),
-        ('Paragraph 2<br>What I learned', 'Tell her one thing you learned about a person in the photo.', 'What did I learn? Who told me?',
-         ['… told me that …', 'I also learned that …', 'was born in …']),
-        ('Paragraph 3<br>A question', 'Ask Mai one question.', 'What do I want to know?',
-         ['Do you have any other photos …?', 'Do you remember …?']),
-        ('Closing', 'Say you hope to see her and sign your name.', 'How do I end a letter to my cousin?',
-         ['I hope to see you soon.', 'Love,', 'your first name']),
+        ('Introduction', 'One or two sentences: what does the chart show? Say how the months are grouped.', 'What does the chart show? Who are the people?',
+         ['The bar chart shows when … were born', 'The months are in four groups of three.']),
+        ('Overview', 'Start with <b>Overall, …</b> Say which part of the year is big and which is small. No numbers here.', 'What is the main point?',
+         ['Overall, most of the students were born in …', 'only a few were born …']),
+        ('Details 1<br>Big groups', 'Give the numbers for the two biggest groups. Use <b>were born between … and …</b>.', 'Which months have the most birthdays?',
+         ['Ten students were born between July and September', 'nine students were born between …']),
+        ('Details 2<br>Small groups', 'Give the numbers for the other two groups.', 'Which group is the smallest?',
+         ['Seven students were born between …', 'Only four students were born …', 'so this is the smallest group']),
     ],
     model=[
-        'Dear Mai,',
-        'I am writing because I found an old photo in the family album.',
-        'It was from Grandpa and Grandma’s wedding in September. The bride was Grandma, and Grandpa was the young man with a large umbrella. The other people were their friends from the village.',
-        'Aunt Lan told me that the guests walked together to the hall. I also learned that Grandpa was born in Hue and that his first home was near a river.',
-        'Do you have any other photos from that day?',
-        'I hope to see you soon.',
-        'Love,<br>Minh',
+        'The bar chart shows when the 30 students in Class 9C were born. The months are in four groups of three.',
+        'Overall, most of the students were born in the first nine months of the year, and only a few were born at the end of the year.',
+        'Ten students were born between July and September, and nine students were born between January and March.',
+        'Seven students were born between April and June. Only four students were born between October and December, so this is the smallest group.',
     ], secs=900, mn=80, mx=100,
 )
 W2 = dict(

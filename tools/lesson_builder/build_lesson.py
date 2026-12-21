@@ -274,31 +274,13 @@ pb = card("r3b15", "Questions 28–31", "Multiple choice") + ibox("QUESTIONS 28�
 out.append(qt(["Questions 23–27", "Questions 28–31"], [pa, pb]) + "</div></div></section>")
 
 # ================= WRITING =================
-def kw(words):
-    """Keyword chips under "What to write" (IELTS phrases + lesson words)."""
-    return ('<div class="kw"><span class="kw-h">🔑 Keywords</span>' + "".join(f"<span>{w}</span>" for w in words) + "</div>") if words else ""
-
-
-def writing(sid, W, wid, kind, on):
-    rows = "".join(f"<tr><td><b>{r[0]}</b></td><td>{r[1]}{kw(r[3] if len(r) > 3 else [])}</td><td>{r[2]}</td></tr>" for r in W["outline"])
-    mins = W["secs"] // 60
-    model = "".join(f"<p>{p}</p>" for p in W["model"])
-    return (sub(sid, "Writing", W["sub"], on) + f'<article class="card"><p class="strand">Writing {kind} · about {mins} minutes</p><h3>{W["h"]}</h3>'
-            + ibox("TASK", W["task"]) + '<h3 class="sec">1 · Plan with the outline</h3><div class="table-scroll"><table class="gt"><thead><tr><th scope="col">Part</th>'
-            '<th scope="col">What to write</th><th scope="col">Ask yourself</th></tr></thead><tbody>' + rows + "</tbody></table></div>"
-            f'<textarea class="notes" id="{wid}-plan" aria-label="Plan" placeholder="Your plan: key ideas for each part (notes only)."></textarea>'
-            f'<h3 class="sec">2 · Write your answer</h3><p><span class="timer" data-secs="{W["secs"]}">⏱ <span>writing</span><output>{mins}:00</output>'
-            '<button type="button" data-start>▶ Start</button><button type="button" data-stop>Reset</button></span></p>'
-            f'<textarea class="essay" id="{wid}" data-min="{W["mn"]}" data-max="{W["mx"]}" aria-label="Your writing" placeholder="Write your full answer here."></textarea>'
-            f'<div class="actions"><output>0 words</output><button class="download" type="button" data-target="{wid}">Download .txt (text + feedback)</button></div>'
-            f'<h3 class="sec">3 · Feedback</h3><div class="fbbox"><textarea class="notes" id="{wid}-fb" aria-label="Feedback" placeholder="Feedback: one strong sentence ✔ · one to improve ✎ · one new word ➕"></textarea></div>'
-            f'<details class="model"><summary>📄 Bài mẫu hoàn chỉnh · Full model answer (mở sau khi viết xong)</summary><div class="answer">{model}</div></details></article></div>')
-
-
-out.append(panel("p-writing", "Writing", "Task 1 letter (80–100) · Task 2 opinion (150–180)"))
-out.append(subtabs("writing", [("writing1", "Task 1 · letter"), ("writing2", "Task 2 · opinion")]))
-out.append(writing("writing1", C.W1, "w1", "Task 1 · letter", True))
-out.append(writing("writing2", C.W2, "w2", "Task 2 · opinion", False) + "</div></section>")
+# Task 1 = IELTS Academic style chart description (teacher 21/12/2026); the renderer and chart CSS/JS live in chart.py.
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import chart as CH
+out.append(panel("p-writing", "Writing", CH.PANEL_TAG_29 if int(N) >= 29 else CH.PANEL_TAG))
+out.append(subtabs("writing", [("writing1", "Task 1 · chart"), ("writing2", "Task 2 · opinion")]))
+out.append(CH.writing_html("writing1", C.W1, "w1", "Task 1 · chart", True))
+out.append(CH.writing_html("writing2", C.W2, "w2", "Task 2 · opinion", False) + "</div></section>")
 
 # ================= SPEAKING =================
 def wl(n, q, vn, frame, chips, sample):

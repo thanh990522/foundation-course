@@ -4,6 +4,7 @@ Listening: VOA LLE Lesson 22 + Lesson 45 transcripts (voa/24_p1.txt, 24_p2.txt).
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
+from chart import task_text  # Writing Task 1 prompt (IELTS Academic, basic level)
 
 N = 24
 LESSON = dict(
@@ -273,28 +274,26 @@ P3_MCQ = [
 
 # ---------------- writing ----------------
 W1 = dict(
-    sub='Task 1 · Letter about a holiday (80–100 words)', h='Task 1 · Our plans changed!',
-    task='Write a letter to your friend, Alex, about a holiday when your plans changed. In your letter:<ul><li>explain what you planned to do</li><li>say what you did instead and who helped you (use <b>didn’t</b> and <b>Who …?</b>)</li><li>ask Alex about his last trip</li></ul>Begin your letter <b>Dear Alex,</b><br><i>Write 80–100 words.</i>',
+    sub='Task 1 · Summer holiday places (80–100 words)', h='Task 1 · Where did they go last summer?',
+    task=task_text('The bar chart below shows where the 30 students in Class 8A went on holiday last summer.'),
+    chart=dict(kind='bar', title='Where the 30 students in Class 8A went on holiday last summer', unit='Number of students', what='students',
+               cat_head='Holiday', cats=['The beach', 'Their grandparents’ village', 'The mountains', 'Another country', 'Did not go away'],
+               series=[('Students', [11, 8, 5, 2, 4])], max=12, step=2),
     outline=[
-        ('Opening', 'Greet Alex and say why you are writing.', 'Why am I writing?',
-         ['Dear Alex,', 'Thank you for your letter.', 'I want to tell you about …']),
-        ('Paragraph 1<br>The plan', 'Explain what you planned to do and what went wrong (<b>didn’t</b>).', 'What did we plan? What happened?',
-         ['We planned to …', 'but our train arrived late', 'We didn’t … until …']),
-        ('Paragraph 2<br>What we did instead', 'Say what you did instead and who helped you.', 'Who helped us? What did we do?',
-         ['My sister found …', 'The owner drew us a map', 'so the next morning we …']),
-        ('Paragraph 3<br>Questions', 'Ask Alex about his last trip (<b>Who …?</b>).', 'What do I want to know about his trip?',
-         ['Who planned your last holiday?', 'Did everything go well?']),
-        ('Closing', 'Ask him to write back and sign your name.', 'How do I end a letter to a friend?',
-         ['Please write soon.', 'Best wishes,', 'your first name']),
+        ('Introduction', 'One or two sentences: what does the chart show? Use the past simple.', 'What does the chart show? When?',
+         ['The bar chart shows where … went on holiday …', 'It also shows how many students did not go away.']),
+        ('Overview', 'Start with <b>Overall, …</b> Say the most and the least popular place. No numbers here.', 'What is the main point?',
+         ['Overall, the beach was the most popular place', '… was the least popular']),
+        ('Details 1<br>Popular places', 'Give the numbers for the top three places. Use <b>went / visited</b>.', 'Where did most students go?',
+         ['Eleven students went to the beach', 'eight students visited …', 'Together, that was nineteen students.']),
+        ('Details 2<br>Other answers', 'Give the other numbers. Use <b>did not</b>.', 'Who did not go away?',
+         ['Only two students travelled to another country.', 'Four students did not go away at all', 'they stayed at home']),
     ],
     model=[
-        'Dear Alex,',
-        'Thank you for your letter. I want to tell you about our trip to the sea last week.',
-        'We planned to join a walking tour on our first afternoon, but our train arrived late. We didn’t get to the hotel until four.',
-        'My sister found a small café by the harbour, and we watched the boats come in. The owner drew us a map, so the next morning we explored the old streets.',
-        'Who planned your last holiday? Did everything go well?',
-        'Please write soon.',
-        'Best wishes,<br>Lan',
+        'The bar chart shows where the 30 students in Class 8A went on holiday last summer. It also shows how many students did not go away.',
+        'Overall, the beach was the most popular place, and another country was the least popular.',
+        'Eleven students went to the beach, and eight students visited their grandparents’ village. Together, that was nineteen students. Five students went to the mountains.',
+        'Only two students travelled to another country. Four students did not go away at all, and they stayed at home during the holiday.',
     ], secs=900, mn=80, mx=100,
 )
 W2 = dict(

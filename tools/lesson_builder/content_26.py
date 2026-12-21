@@ -4,6 +4,7 @@ Listening: VOA LLE Lesson 11 + Lesson 13 transcripts (voa/26_p1.txt, 26_p2.txt).
 import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import *
+from chart import task_text  # Writing Task 1 prompt (IELTS Academic, basic level)
 
 N = 26
 LESSON = dict(
@@ -274,28 +275,26 @@ P3_MCQ = [
 
 # ---------------- writing ----------------
 W1 = dict(
-    sub='Task 1 · Letter to a former neighbour (80–100 words)', h='Task 1 · Our old area has changed!',
-    task='Write a letter to a former neighbour, Linh, about how your area has changed. In your letter:<ul><li>describe two things people <b>used to</b> do</li><li>say what has changed and why you like it</li><li>say what you miss and invite Linh to visit</li></ul>Begin your letter <b>Dear Linh,</b><br><i>Write 80–100 words.</i>',
+    sub='Task 1 · Travelling to school: then and now (80–100 words)', h='Task 1 · How did grandparents use to travel?',
+    task=task_text('The bar chart below shows how 30 students’ grandparents used to travel to school, and how the 30 students travel to school today.'),
+    chart=dict(kind='bar', title='How 30 grandparents used to travel to school, and how their grandchildren travel today', unit='Number of people',
+               what='people', cat_head='Transport', cats=['On foot', 'By bike', 'By bus', 'By motorbike'],
+               series=[('Grandparents (in the past)', [17, 11, 2, 0]), ('Students (today)', [4, 9, 5, 12])], max=18, step=3),
     outline=[
-        ('Opening', 'Greet Linh and say why you are writing.', 'Why am I writing?',
-         ['Dear Linh,', 'Here is some news about …', 'our old area']),
-        ('Paragraph 1<br>The past', 'Describe two things people <b>used to</b> do.', 'What did we use to do?',
-         ['Do you remember …?', 'We used to …', 'On Fridays, we used to …']),
-        ('Paragraph 2<br>The change', 'Say what has changed and why you like it.', 'What is new? Why is it better?',
-         ['There is a new … now.', 'I like it because …', 'I can … in six minutes']),
-        ('Paragraph 3<br>Miss &amp; invite', 'Say what you miss and invite Linh to visit.', 'What do I miss? When can she come?',
-         ['But I still miss …', 'Would you like to visit …?', 'this summer']),
-        ('Closing', 'Say you hope to see her and sign your name.', 'How do I end a friendly letter?',
-         ['I hope to see you soon.', 'Best wishes,', 'your first name']),
+        ('Introduction', 'One sentence: what does the chart compare? Use <b>used to</b> for the past.', 'What does the chart compare? Which two groups?',
+         ['The bar chart compares how … used to travel to school', 'with how their grandchildren travel today']),
+        ('Overview', 'Start with <b>Overall, …</b> Say the main way of travelling then and now. No numbers here.', 'What is the main change?',
+         ['Overall, most grandparents used to walk or cycle', 'but today the motorbike is the most common way']),
+        ('Details 1<br>In the past', 'Give the numbers for the grandparents. Use <b>used to</b>.', 'How did they use to travel?',
+         ['In the past, seventeen grandparents used to walk to school', 'eleven used to cycle', 'none of them used to go by motorbike']),
+        ('Details 2<br>Today', 'Give the numbers for the students today. Use the present simple.', 'How do students travel now?',
+         ['Today, twelve students go to school by motorbike', 'nine students cycle', 'Only four students walk']),
     ],
     model=[
-        'Dear Linh,',
-        'Here is some news about our old area.',
-        'Do you remember the little ferry near our old school? We used to run to the river when we heard the bell. On Fridays, we used to buy fruit from a woman beside the boat.',
-        'There is a new bridge now. I like it because I can cycle to school in six minutes.',
-        'But I still miss the long chats we had while we waited for the ferry. Would you like to visit me this summer?',
-        'I hope to see you soon.',
-        'Best wishes,<br>Mai',
+        'The bar chart compares how 30 grandparents used to travel to school with how their grandchildren travel to school today.',
+        'Overall, most grandparents used to walk or cycle, but today the motorbike is the most common way for students.',
+        'In the past, seventeen grandparents used to walk to school, and eleven used to cycle. Only two used to take the bus, and none of them used to go by motorbike.',
+        'Today, twelve students go to school by motorbike, and nine students cycle. Only four students walk, and five students take the bus.',
     ], secs=900, mn=80, mx=100,
 )
 W2 = dict(
