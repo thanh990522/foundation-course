@@ -278,8 +278,13 @@ out.append(qt(["Questions 23–27", "Questions 28–31"], [pa, pb]) + "</div></d
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import chart as CH
 out.append(panel("p-writing", "Writing", CH.PANEL_TAG_29 if int(N) >= 29 else CH.PANEL_TAG))
-out.append(subtabs("writing", [("writing1", "Task 1 · chart"), ("writing2", "Task 2 · opinion")]))
-out.append(CH.writing_html("writing1", C.W1, "w1", "Task 1 · chart", True))
+import theory as TY, theory_data
+THD = getattr(C, "TH", None) or theory_data.TH.get(int(N))  # Writing theory tabs: TH in content_NN.py (L29+) or theory_data.py
+TY.check(THD, N)
+out.append(subtabs("writing", TY.SUBTABS))
+out.append(TY.theory1_html(C.W1, THD, on=True))
+out.append(CH.writing_html("writing1", C.W1, "w1", "Task 1 · chart", False))
+out.append(TY.theory2_html(C.W2, THD))
 out.append(CH.writing_html("writing2", C.W2, "w2", "Task 2 · opinion", False) + "</div></section>")
 
 # ================= SPEAKING =================

@@ -23,12 +23,14 @@ def add_css(s, anchor):
 def lesson(n):
     f = next((REPO / "lessons").glob(f"Lesson{n:02d}_*.html"))
     s = f.read_text(encoding="utf-8")
-    a = s.index('<div class="sub on" id="s-writing1">'); b = s.index('<div class="sub" id="s-writing2"', a)
+    a = re.search(r'<div class="sub( on)?" id="s-writing1">', s).start(); b = s.index('<div class="sub" id="s-writing2"', a)
     assert 'id="w1"' in s[a:b], f"L{n}: no w1 box"
-    s = s[:a] + CH.writing_html("writing1", W1[n], "w1", "Task 1 · chart", True) + s[b:]
+    on = 'id="s-w1theory"' not in s  # with the theory tabs (patch_theory.py) Task 1 · theory is the open sub-tab
+    b2 = s.index('<div class="sub" id="s-w2theory"', a) if 'id="s-w2theory"' in s[a:b] else b
+    s = s[:a] + CH.writing_html("writing1", W1[n], "w1", "Task 1 · chart", on) + s[b2:]
     s = re.sub(r'(<section class="panel" id="p-writing"><div class="wrap"><div class="unit-head"><h2>Writing</h2><span class="tag">)[^<]*(</span>)',
                lambda m: m.group(1) + CH.PANEL_TAG + m.group(2), s, count=1)
-    s = re.sub(r'(data-sub="writing1"><span class="dot">1</span>)Task 1 · [a-z]+', r"\1Task 1 · chart", s, count=1)
+    s = re.sub(r'(data-sub="writing1"><span class="dot">\d</span>)Task 1 · [a-z]+', r"\1Task 1 · chart", s, count=1)
     s = add_css(s, ".kw{display:flex")
     f.write_text(s, encoding="utf-8")
     print(f.name, "ok")

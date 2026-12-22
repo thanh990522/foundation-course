@@ -39,7 +39,7 @@ Thầy yêu cầu (20/12/2026): "lần sau làm thì phải ghi nhớ". Mọi b�
 | Grammar | 3 bảng lý thuyết (đáp án tô bằng `[[...]]`) + "Lỗi hay gặp" 6 dòng · luyện tập gp1 **8 MCQ** · gp1b **8 câu gõ** (có G1–G6 của syllabus) · gp2 **6 câu viết lại** · gp3 **6 câu sửa lỗi** |
 | Listening | **Audio VOA thật**, lưu ở `audio/LNN_p1.mp3`, `audio/LNN_p2.mp3` (24 kHz mono 40 kbps: `ffmpeg -ar 24000 -ac 1 -b:a 40k`). **Part 1: 1 ví dụ + 10 chỗ trống** (3 nhóm) · **Part 2: 7 câu A/B/C** · mỗi part có transcript, tô `<mark>` đúng chỗ có đáp án |
 | Reading | **P1** = bài đọc syllabus + đoạn viết tiếp, **215–270 từ**: 6 TFNG (R4 nằm trong đây) + 6 điền câu (R2, R3). **P2** = **274–309 từ**, đoạn A–E: 5 câu nối đoạn + tóm tắt 5 chỗ trống với word list A–H. **P3** = **380–420 từ**, dữ kiện thật có nguồn: 5 câu nối vế A–G + 4 MCQ |
-| Writing | Chỉ bảng outline (không role-play), **mỗi dòng có 🔑 Keywords** ở cột What to write · **Task 1 = mô tả biểu đồ kiểu IELTS Academic, mức cơ bản, 80–100 từ** (cột / đường / bảng, số liệu khảo sát mẫu; outline 4 dòng) · **Task 2 opinion 150–180 từ** (outline 5 dòng) · đồng hồ, đếm chữ, ô feedback, bài mẫu đúng độ dài và đúng format IELTS (mục 2b) |
+| Writing | **4 tab con: Task 1 · theory → Task 1 · chart → Task 2 · theory → Task 2 · opinion** (tab lý thuyết mở đầu tiên, mục 2c) · Chỉ bảng outline (không role-play), **mỗi dòng có 🔑 Keywords** ở cột What to write · **Task 1 = mô tả biểu đồ kiểu IELTS Academic, mức cơ bản, 80–100 từ** (cột / đường / bảng, số liệu khảo sát mẫu; outline 4 dòng) · **Task 2 opinion 150–180 từ** (outline 5 dòng) · đồng hồ, đếm chữ, ô feedback, bài mẫu đúng độ dài và đúng format IELTS (mục 2b) |
 | Speaking | **Part 1: 5 câu** · **Part 2: cue card "Describe …"** (3 gạch đầu dòng + "and explain …"), 4 dòng gợi ý và bài mẫu khoảng 140–170 từ · **Part 3: 3 câu**. Mỗi câu có 4 cụm `.wl` và câu mẫu. **Không dùng tranh, bảng vẽ, trò đoán, khảo sát** (mục 2b) |
 | Test | **20 câu**, gắn mã syllabus **V1–V5, G1–G6, T1, T2**; câu gõ chấp nhận các cách viết đúng (didn't / did not …) |
 
@@ -68,6 +68,18 @@ Thầy yêu cầu (20/12/2026): "lần sau làm thì phải ghi nhớ". Mọi b�
 - **Không có hoạt động tranh** trong Speaking: không hỏi đáp theo tranh, không bảng vẽ (canvas), không "đoán xem là ai/nghề gì", không khảo sát. Sản phẩm nói của syllabus kiểu "hỏi đáp theo tranh / kể theo tranh" phải chuyển thành câu hỏi Part 1–3 và cue card "Describe …". Builder đã bỏ hẳn biến `PICTURE`/`PIC_QA`.
 - `run.sh` in dòng **`IELTS check: OK`**; nếu ra `FIX …` thì sửa nội dung rồi build lại.
 
+## 2c. Tab lý thuyết Writing (thầy yêu cầu 22/12/2026, áp dụng L01–L28 và mọi bài sau)
+
+- Mỗi bài có **"Task 1 · theory" đặt trước "Task 1 · chart"** và **"Task 2 · theory" đặt trước "Task 2 · opinion"**, để học sinh xem lại khi cần. Tab "Task 1 · theory" là tab mở sẵn khi vào Writing.
+- Lý thuyết gồm **từ vựng và cấu trúc đủ để làm bài**:
+  - **Task 1:** mục tiêu · 4 bước làm bài · bố cục 4 đoạn có khung câu (tự đổi theo biểu đồ cột / đường / bảng, 1 hay 2 nhóm) · từ vựng về biểu đồ · từ vựng của đề · bảng cấu trúc (dòng ★ là ngữ pháp của bài) · số → chữ của biểu đồ · lỗi hay gặp · checklist.
+  - **Task 2:** đề và dạng đề (agree/disagree · What is your opinion? · Which do you prefer?) · 4 bước · bố cục 4–5 đoạn theo outline · từ vựng của đề · cấu trúc (dòng ★ là ngữ pháp của bài) · lỗi hay gặp · checklist.
+- Phần chung nằm ở `tools/lesson_builder/theory.py`. Phần riêng mỗi bài là dict `TH` (t1_words, t1_gram, t1_err, t2_words, t2_gram, t2_err):
+  - L01–L28: `tools/lesson_builder/theory_data.py`; **từ L29: viết `TH = dict(...)` trong `content_NN.py`** (builder dừng nếu thiếu).
+  - Ngữ pháp ★ theo `grammar` của bài trong syllabus. Câu ví dụ nói về người/vật khác, **không chép câu của bài mẫu**.
+- L18+ do `build_lesson.py` sinh. L01–L17 ghi bằng `python3 tools/lesson_builder/patch_theory.py [số bài]` (Task 2 đọc từ chính trang). Sửa `theory.py` xong: chạy `patch_theory.py` (gồm L14, vì builder copy phần đầu trang L14 có CSS lý thuyết) rồi `run.sh 18 … 28`.
+- Trên điện thoại (≤ 600px) bảng lý thuyết hiện thành từng khối dọc, từ vựng 2 cột. Sửa CSS xong phải chụp màn hình desktop và mobile.
+
 ## 3. Quy trình build một bài (công cụ ở `tools/lesson_builder/`)
 
 1. **Đọc dữ liệu syllabus** của bài trong `plan/syllabus_42.json`:
@@ -86,6 +98,7 @@ Thầy yêu cầu (20/12/2026): "lần sau làm thì phải ghi nhớ". Mọi b�
    - Bài mới (từ L29) không có `drafts.json`, nên viết thẳng WARMUP, GP1, P3 trong file.
    - Bài mẫu writing luôn viết thẳng trong `W1['model']`, `W2['model']` (danh sách đoạn; L18–L28 đã bỏ `writing_models()`).
    - `W1` phải có `chart=dict(...)` và `task=task_text('…')` (`from chart import task_text`, xem `content_28.py`).
+   - Có `TH = dict(t1_words=…, t1_gram=…, t1_err=…, t2_words=…, t2_gram=…, t2_err=…)` cho tab lý thuyết (mục 2c, mẫu ở `theory_data.py`).
 5. **Build và kiểm tra:** `tools/lesson_builder/run.sh NN`.
    - Lệnh này ghi `lessons/LessonNN_*.html`, in số chữ P1/P2/P3/W1/W2/cue, kiểm tra từ vựng không trùng.
    - Rồi chạy Playwright (`check.js`). Kết quả phải đủ cả các điều sau:
