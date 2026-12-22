@@ -17,14 +17,14 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 | Speaking | Part 1 · Part 2 (cue card “Describe …”) · Part 3 — không role-play, không dùng tranh / bảng vẽ |
 | Test | 20 câu |
 
-Độ dài đề xuất (theo dải reading của syllabus: 119–131 → 150–159 → 182–193 từ):
+Độ dài từng khối (theo dải reading của syllabus: 119–131 → 150–159 → 182–193 từ):
 
 | Khối | Reading P3 | Writing Task 1 | Writing Task 2 |
 |---|---|---|---|
 | L15–L28 | 380–420 từ | 80–100 từ | 150–180 từ |
 | L29–L42 | 420–480 từ | 100–120 từ | 180–220 từ |
 
-> Đề xuất độ dài cho L29–L42 là gợi ý, thầy duyệt trước khi build.
+> Độ dài cho L29–L42: thầy đã duyệt ngày 22/12/2026 (áp dụng từ Lesson 29).
 
 ## Quy trình build mỗi bài
 

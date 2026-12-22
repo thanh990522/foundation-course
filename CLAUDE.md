@@ -44,7 +44,7 @@ Thầy yêu cầu (20/12/2026): "lần sau làm thì phải ghi nhớ". Mọi b�
 | Test | **20 câu**, gắn mã syllabus **V1–V5, G1–G6, T1, T2**; câu gõ chấp nhận các cách viết đúng (didn't / did not …) |
 
 - **Tổng mỗi bài:** **46 ô gõ + 50 câu trắc nghiệm**. Script kiểm tra phải ra đúng 46/46 và 50/50.
-- **Độ dài cho L29–L42** (gợi ý trong `ROADMAP.md`, thầy duyệt trước khi build): P3 420–480 từ, Task 1 (biểu đồ) 100–120 từ, Task 2 180–220 từ.
+- **Độ dài cho L29–L42** (thầy đã duyệt 22/12/2026, bảng trong `ROADMAP.md`): P3 420–480 từ, Task 1 (biểu đồ) 100–120 từ, Task 2 180–220 từ. `run.sh` tự kiểm tra Task 1/Task 2 theo mức này từ L29.
 
 ## 2b. Chuẩn IELTS cho bài mẫu Writing & Speaking (thầy yêu cầu 21/12/2026, áp dụng cho mọi bài)
 
