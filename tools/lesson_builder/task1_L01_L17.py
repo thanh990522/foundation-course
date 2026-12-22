@@ -344,3 +344,16 @@ REVIEW['C'] = dict(
            'Nine students like English best, and seven students like Maths best. Together, these two subjects are the favourites of sixteen students, more than half of the class.',
            'Six students like PE best, and five students like Art best. Only three students say that History is their favourite subject.'],
     mn=80, mx=100, extra=[16], halves=True)
+
+# ---------------- Writing & Speaking Test L01–L14 (lessons/Writing_Speaking_Test_L01-L14.html) ----------------
+# A test page: the students see the task and the chart only. 'model' is for the teacher (marking), not shown on the page.
+TEST = dict(
+    intro='The bar chart below shows the main free-time activity of 30 students on weekdays and at the weekend.',
+    chart=dict(kind='bar', title='Main free-time activity of 30 students on weekdays and at the weekend', unit='Number of students', what='students',
+               cat_head='Activity', cats=['Watching TV or videos', 'Playing sport', 'Meeting friends', 'Reading', 'Helping at home'],
+               series=[('On weekdays', [11, 5, 3, 6, 5]), ('At the weekend', [6, 9, 8, 3, 4])], max=12, step=2),
+    model=['The bar chart shows the main free-time activity of 30 students on weekdays and at the weekend.',
+           'Overall, watching TV or videos is the most popular activity on weekdays, but at the weekend playing sport is the most popular.',
+           'On weekdays, eleven students watch TV or videos, and six students read. Five students play sport, five help at home, and only three meet their friends.',
+           'At the weekend, nine students play sport and eight meet their friends. Only six students watch TV or videos, four help at home, and just three read.'],
+    mn=80, mx=100)

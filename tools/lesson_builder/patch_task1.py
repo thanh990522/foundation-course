@@ -1,13 +1,14 @@
 # -*- coding: utf-8 -*-
 """Write the chart Writing Task 1 (data: task1_L01_L17.py) into Lesson01–Lesson17 and the Review page, and put the
 chart CSS (chart.CSS) in each page head. L18+ get the same HTML from build_lesson.py.
-usage: python3 tools/lesson_builder/patch_task1.py [1 2 … 17 review]   (default: all)"""
+usage: python3 tools/lesson_builder/patch_task1.py [1 2 … 17 review test]   (default: all)
+"test" = Writing Task 1 of lessons/Writing_Speaking_Test_L01-L14.html (task + chart only, no model on the page)."""
 import re, sys, pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import chart as CH
-from task1_L01_L17 import W1, REVIEW
+from task1_L01_L17 import W1, REVIEW, TEST
 
 REPO = HERE.parents[1]
 OLD_CSS = re.compile(r"\.ch\{position:relative.*?\.ch-tbl tbody th\{font-weight:600\}(@media\(max-width:600px\)\{\.ch\{padding.*?white-space:nowrap\}\})?")  # one line only (no re.S)
@@ -61,7 +62,26 @@ def review():
     print(f.name, "ok")
 
 
+def test():
+    f = REPO / "lessons/Writing_Speaking_Test_L01-L14.html"
+    s = f.read_text(encoding="utf-8")
+    a = s.index('<div class="task"><span class="lbl">TASK 1</span>'); b = s.index('<div class="write" data-write="w1', a)
+    new = (f'<div class="task"><span class="lbl">TASK 1</span>\n<p>{TEST["intro"]}</p>\n<p>{CH.TASK_EN}</p>\n'
+           f'{CH.chart_html(TEST["chart"], "ch-test1")}{CH.JS}\n<p class="limit">Write {TEST["mn"]}–{TEST["mx"]} words.</p>\n</div>\n')
+    s = s[:a] + new + s[b:]
+    s = re.sub(r'<span class="meta">[A-Za-z]+ · about 15 minutes · 80–100 words</span>', '<span class="meta">Chart · about 15 minutes · 80–100 words</span>', s, count=1)
+    # new storage slot, so an old letter draft does not appear in the chart task
+    s = s.replace('<div class="write" data-write="w1" ', '<div class="write" data-write="w1chart" ')
+    s = s.replace('id === "w1" ?', 'id.slice(0, 2) === "w1" ?')
+    s = s.replace('<textarea aria-label="Your letter to Tom" placeholder="Dear Tom,"></textarea>', '<textarea aria-label="Your chart report" placeholder="Write your report here."></textarea>')
+    if "--ink-soft:" not in s:  # chart.CSS uses the lesson ink / line tokens
+        s = s.replace(":root{--ink:#1e2a3a;--soft:#56627a;", ":root{--ink:#1e2a3a;--soft:#56627a;--ink-soft:#56627a;--line-soft:#eceff5;", 1)
+    s = add_css(s, "footer{max-width:1180px;")
+    f.write_text(s, encoding="utf-8")
+    print(f.name, "ok")
+
+
 if __name__ == "__main__":
-    args = sys.argv[1:] or [str(n) for n in range(1, 18)] + ["review"]
+    args = sys.argv[1:] or [str(n) for n in range(1, 18)] + ["review", "test"]
     for x in args:
-        review() if x == "review" else lesson(int(x))
+        review() if x == "review" else test() if x == "test" else lesson(int(x))
