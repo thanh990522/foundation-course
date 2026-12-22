@@ -39,7 +39,7 @@ def lesson(n):
 def review():
     f = REPO / "lessons/Review_L01-L14.html"
     s = f.read_text(encoding="utf-8")
-    starts = [m.start() for m in re.finditer(r'<article class="card"><p class="strand">Writing Task 1 · ', s)]
+    starts = [m.start() for m in re.finditer(r'<article class="card"><p class="strand">Writing Task 1 · (?!theory)', s)]
     assert len(starts) == 3, starts
     for key, a in reversed(list(zip("ABC", starts))):
         b = s.index("</article>", a) + len("</article>")

@@ -400,3 +400,51 @@ TH[28] = T(  # just / already / yet / still, get
     [("I have just / already + V3", "Vừa / đã làm xong", "I have just finished my part, and Nam has already checked it."),
      ("… haven’t + V3 yet · still haven’t + V3", "Chưa / vẫn chưa", "We haven’t finished the poster yet.")],
     ("I have finished already my part.", "I have already finished my part.", "already đứng giữa have và V3."))
+
+
+# ---------------- Review L01–L14 (lessons/Review_L01-L14.html): three topics, one theory tab per task ----------------
+REVIEW_TH = dict(
+    topics=[("A", "Clothes &amp; appearance (L03–L04)"), ("B", "Eating out (L10)"), ("C", "School &amp; studying (L12)")],
+    t1_plan=[
+        ["<b>A</b> · Favourite colours for clothes", "Biểu đồ cột, 2 nhóm (boys / girls)", "Màu phổ biến nhất của nam và của nữ (không số)",
+         "Nhóm nam: các màu từ nhiều đến ít", "Nhóm nữ: các màu từ nhiều đến ít + chỗ giống / khác nhóm nam"],
+        ["<b>B</b> · Drinks at a café", "Bảng: 4 đồ uống (hàng) × 3 lớp (cột)", "Đồ uống phổ biến nhất ở cả ba lớp",
+         "Đồ uống được chọn nhiều: đọc một hàng qua ba lớp", "Đồ uống được chọn ít + lớp nào khác các lớp còn lại"],
+        ["<b>C</b> · Favourite school subjects", "Biểu đồ cột, 1 nhóm", "Môn phổ biến nhất và ít phổ biến nhất",
+         "2–3 môn được chọn nhiều nhất (có thể cộng lại)", "Các môn còn lại"]],
+    t1_chart_words=[("table", "bảng số liệu"), ("column / row", "cột / hàng"), ("in each class", "ở mỗi lớp"),
+                    ("in all three classes", "ở cả ba lớp"), ("the second choice", "lựa chọn thứ hai")],
+    t1_words=dict(
+        A=[("favourite colour", "màu yêu thích"), ("clothes", "quần áo"), ("boys / girls", "các bạn nam / nữ"), ("black / blue / white", "đen / xanh dương / trắng"),
+           ("pink / red", "hồng / đỏ"), ("like … best", "thích … nhất"), ("no boys / no girls", "không bạn nam / nữ nào"), ("two each", "mỗi màu hai bạn")],
+        B=[("drink", "đồ uống"), ("café", "quán cà phê"), ("milk tea", "trà sữa"), ("fruit juice", "nước ép trái cây"), ("smoothie", "sinh tố"),
+           ("water", "nước lọc"), ("would like to have", "muốn uống, muốn dùng"), ("30 students in each class", "mỗi lớp 30 học sinh")],
+        C=[("school subject", "môn học"), ("English / Maths", "tiếng Anh / Toán"), ("PE", "thể dục"), ("Art / History", "Mỹ thuật / Lịch sử"),
+           ("favourite subject", "môn yêu thích"), ("choose one subject", "chọn một môn"), ("more than half of the class", "hơn một nửa lớp")]),
+    t1_gram=[
+        ("số + boys / girls + like + N + best", "Hiện tại đơn (L06) với like: lựa chọn yêu thích", "Four girls like green best."),
+        ("no + N số nhiều + V", "Số 0", "No girls choose brown."),
+        ("số + students + would like + N", "Mong muốn (L10), đề B", "Eleven students in Class 9A would like hot chocolate."),
+        ("số + in Class 6A, số + in Class 7A and số + in Class 8A", "Đọc một hàng của bảng ba lớp", "Five students in Class 9A, four in Class 9B and six in Class 9C would like tea."),
+        ("Each student can choose one + N", "can + V (L12): nói cách khảo sát", "Each student can choose one sport.")],
+    t1_err=[("Three girls likes pink.", "Three girls like pink.", "Chủ ngữ số nhiều: động từ không thêm -s."),
+            ("Eleven students would like to hot chocolate.", "Eleven students would like hot chocolate.", "would like + danh từ, hoặc would like to + động từ.")],
+    t2_words=dict(
+        A=[("fashionable", "hợp thời trang"), ("expensive / cheap", "đắt / rẻ"), ("comfortable", "thoải mái"), ("comfort really matters", "sự thoải mái rất quan trọng"),
+           ("trainers, jeans, a cotton T-shirt", "giày thể thao, quần bò, áo phông cotton"), ("fashion changes quickly", "thời trang thay đổi nhanh"),
+           ("old-fashioned", "lỗi thời"), ("a waste of money", "lãng phí tiền"), ("a job interview / a wedding", "phỏng vấn xin việc / đám cưới"),
+           ("smart and clean", "lịch sự và sạch sẽ"), ("tidy", "gọn gàng")],
+        B=[("fast food restaurant", "nhà hàng đồ ăn nhanh"), ("salt, sugar and oil", "muối, đường và dầu mỡ"), ("vegetables", "rau"),
+           ("burgers, fried chicken, sweet drinks", "bánh kẹp, gà rán, nước ngọt"), ("bad for their health", "có hại cho sức khoẻ"),
+           ("cheap, quick and popular", "rẻ, nhanh và phổ biến"), ("rarely cook at home", "hiếm khi nấu ăn ở nhà"), ("healthy meals", "bữa ăn lành mạnh"),
+           ("meet friends after school", "gặp bạn sau giờ học"), ("once or twice a month", "một, hai lần mỗi tháng"), ("choose healthier food", "chọn đồ ăn lành mạnh hơn")],
+        C=[("study online at home", "học trực tuyến ở nhà"), ("ask the teacher questions", "hỏi giáo viên"), ("get help immediately", "được giúp ngay"),
+           ("explain", "giải thích"), ("classmates", "bạn cùng lớp"), ("work in groups", "làm việc nhóm"), ("join clubs", "tham gia câu lạc bộ"),
+           ("communicate", "giao tiếp"), ("feel lonely", "cảm thấy cô đơn"), ("revise", "ôn bài"), ("a useful tool", "công cụ hữu ích"), ("a real classroom", "lớp học thật")]),
+    t2_gram=[
+        ("a / an + tính từ + N · tính từ + N số nhiều", "Đề A: mô tả quần áo (L03–L04)", "I usually wear a comfortable cotton shirt and black trainers."),
+        ("a lot of + N · not many + N đếm được", "Đề B: nói về lượng (L08–L09)", "Fast food has a lot of salt, but it does not have many vegetables."),
+        ("can / cannot + V", "Đề C: khả năng ở trường và ở nhà (L12)", "At school, students can ask questions, but at home they cannot get help immediately."),
+        ("like / enjoy + V-ing", "Nói sở thích trong ví dụ (L13)", "Many students enjoy working in groups.")],
+    t2_err=[("Fast food have a lot of salt.", "Fast food has a lot of salt.", "fast food không đếm được → has."),
+            ("Students can studying online.", "Students can study online.", "can + động từ nguyên mẫu.")])

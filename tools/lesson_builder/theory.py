@@ -69,6 +69,38 @@ def _err(e):
     return [e[0], e[1], e[2] if len(e) > 2 else "Lỗi ngữ pháp của bài này."]
 
 
+def _t1_steps():
+    return _checklist(["<b>Bước 1 · Đọc đề và biểu đồ:</b> tiêu đề, đơn vị (Number of …), có mấy mục, mấy nhóm màu, mốc thời gian.",
+                       "<b>Bước 2 · Tìm điểm chính:</b> mục lớn nhất, nhỏ nhất, hoặc xu hướng tăng / giảm → đoạn Overview.",
+                       "<b>Bước 3 · Chia số liệu làm 2 phần</b> (lớn / nhỏ, nhóm 1 / nhóm 2, trước / sau) → Details 1 và Details 2.",
+                       "<b>Bước 4 · Viết 4 đoạn</b> theo bố cục bên dưới, rồi soát lại số liệu và số từ."])
+
+
+def _t1_check(mn, mx):
+    return _checklist(["Có đủ 4 đoạn: Introduction · Overview · Details 1 · Details 2.",
+                       "Câu giới thiệu dùng từ của mình, không chép nguyên tiêu đề.",
+                       "Đoạn Overall nêu điểm chính và không có số.",
+                       "Mọi con số đều đúng với biểu đồ; số đầu câu viết bằng chữ.",
+                       "Không có ý kiến cá nhân, không có lý do ngoài biểu đồ.",
+                       f"Bài dài {mn}–{mx} từ."])
+
+
+def _t2_steps():
+    return _checklist(["<b>Bước 1 · Gạch chân</b> chủ đề và câu hỏi của đề.",
+                       "<b>Bước 2 · Chọn ý kiến</b> (agree / disagree / partly agree, hoặc chọn một bên).",
+                       "<b>Bước 3 · Tìm 2 lý do</b>, mỗi lý do có một ví dụ thật từ cuộc sống của bạn.",
+                       "<b>Bước 4 · Nghĩ 1 ý kiến ngược lại</b> và câu trả lời cho nó, rồi viết theo bố cục."])
+
+
+def _t2_check(mn, mx):
+    return _checklist(["Mở bài có ý kiến rõ ràng (agree / disagree / partly agree, hoặc chọn một bên).",
+                       "Mỗi đoạn thân bài có một lý do và một ví dụ.",
+                       "Có ý kiến ngược lại với Of course … However …",
+                       "Kết bài là đoạn riêng, bắt đầu bằng In conclusion, …",
+                       "Dùng từ vựng và cấu trúc của bài; soát động từ số ít / số nhiều.",
+                       f"Bài dài {mn}–{mx} từ."])
+
+
 # ---------------- Task 1 ----------------
 KIND_VN = {"bar": "biểu đồ cột (bar chart)", "line": "biểu đồ đường (line graph)", "table": "bảng số liệu (table)"}
 NOUN = {"bar": "The bar chart", "line": "The line graph", "table": "The table"}
@@ -144,12 +176,13 @@ def _t1_gram(ch):
     return rows
 
 
-def _numbers(W1):
+def _numbers(W1, more=()):
     ch = W1["chart"]
+    vals = set(more)
     if ch["kind"] == "table":
-        vals = {int(m.group(0)) for r in ch["rows"] for x in r[1:] for m in [re.match(r"\d+", str(x))] if m}
+        vals |= {int(m.group(0)) for r in ch["rows"] for x in r[1:] for m in [re.match(r"\d+", str(x))] if m}
     else:
-        vals = {int(v) for _, s in ch["series"] for v in s if float(v).is_integer()}
+        vals |= {int(v) for _, s in ch["series"] for v in s if float(v).is_integer()}
     vals |= {int(x) for x in re.findall(r"(?<![\d:.–])\d+(?![\d:.–])", ch.get("title", ""))}
     vals |= {int(x) for x in W1.get("extra", []) if float(x).is_integer()}
     return '<div class="kw"><span class="kw-h">🔢 Số → chữ</span>' + "".join(f"<span>{v} = {words_for(v)}</span>" for v in sorted(vals)) + "</div>"
@@ -168,10 +201,7 @@ def theory1_html(W1, TH, on=True):
     goal = (f"Task 1 (kiểu IELTS Academic) là một <b>báo cáo ngắn</b> về {KIND_VN[ch['kind']]}: giới thiệu biểu đồ, nêu <b>đặc điểm chính</b> (Overall) "
             f"và <b>báo cáo, so sánh số liệu</b>. Chỉ viết những gì có trong biểu đồ: <b>không nêu ý kiến, không giải thích lý do</b>. "
             f"Viết <b>{mn}–{mx} từ</b> trong khoảng {W1['secs'] // 60} phút. Học kỹ trang này rồi mới sang tab <b>Task 1 · chart</b>.")
-    steps = _checklist(["<b>Bước 1 · Đọc đề và biểu đồ:</b> tiêu đề, đơn vị (Number of …), có mấy mục, mấy nhóm màu, mốc thời gian.",
-                        "<b>Bước 2 · Tìm điểm chính:</b> mục lớn nhất, nhỏ nhất, hoặc xu hướng tăng / giảm → đoạn Overview.",
-                        "<b>Bước 3 · Chia số liệu làm 2 phần</b> (lớn / nhỏ, nhóm 1 / nhóm 2, trước / sau) → Details 1 và Details 2.",
-                        "<b>Bước 4 · Viết 4 đoạn</b> theo bố cục bên dưới, rồi soát lại số liệu và số từ."])
+    steps = _t1_steps()
     errs = [list(e) for e in T1_ERR] + ([_err(TH["t1_err"])] if TH.get("t1_err") else [])
     secs = [
         _gsec("1 · Bốn bước làm bài", steps),
@@ -182,12 +212,7 @@ def theory1_html(W1, TH, on=True):
               "Dòng có ★ là ngữ pháp của bài này, dùng ngay được cho đề Task 1. Ví dụ trong bảng nói về người khác, không phải số liệu của đề."),
         _gsec("6 · Số trong biểu đồ này", _numbers(W1), "Số đứng đầu câu viết bằng chữ: <i>Twelve students …</i> Ở giữa câu có thể viết số: <i>… in 26 bedrooms</i>, <i>at 10 a.m.</i>"),
         _gsec("7 · Lỗi hay gặp", _table(["Tránh", "Nên dùng", "Vì sao"], errs, ["bad", "good", ""])),
-        _gsec("8 · Kiểm tra trước khi nộp", _checklist(["Có đủ 4 đoạn: Introduction · Overview · Details 1 · Details 2.",
-                                                         "Câu giới thiệu dùng từ của mình, không chép nguyên tiêu đề.",
-                                                         "Đoạn Overall nêu điểm chính và không có số.",
-                                                         "Mọi con số đều đúng với biểu đồ; số đầu câu viết bằng chữ.",
-                                                         "Không có ý kiến cá nhân, không có lý do ngoài biểu đồ.",
-                                                         f"Bài dài {mn}–{mx} từ."]))]
+        _gsec("8 · Kiểm tra trước khi nộp", _t1_check(mn, mx))]
     return _card("w1theory", "Task 1 · Lý thuyết: mô tả biểu đồ", "Writing Task 1 · theory · xem lại bất cứ lúc nào",
                  "Task 1 theory · How to describe a chart", goal, secs, on)
 
@@ -247,22 +272,14 @@ def theory2_html(W2, TH, on=False):
     task_plain = re.sub(r"(<br>\s*)?<i>Write [^<]*</i>", "", W2["task"]).strip()
     secs = [
         _gsec("1 · Dạng đề của bài này", f'<div class="thq">{task_plain}</div>', f"<b>{q}</b> · {qvn}"),
-        _gsec("2 · Bốn bước làm bài", _checklist(["<b>Bước 1 · Gạch chân</b> chủ đề và câu hỏi của đề.",
-                                                   "<b>Bước 2 · Chọn ý kiến</b> (agree / disagree / partly agree, hoặc chọn một bên).",
-                                                   "<b>Bước 3 · Tìm 2 lý do</b>, mỗi lý do có một ví dụ thật từ cuộc sống của bạn.",
-                                                   "<b>Bước 4 · Nghĩ 1 ý kiến ngược lại</b> và câu trả lời cho nó, rồi viết theo bố cục."])),
+        _gsec("2 · Bốn bước làm bài", _t2_steps()),
         _gsec(f"3 · Bố cục {len(parts)} đoạn", _t2_layout(parts, early), "Mỗi đoạn một ý chính. Kết luận là đoạn riêng, không gộp với ý kiến ngược lại."),
         _gsec("4 · Từ vựng cho đề bài này", _words(TH["t2_words"])),
         _gsec("5 · Cấu trúc cần dùng", _table(["Cấu trúc", "Dùng khi", "Ví dụ"], T2_GRAM + _lesson_rows(TH["t2_gram"])),
               "Dòng có ★ là ngữ pháp của bài này, dùng ngay được trong lý do và ví dụ."),
         _gsec("6 · Lỗi hay gặp", _table(["Tránh", "Nên dùng", "Vì sao"], [list(e) for e in T2_ERR] + ([_err(TH["t2_err"])] if TH.get("t2_err") else []),
                                         ["bad", "good", ""])),
-        _gsec("7 · Kiểm tra trước khi nộp", _checklist(["Mở bài có ý kiến rõ ràng (agree / disagree / partly agree, hoặc chọn một bên).",
-                                                         "Mỗi đoạn thân bài có một lý do và một ví dụ.",
-                                                         "Có ý kiến ngược lại với Of course … However …",
-                                                         "Kết bài là đoạn riêng, bắt đầu bằng In conclusion, …",
-                                                         "Dùng từ vựng và cấu trúc của bài; soát động từ số ít / số nhiều.",
-                                                         f"Bài dài {mn}–{mx} từ."]))]
+        _gsec("7 · Kiểm tra trước khi nộp", _t2_check(mn, mx))]
     return _card("w2theory", "Task 2 · Lý thuyết: bài luận nêu quan điểm", "Writing Task 2 · theory · xem lại bất cứ lúc nào",
                  "Task 2 theory · How to write an opinion essay", goal, secs, on)
 
@@ -280,3 +297,86 @@ def check(TH, n):
     """Every lesson needs the lesson part; the builder stops if a key is missing."""
     miss = [k for k in ("t1_words", "t1_gram", "t2_words", "t2_gram") if not TH or not TH.get(k)]
     assert not miss, f"L{n}: theory data missing {miss} (TH in content_{n}.py or theory_data.py)"
+
+
+
+# ---------------- Review L01–L14 (one theory tab per task for the three topics A / B / C) ----------------
+# lesson CSS the Review page does not have (same rules as the lesson head); marked so it can be replaced
+REVIEW_CSS = ("/*th-review*/.gsec+.gsec{border-top:1px solid var(--line-soft);padding-top:18px;margin-top:18px}.gsec h4{margin:0 0 10px;font-size:18px}"
+              ".gt td.bad{color:var(--red);text-decoration:line-through;text-decoration-color:rgba(179,53,45,.5)}.gt td.good{color:var(--green);font-weight:600}"
+              ".kw{display:flex;flex-wrap:wrap;align-items:center;gap:4px 5px;margin-top:7px}"
+              ".kw span{font-family:var(--sans);font-size:12.5px;line-height:1.35;background:var(--wood-soft);border:1px solid var(--wood-border);color:var(--ink);border-radius:6px;padding:1px 7px}"
+              ".kw .kw-h{background:none;border:0;padding:0 2px 0 0;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--wood)}"
+              ".thw-h{font-family:var(--sans);font-size:13px;font-weight:700;color:var(--main-dark);margin:12px 0 0}/*/th-review*/")
+OLD_REVIEW_CSS = re.compile(r"/\*th-review\*/.*?/\*/th-review\*/")
+REVIEW_SUBTABS = [("w1theory", "1", "Task 1 · theory"), ("w2theory", "2", "Task 2 · theory"),
+                  ("wr1", "A", "Clothes &amp; appearance"), ("wr2", "B", "Eating out"), ("wr3", "C", "School &amp; studying")]
+
+
+def review_subtabs_html():
+    b = "".join(f'<button role="tab" aria-selected="{"true" if k == 0 else "false"}" data-sub="{sid}"><span class="dot">{dot}</span>{lab}</button>'
+                for k, (sid, dot, lab) in enumerate(REVIEW_SUBTABS))
+    return f'<div class="subtabs" role="tablist">{b}</div>'
+
+
+def _topic_words(topics, words):
+    return "".join(f'<p class="thw-h">Topic {k} · {name}</p>{_words(words[k])}' for k, name in topics)
+
+
+def review_theory1(items, TR):
+    """items = [(key, W1)] for topics A, B, C (task1_L01_L17.REVIEW)."""
+    topics = TR["topics"]; mn, mx = items[0][1]["mn"], items[0][1]["mx"]
+    goal = (f"Ba đề Task 1 của bài ôn tập là ba dạng biểu đồ khác nhau: <b>biểu đồ cột 2 nhóm</b> (Topic A), <b>bảng 3 lớp</b> (Topic B) và "
+            f"<b>biểu đồ cột 1 nhóm</b> (Topic C). Cả ba đều là <b>báo cáo ngắn</b>: giới thiệu, nêu đặc điểm chính (Overall), báo cáo và so sánh số liệu; "
+            f"không nêu ý kiến, không giải thích lý do. Mỗi bài <b>{mn}–{mx} từ</b>, khoảng 15 phút.")
+    plan = _table(["Đề", "Dạng biểu đồ", "Overview nói gì", "Details 1", "Details 2"], TR["t1_plan"])
+    chart_words = _t1_chart_words(items[0][1]["chart"]) + TR["t1_chart_words"]
+    gram = _t1_gram(items[0][1]["chart"]) + _lesson_rows(TR["t1_gram"])
+    nums = set()
+    for _, W in items[1:]:
+        ch = W["chart"]
+        if ch["kind"] == "table":
+            nums |= {int(x) for r in ch["rows"] for x in r[1:] if str(x).isdigit()}
+        else:
+            nums |= {int(v) for _, sr in ch["series"] for v in sr}
+        nums |= {int(x) for x in re.findall(r"(?<![\d:.–])\d+(?![\d:.–])", ch.get("title", "") + " " + re.sub("<[^>]+>", " ", W["task"]))}
+        nums |= {int(x) for x in W.get("extra", [])}
+    secs = [
+        _gsec("1 · Bốn bước làm bài", _t1_steps()),
+        _gsec("2 · Bố cục 4 đoạn", _t1_layout(dict(kind="bar", series=[("", [])])),
+              "Không viết kết luận, không viết lời chào. Overview là đoạn quan trọng nhất của Task 1."),
+        _gsec("3 · Cách chia đoạn cho từng đề", plan, "Đây là gợi ý cách sắp xếp, không phải bài mẫu. Số liệu cụ thể lấy từ biểu đồ của từng đề."),
+        _gsec("4 · Từ vựng về biểu đồ", _words(chart_words)),
+        _gsec("5 · Từ vựng cho ba đề", _topic_words(topics, TR["t1_words"])),
+        _gsec("6 · Cấu trúc cần dùng", _table(["Cấu trúc", "Dùng khi", "Ví dụ"], gram),
+              "Dòng có ★ là ngữ pháp đã học ở Lesson 01–14, dùng ngay được cho ba đề. Ví dụ trong bảng nói về người khác, không phải số liệu của đề."),
+        _gsec("7 · Số trong ba biểu đồ", _numbers(items[0][1], nums), "Số đứng đầu câu viết bằng chữ: <i>Twelve students …</i>"),
+        _gsec("8 · Lỗi hay gặp", _table(["Tránh", "Nên dùng", "Vì sao"], [list(e) for e in T1_ERR] + [_err(e) for e in TR["t1_err"]], ["bad", "good", ""])),
+        _gsec("9 · Kiểm tra trước khi nộp", _t1_check(mn, mx))]
+    return _card("w1theory", "Task 1 · Lý thuyết: mô tả biểu đồ (3 đề)", "Writing Task 1 · theory · Topic A · B · C",
+                 "Task 1 theory · How to describe a chart", goal, secs, True)
+
+
+def review_theory2(items, TR):
+    """items = [(key, W2)] with W2 = dict(task, mn, mx, secs) read from the Review page."""
+    topics = dict(TR["topics"]); mn, mx, secs2 = items[0][1]["mn"], items[0][1]["mx"], items[0][1]["secs"]
+    rows = []
+    for k, W in items:
+        q, qvn = _qtype(W["task"])
+        task = re.sub(r"Give reasons for your answer.*", "", re.sub("<[^>]+>", " ", W["task"]), flags=re.S).strip()
+        rows.append([f"<b>{k}</b> · {topics[k]}", task, f"<b>{q}</b><br>{qvn}"])
+    goal = (f"Ba đề Task 2 của bài ôn tập đều là <b>bài luận nêu quan điểm</b>: trả lời đúng câu hỏi của đề, nêu rõ ý kiến ở mở bài, "
+            f"đưa <b>hai lý do có ví dụ</b>, nhắc một ý kiến ngược lại (Of course … However …) và kết luận. Mỗi bài <b>{mn}–{mx} từ</b>, "
+            f"khoảng {secs2 // 60} phút.")
+    secs = [
+        _gsec("1 · Ba đề và dạng đề", _table(["Topic", "Đề", "Dạng đề"], rows)),
+        _gsec("2 · Bốn bước làm bài", _t2_steps()),
+        _gsec("3 · Bố cục 5 đoạn", _t2_layout(["Introduction", "Body 1", "Body 2", "Other view", "Conclusion"], False),
+              "Outline của mỗi đề ghi bằng tiếng Việt: Mở bài · Thân bài 1 · Thân bài 2 · Ý kiến ngược lại · Kết bài. Kết luận là đoạn riêng."),
+        _gsec("4 · Từ vựng cho ba đề", _topic_words(TR["topics"], TR["t2_words"])),
+        _gsec("5 · Cấu trúc cần dùng", _table(["Cấu trúc", "Dùng khi", "Ví dụ"], T2_GRAM + _lesson_rows(TR["t2_gram"])),
+              "Dòng có ★ là ngữ pháp đã học ở Lesson 01–14, dùng được trong lý do và ví dụ."),
+        _gsec("6 · Lỗi hay gặp", _table(["Tránh", "Nên dùng", "Vì sao"], [list(e) for e in T2_ERR] + [_err(e) for e in TR["t2_err"]], ["bad", "good", ""])),
+        _gsec("7 · Kiểm tra trước khi nộp", _t2_check(mn, mx))]
+    return _card("w2theory", "Task 2 · Lý thuyết: bài luận nêu quan điểm (3 đề)", "Writing Task 2 · theory · Topic A · B · C",
+                 "Task 2 theory · How to write an opinion essay", goal, secs, False)

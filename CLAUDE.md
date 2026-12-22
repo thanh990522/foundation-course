@@ -77,7 +77,8 @@ Thầy yêu cầu (20/12/2026): "lần sau làm thì phải ghi nhớ". Mọi b�
 - Phần chung nằm ở `tools/lesson_builder/theory.py`. Phần riêng mỗi bài là dict `TH` (t1_words, t1_gram, t1_err, t2_words, t2_gram, t2_err):
   - L01–L28: `tools/lesson_builder/theory_data.py`; **từ L29: viết `TH = dict(...)` trong `content_NN.py`** (builder dừng nếu thiếu).
   - Ngữ pháp ★ theo `grammar` của bài trong syllabus. Câu ví dụ nói về người/vật khác, **không chép câu của bài mẫu**.
-- L18+ do `build_lesson.py` sinh. L01–L17 ghi bằng `python3 tools/lesson_builder/patch_theory.py [số bài]` (Task 2 đọc từ chính trang). Sửa `theory.py` xong: chạy `patch_theory.py` (gồm L14, vì builder copy phần đầu trang L14 có CSS lý thuyết) rồi `run.sh 18 … 28`.
+- **Trang Review L01–L14:** 2 tab "Task 1 · theory", "Task 2 · theory" đặt trước 3 chủ đề A/B/C, mỗi tab gộp từ vựng và cấu trúc của cả 3 đề (dữ liệu `REVIEW_TH` trong `theory_data.py`, ghi bằng `patch_theory.py review`). Trang Writing & Speaking Test không có tab lý thuyết (là bài kiểm tra).
+- L18+ do `build_lesson.py` sinh. L01–L17 ghi bằng `python3 tools/lesson_builder/patch_theory.py [số bài | review]` (Task 2 đọc từ chính trang). Sửa `theory.py` xong: chạy `patch_theory.py` (gồm L14, vì builder copy phần đầu trang L14 có CSS lý thuyết) rồi `run.sh 18 … 28`.
 - Trên điện thoại (≤ 600px) bảng lý thuyết hiện thành từng khối dọc, từ vựng 2 cột. Sửa CSS xong phải chụp màn hình desktop và mobile.
 
 ## 3. Quy trình build một bài (công cụ ở `tools/lesson_builder/`)
