@@ -198,7 +198,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 80 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi thời gian đã học/làm → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 28
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (22/12/2026) · `lessons/Lesson29_How_Long_Have_You_Studied.html` · **bài nháp: đóng với học sinh** · Listening: VOA Everyday Grammar “Simple Past and Present Perfect” + VOA As It Is “A White House Groundskeeper for 50 Years” (cắt 0–242,7 s) · Reading P3: Wikipedia · Nola Ochs · khung L14: 23 thẻ từ/5 nhóm, 46 ô gõ + 50 câu trắc nghiệm, test 20 câu · độ dài L29+: P3 447 từ, Task 1 118 từ, Task 2 194 từ
 
 ### Lesson 30 · Trải nghiệm và lần cụ thể
 

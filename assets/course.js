@@ -269,11 +269,12 @@ export const LESSONS = [
  {
   "id": "29",
   "vi": "Thời gian học và làm việc",
-  "en": null,
+  "en": "How Long Have You Studied?",
   "gram": "How long; for/since/ago; from…to/until",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson29_How_Long_Have_You_Studied.html",
+  "color": "#7d6a1e",
+  "icon": "🎓",
+  "draft": true
  },
  {
   "id": "30",
