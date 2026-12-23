@@ -132,7 +132,9 @@ def _line(c):
 def _table(c):
     head = "".join(f'<th scope="col"{" class=n" if j else ""}>{E(h)}</th>' for j, h in enumerate(c["cols"]))
     body = "".join("<tr>" + "".join((f'<th scope="row">{E(x)}</th>' if j == 0 else f'<td class="n">{E(x)}</td>') for j, x in enumerate(r)) + "</tr>" for r in c["rows"])
-    return f'<div class="table-scroll"><table class="ch-tbl"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
+    # 3+ value columns with long row names: let the names wrap on phones, or the last column is out of sight (L35)
+    wrap = " ch-wrap" if len(c["cols"]) > 3 and max(len(str(r[0])) for r in c["rows"]) > 18 else ""
+    return f'<div class="table-scroll"><table class="ch-tbl{wrap}"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
 # ---------------- L30+: pie · process · map · mixed (teacher 23/12/2026: cover every IELTS Task 1 type) ----------------
@@ -173,6 +175,7 @@ CSS2 = ("<style id=\"chart2-css\">"
         ".ch-mixed .ch-part+.ch-part{margin-top:14px;padding-top:12px;border-top:1px solid var(--line-soft)}.ch-part-t{font-size:14px;font-weight:700;margin:0 0 6px}"
         "@media(max-width:600px){.ch-proc{grid-template-columns:1fr;gap:24px}.ch-proc li{grid-row:auto!important;grid-column:auto!important}"
         ".ch-proc .a-r::after,.ch-proc .a-l::after,.ch-proc .a-d::after{content:'↓';left:50%;right:auto;top:auto;bottom:-23px;transform:translateX(-50%)}"
+        ".ch-tbl.ch-wrap tbody th{white-space:normal;min-width:92px}"
         ".ch-proc li:last-child::after{content:none!important}.ch-mapg{grid-template-rows:repeat(var(--r),40px)}.ch-mapg span{font-size:11.5px}}"
         "</style>")
 

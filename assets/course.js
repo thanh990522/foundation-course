@@ -329,11 +329,12 @@ export const LESSONS = [
  {
   "id": "35",
   "vi": "So sánh người vật địa điểm",
-  "en": null,
+  "en": "Which Hotel Is Better?",
   "gram": "So sánh hơn/nhất; not as…as",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson35_Which_Hotel_Is_Better.html",
+  "color": "#85630a",
+  "icon": "🏨",
+  "draft": true
  },
  {
   "id": "36",

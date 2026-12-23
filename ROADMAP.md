@@ -41,7 +41,7 @@ Thầy yêu cầu ngày 23/12/2026: các bài còn lại phải phủ hết các
 | L32 ✅ | notes 10 | choose TWO ×1 + MCQ 5 | table completion | matching headings + summary (word list) | matching features 5 + MCQ 4 | biểu đồ đường (dự báo) | positive / negative development |
 | L33 ✅ | form 5 + flow-chart 5 | matching 5 + MCQ 2 | flow-chart completion | sentence endings + matching information | YNNG 5 + choose TWO ×2 | kết hợp (cột + bảng) | problem / solution |
 | L34 ✅ | sentence 5 + summary 5 | MCQ 3 + choose TWO ×2 | sentence completion | matching headings + matching features | MCQ 4 + summary (word list) 5 | biểu đồ cột | opinion (agree / disagree) |
-| L35 | table 5 + short answer 5 | map / plan 4 + MCQ 3 | summary (từ bài đọc) | matching information + summary (word list) | YNNG 5 + choose TWO ×2 | bảng (so sánh) | discussion (both views) |
+| L35 ✅ | table 5 + short answer 5 | map / plan 4 + MCQ 3 | summary (từ bài đọc) | matching information + summary (word list) | YNNG 5 + choose TWO ×2 | bảng (so sánh) | discussion (both views) |
 | L36 | notes 5 + sentence 5 | matching 4 + MCQ 3 | diagram labelling | matching headings + sentence endings | matching features 5 + MCQ 4 | biểu đồ đường | advantages outweigh disadvantages? |
 | L37 | form 5 + table 5 | MCQ 3 + choose TWO ×2 | short answer | matching information + matching features | YNNG 5 + MCQ 4 | biểu đồ tròn (khảo sát) | discussion |
 | L38 | flow-chart 5 + short answer 5 | matching 4 + MCQ 3 | note completion | matching headings + summary (word list) | sentence endings 5 + choose TWO ×2 | biểu đồ cột | two-part question |
@@ -290,7 +290,7 @@ Sau L42, mỗi dạng xuất hiện ít nhất 1 lần (đa số 2–6 lần): L
 - **Sản phẩm viết (syllabus):** 90 từ so sánh → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Chọn theo 3 tiêu chí → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 34
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (23/12/2026) · `lessons/Lesson35_Which_Hotel_Is_Better.html` · **bài nháp: đóng với học sinh** · Listening: VOA Let's Learn English Level 2 Lesson 5 “Greatest Vacation of All Time” (cả tập) + VOA “Where Are the World's Best Beaches?” (cắt 34,0–375,6 s, 5 bãi biển đầu) · Reading P3: Wikipedia · Nishiyama Onsen Keiunkan (khách sạn lâu đời nhất) và Capsule hotel · dạng IELTS: table + short answer, map labelling (bản đồ Caribe) + MCQ (nghe) · TFNG + summary completion, matching information + summary word list, YES/NO/NOT GIVEN + choose TWO ×2 (đọc) · Task 1 bảng so sánh ba khách sạn · Task 2 discussion (both views) · 46 ô gõ + 50 câu chọn, test 40 câu · P3 457 từ, Task 1 120 từ, Task 2 207 từ
 
 ### Lesson 36 · Cách làm và kỹ năng
 
