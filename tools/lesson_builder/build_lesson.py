@@ -13,11 +13,19 @@ def _hex(c): return "#" + "".join(f"{max(0, min(255, round(x * 255))):02x}" for 
 def _mix(a, b, w): return tuple(x * (1 - w) + y * w for x, y in zip(a, b))
 
 
+def _contrast(a, b):
+    def lum(c): return sum(k * (x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4) for k, x in zip((0.2126, 0.7152, 0.0722), c))
+    x, y = sorted((lum(a), lum(b)), reverse=True)
+    return (x + 0.05) / (y + 0.05)
+
+
 def palette(main, accent=None):
     m = _rgb(main); W = (1, 1, 1)
     h, l, s = colorsys.rgb_to_hls(*m)
     ink = colorsys.hls_to_rgb(h, 0.15, min(s, 0.35)); inks = colorsys.hls_to_rgb(h, 0.38, min(s, 0.12))
     a = _rgb(accent) if accent else colorsys.hls_to_rgb((h + 0.45) % 1, 0.45, 0.7)
+    if not accent:  # small accent text (rubrics, question numbers) must stay readable on the tinted boxes
+        while _contrast(a, _mix(m, W, 0.90)) < 4.5: a = _mix(a, (0, 0, 0), 0.04)
     return {"--ink": _hex(ink), "--ink-soft": _hex(inks), "--paper": _hex(_mix(m, W, 0.97)), "--line": _hex(_mix(m, W, 0.85)),
             "--line-soft": _hex(_mix(m, W, 0.92)), "--main": main, "--main-dark": _hex(_mix(m, (0, 0, 0), 0.22)),
             "--main-soft": _hex(_mix(m, W, 0.90)), "--main-border": _hex(_mix(m, W, 0.62)), "--wood": _hex(a),

@@ -539,5 +539,22 @@
   "local": "audio/L33_p2.mp3",
   "voa_mp3": "https://voa-audio.voanews.eu/vle/2024/04/25/01000000-0aff-0242-b679-08dc654bf235.mp3",
   "voa_page": "https://learningenglish.voanews.com/a/five-tips-to-get-better-sleep/7585004.html"
+ },
+ {
+  "lesson": 34,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · Let's Learn English Level 2 · Lesson 29: Where There's Smoke …",
+  "local": "audio/L34_p1.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2018/06/08/c954b93d-aacb-40b2-8c20-423d8c100045.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-level-2-lesson-29/4423736.html"
+ },
+ {
+  "lesson": 34,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · US Educators Increasingly Urge Total Phone Bans in Schools (2024)",
+  "local": "audio/L34_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2024/02/29/01000000-c0a8-0242-bf64-08dc39501c05.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/us-educators-increasingly-urge-total-phone-bans-in-schools/7508214.html",
+  "note": "Three parts of the report (380 s) joined with 0.7 s pauses: 0–124.0 s (teachers, James Granger), 194.1–228.15 s (Patrick Truman), 337.45–380 s (students, parents, Kim Whitman, sign-off). The parts about laws and politicians are left out."
  }
 ]

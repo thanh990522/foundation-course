@@ -319,11 +319,12 @@ export const LESSONS = [
  {
   "id": "34",
   "vi": "Quy định và nghĩa vụ",
-  "en": null,
+  "en": "You Must Wear a Helmet",
   "gram": "must/must not; have to/don't have to; needn't nhận biết",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson34_You_Must_Wear_A_Helmet.html",
+  "color": "#9b2d5e",
+  "icon": "🦺",
+  "draft": true
  },
  {
   "id": "35",

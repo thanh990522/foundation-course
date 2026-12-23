@@ -40,7 +40,7 @@ Thầy yêu cầu ngày 23/12/2026: các bài còn lại phải phủ hết các
 | L31 ✅ | table 5 + short answer 5 | map / plan 4 + MCQ 3 | note completion | matching information 5 + sentence endings 5 | YNNG 5 + MCQ 4 | bảng | advantages / disadvantages |
 | L32 ✅ | notes 10 | choose TWO ×1 + MCQ 5 | table completion | matching headings + summary (word list) | matching features 5 + MCQ 4 | biểu đồ đường (dự báo) | positive / negative development |
 | L33 ✅ | form 5 + flow-chart 5 | matching 5 + MCQ 2 | flow-chart completion | sentence endings + matching information | YNNG 5 + choose TWO ×2 | kết hợp (cột + bảng) | problem / solution |
-| L34 | sentence 5 + summary 5 | MCQ 3 + choose TWO ×2 | sentence completion | matching headings + matching features | MCQ 4 + summary (word list) 5 | biểu đồ cột | opinion (agree / disagree) |
+| L34 ✅ | sentence 5 + summary 5 | MCQ 3 + choose TWO ×2 | sentence completion | matching headings + matching features | MCQ 4 + summary (word list) 5 | biểu đồ cột | opinion (agree / disagree) |
 | L35 | table 5 + short answer 5 | map / plan 4 + MCQ 3 | summary (từ bài đọc) | matching information + summary (word list) | YNNG 5 + choose TWO ×2 | bảng (so sánh) | discussion (both views) |
 | L36 | notes 5 + sentence 5 | matching 4 + MCQ 3 | diagram labelling | matching headings + sentence endings | matching features 5 + MCQ 4 | biểu đồ đường | advantages outweigh disadvantages? |
 | L37 | form 5 + table 5 | MCQ 3 + choose TWO ×2 | short answer | matching information + matching features | YNNG 5 + MCQ 4 | biểu đồ tròn (khảo sát) | discussion |
@@ -279,7 +279,7 @@ Sau L42, mỗi dạng xuất hiện ít nhất 1 lần (đa số 2–6 lần): L
 - **Sản phẩm viết (syllabus):** Thông báo 80–90 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Giải thích nội quy → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 33
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (23/12/2026) · `lessons/Lesson34_You_Must_Wear_A_Helmet.html` · **bài nháp: đóng với học sinh** · Listening: VOA Let's Learn English Level 2 Lesson 29 “Where There's Smoke …” (cả tập) + VOA “US Educators Increasingly Urge Total Phone Bans in Schools” (cắt 3 đoạn, 202 s) · Reading P3: Wikipedia · Dagen H (Thụy Điển đổi bên lái xe, 1967) · dạng IELTS: sentence + summary completion, MCQ + choose TWO ×2 (nghe) · TFNG + sentence completion, matching headings + matching features, MCQ + summary word list (đọc) · Task 1 biểu đồ cột (2 nhóm) · Task 2 agree / disagree · 46 ô gõ + 50 câu chọn, test 40 câu · P3 444 từ, Task 1 115 từ, Task 2 219 từ
 
 ### Lesson 35 · So sánh người vật địa điểm
 
