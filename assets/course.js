@@ -379,11 +379,12 @@ export const LESSONS = [
  {
   "id": "40",
   "vi": "Truyền thông và quy trình",
-  "en": null,
+  "en": "How Is the News Made?",
   "gram": "Bị động hiện tại/quá khứ đơn; G22 và G37 mở rộng",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson40_How_Is_the_News_Made.html",
+  "color": "#37474f",
+  "icon": "📰",
+  "draft": true
  },
  {
   "id": "41",

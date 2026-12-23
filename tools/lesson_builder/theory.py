@@ -236,8 +236,9 @@ def _t1_layout2(ch):
     elif k == "process":
         intro = "The diagram shows how … is made / produced / done."
         over = "Overall, there are … stages, from … to … ."
-        d1, f1 = "Nửa đầu của quy trình (bước 1 → bước 3): câu bị động + từ nối thứ tự.", "First, … is / are … . Next, … . Then, …"
-        d2, f2 = "Nửa sau (bước 4 → bước cuối).", "After that, … is / are … . Finally, … ."
+        half = (len(ch["steps"]) + 1) // 2
+        d1, f1 = f"Nửa đầu của quy trình (bước 1 → bước {half}): câu bị động + từ nối thứ tự.", "First, … is / are … . Next, … . Then, …"
+        d2, f2 = f"Nửa sau (bước {half + 1} → bước {len(ch['steps'])}).", "After that, … is / are … . Finally, … ."
     elif k == "map":
         intro = f"{noun} {v} how … changed between … and … ."
         over = "Overall, the area became more … : … was replaced by … , and … was added."
@@ -250,7 +251,7 @@ def _t1_layout2(ch):
         d2, f2 = "Số liệu của bảng / biểu đồ thứ hai.", "The table shows that … . In contrast, … ."
     rows = [["<b>Introduction</b>", "1 câu: " + ("sơ đồ cho biết quy trình gì." if k == "process" else "bản đồ cho biết nơi nào, năm nào." if k == "map" else "biểu đồ cho biết gì, về ai.")
              + " Dùng từ của mình, <b>không chép nguyên tiêu đề</b>.", intro],
-            ["<b>Overview</b>", "1–2 câu bắt đầu bằng <b>Overall,</b>: đặc điểm nổi bật nhất." + (" <b>Không ghi số</b>." if k not in ("process",) else " Có thể nêu tổng số bước."), over],
+            ["<b>Overview</b>", "1–2 câu bắt đầu bằng <b>Overall, …</b> Nêu đặc điểm nổi bật nhất." + (" <b>Không ghi số</b>." if k not in ("process",) else " Có thể nêu tổng số bước."), over],
             ["<b>Details 1</b>", d1, f1], ["<b>Details 2</b>", d2, f2]]
     return _table(["Đoạn", "Viết gì", "Khung câu"], rows)
 
@@ -419,10 +420,10 @@ def theory1_html(W1, TH, on=True):
     secs = [
         _gsec("1 · Bốn bước làm bài", steps),
         _gsec("2 · Bố cục 4 đoạn", _t1_layout(ch), "Không viết kết luận, không viết lời chào. Overview là đoạn quan trọng nhất của Task 1."),
-        _gsec("3 · Từ vựng về biểu đồ", _words(_t1_chart_words(ch))),
+        _gsec(f"3 · Từ vựng về {what}", _words(_t1_chart_words(ch))),
         _gsec("4 · Từ vựng cho đề bài này", _words(TH["t1_words"])),
         _gsec("5 · Cấu trúc cần dùng", _table(["Cấu trúc", "Dùng khi", "Ví dụ"], _t1_gram(ch) + _lesson_rows(TH["t1_gram"])),
-              "Dòng có ★ là ngữ pháp của bài này, dùng ngay được cho đề Task 1. Ví dụ trong bảng nói về người khác, không phải số liệu của đề."),
+              "Dòng có ★ là ngữ pháp của bài này, dùng ngay được cho đề Task 1. Ví dụ trong bảng nói về " + ("quy trình khác, không phải sơ đồ của đề." if k == "process" else "nơi khác, không phải bản đồ của đề." if k == "map" else "người khác, không phải số liệu của đề.")),
         _gsec(f"6 · Số trong {what} này", _numbers(W1), "Số đứng đầu câu viết bằng chữ: <i>Twelve students …</i> Ở giữa câu có thể viết số: <i>… in 26 bedrooms</i>, <i>at 10 a.m.</i>"),
         _gsec("7 · Lỗi hay gặp", _table(["Tránh", "Nên dùng", "Vì sao"], errs, ["bad", "good", ""])),
         _gsec("8 · Kiểm tra trước khi nộp", _t1_check(mn, mx, ch))]
@@ -431,7 +432,7 @@ def theory1_html(W1, TH, on=True):
                         '<div class="kw"><span class="kw-h">🔗</span>' + "".join(f"<span>{w}</span>" for w in (
                             ["First,", "Next,", "Then,", "After that,", "Finally,", "At the next stage,", "In total,"] if k == "process" else
                             ["in the north / south", "in the east / west", "next to", "opposite", "between … and …", "in the centre", "near"])) + "</div>",
-                        "Mỗi bước / mỗi thay đổi một câu, nối bằng các từ trên.")
+                        "Mỗi bước một câu, nối bằng các từ trên." if k == "process" else "Mỗi thay đổi một câu, luôn nói rõ vị trí.")
     return _card("w1theory", f"Task 1 · Lý thuyết: mô tả {what}", "Writing Task 1 · theory · xem lại bất cứ lúc nào",
                  "Task 1 theory · How to describe a " + ("process diagram" if k == "process" else "map" if k == "map" else "chart"), goal, secs, on)
 

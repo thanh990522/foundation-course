@@ -46,7 +46,7 @@ Thầy yêu cầu ngày 23/12/2026: các bài còn lại phải phủ hết các
 | L37 ✅ | form 5 + table 5 | MCQ 3 + choose TWO ×2 | short answer | matching information + matching features | YNNG 5 + MCQ 4 | biểu đồ tròn (khảo sát) | discussion |
 | L38 ✅ | flow-chart 5 + short answer 5 | matching 4 + MCQ 3 | note completion | matching headings + summary (word list) | sentence endings 5 + choose TWO ×2 | biểu đồ cột | two-part question |
 | L39 ✅ | summary 5 + sentence 5 | map / plan 4 + MCQ 3 | table completion | matching information + sentence endings | YNNG 5 + MCQ 4 | 2 biểu đồ tròn (hai năm) | problem / solution |
-| L40 | notes 5 + flow-chart 5 | choose TWO ×2 + matching 3 | flow-chart completion (bị động) | matching headings + matching features | summary (word list) 5 + choose TWO ×2 | quy trình (process) | positive / negative development |
+| L40 ✅ | notes 5 + flow-chart 5 | choose TWO ×2 + matching 3 | flow-chart completion (bị động) | matching headings + matching features | summary (word list) 5 + choose TWO ×2 | quy trình (process) | positive / negative development |
 | L41 | form 5 + short answer 5 | MCQ 3 + matching 4 | sentence completion | matching information + summary (word list) | YNNG 5 + MCQ 4 | kết hợp | opinion |
 | L42 | table 5 + notes 5 | map / plan 4 + MCQ 3 | diagram labelling | matching headings + sentence endings | matching features 5 + choose TWO ×2 | bản đồ (map) | advantages / disadvantages |
 
@@ -345,7 +345,7 @@ Sau L42, mỗi dạng xuất hiện ít nhất 1 lần (đa số 2–6 lần): L
 - **Sản phẩm viết (syllabus):** 90–100 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Giải thích 5 bước → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 39
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (23/12/2026) · `lessons/Lesson40_How_Is_the_News_Made.html` · **bài nháp: đóng với học sinh** · Listening: VOA “In Cyprus, Former Pilot Makes Halloumi Cheese the Old Ways” (2024, trích) + VOA “Newseum to Close after Years of Difficulties” (2019, trích) · Reading P3: Wikipedia · Johann Carolus, Acta Diurna và History of newspaper publishing (tờ báo in đầu tiên) · dạng IELTS: note + flow-chart completion, choose TWO ×2 + matching (nghe) · TFNG + flow-chart completion, matching headings + matching features, summary có word list + choose TWO ×2 (đọc) · Task 1 sơ đồ quy trình (bị động) · Task 2 positive/negative development · 46 ô gõ + 50 câu chọn, test 40 câu · P3 437 từ, Task 1 115 từ, Task 2 208 từ
 
 ### Lesson 41 · Truyền đạt và mục đích
 
