@@ -67,4 +67,6 @@ print("Start", pos(C.WARMUP), "· gp1", pos(C.GP1))
 al = [re.sub(r"\W+", " ", x.replace("<B>", "_")).strip().lower() for x in [g[0] for g in C.GP1] + [t[0] for t in C.TEST_G] + [w[0] for w in C.WARMUP]]
 dup = [x for x, k in collections.Counter(al).items() if k > 1]
 if dup: bad.append(f"same sentence twice: {dup}")
+pg = next(iter((HERE.parents[1] / "lessons").glob(f"Lesson{N}_*.html")), None)  # text escaped twice shows "&amp;" on the page
+if pg: bad += [f"escaped twice: {x!r}" for x in re.findall(r".{0,25}&amp;(?:amp|lt|gt|nbsp|quot|#\d+);.{0,10}", pg.read_text(encoding="utf-8"))[:3]]
 print("QA check:", "OK" if not bad else "FIX " + " | ".join(bad))

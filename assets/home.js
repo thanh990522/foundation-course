@@ -1,5 +1,5 @@
 // Course homepage: lock the cards of lessons the teacher has not opened yet.
-import { loadOpenState } from "./lesson-state.js?v=202612231814";
+import { loadOpenState } from "./lesson-state.js?v=202612231822";
 
 const cards = [...document.querySelectorAll(".card[data-id]")];
 const notice = document.getElementById("notice");

@@ -359,11 +359,12 @@ export const LESSONS = [
  {
   "id": "38",
   "vi": "Đồ thất lạc và tự lập",
-  "en": null,
+  "en": "Has Anybody Seen My Wallet?",
   "gram": "Đại từ bất định; phản thân",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson38_Has_Anybody_Seen_My_Wallet.html",
+  "color": "#6b4e3d",
+  "icon": "👛",
+  "draft": true
  },
  {
   "id": "39",

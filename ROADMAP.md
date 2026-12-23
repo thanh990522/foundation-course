@@ -44,7 +44,7 @@ Thầy yêu cầu ngày 23/12/2026: các bài còn lại phải phủ hết các
 | L35 ✅ | table 5 + short answer 5 | map / plan 4 + MCQ 3 | summary (từ bài đọc) | matching information + summary (word list) | YNNG 5 + choose TWO ×2 | bảng (so sánh) | discussion (both views) |
 | L36 ✅ | notes 5 + sentence 5 | matching 4 + MCQ 3 | diagram labelling | matching headings + sentence endings | matching features 5 + MCQ 4 | biểu đồ đường | advantages outweigh disadvantages? |
 | L37 ✅ | form 5 + table 5 | MCQ 3 + choose TWO ×2 | short answer | matching information + matching features | YNNG 5 + MCQ 4 | biểu đồ tròn (khảo sát) | discussion |
-| L38 | flow-chart 5 + short answer 5 | matching 4 + MCQ 3 | note completion | matching headings + summary (word list) | sentence endings 5 + choose TWO ×2 | biểu đồ cột | two-part question |
+| L38 ✅ | flow-chart 5 + short answer 5 | matching 4 + MCQ 3 | note completion | matching headings + summary (word list) | sentence endings 5 + choose TWO ×2 | biểu đồ cột | two-part question |
 | L39 | summary 5 + sentence 5 | map / plan 4 + MCQ 3 | table completion | matching information + sentence endings | YNNG 5 + MCQ 4 | 2 biểu đồ tròn (hai năm) | problem / solution |
 | L40 | notes 5 + flow-chart 5 | choose TWO ×2 + matching 3 | flow-chart completion (bị động) | matching headings + matching features | summary (word list) 5 + choose TWO ×2 | quy trình (process) | positive / negative development |
 | L41 | form 5 + short answer 5 | MCQ 3 + matching 4 | sentence completion | matching information + summary (word list) | YNNG 5 + MCQ 4 | kết hợp | opinion |
@@ -323,7 +323,7 @@ Sau L42, mỗi dạng xuất hiện ít nhất 1 lần (đa số 2–6 lần): L
 - **Sản phẩm viết (syllabus):** Tin nhắn 90 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Báo mất đồ → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 37
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (23/12/2026) · `lessons/Lesson38_Has_Anybody_Seen_My_Wallet.html` · **bài nháp: đóng với học sinh** · Listening: VOA Let's Learn English Level 2 Lesson 16 “Find Your Joy!” (cả tập) + VOA Let's Learn English Level 2 Lesson 17 “Flour Baby, Part 1” (cả tập) · Reading P3: Wikipedia · Lost and found, Unclaimed Baggage và Kōban (văn phòng đồ thất lạc Paris 1805, London, Tokyo) · dạng IELTS: flow-chart + short answer, matching + MCQ (nghe) · TFNG + note completion, matching headings + summary (word list), sentence endings + choose TWO ×2 (đọc) · Task 1 biểu đồ cột 2 nhóm · Task 2 two-part question · 46 ô gõ + 50 câu chọn, test 40 câu · P3 445 từ, Task 1 120 từ, Task 2 206 từ
 
 ### Lesson 39 · Kế hoạch có điều kiện
 
