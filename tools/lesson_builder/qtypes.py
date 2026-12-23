@@ -13,6 +13,7 @@ Typed blocks (one input per question, page class .question):
   notes    dict(type, title, example=(text, ans)?, sections=[(head, [(pre, post, ans)])])          note completion
   form     dict(type, title, example=(label, ans)?, rows=[(label, pre, post, ans)])                  form completion
   table    dict(type, title, head=[...], rows=[[cell, ...]]), gap cell = ('gap', pre, post, ans)     table completion
+           (a cell can also be a list of gap tuples / texts; keep to 3 columns so that the table fits a phone)
   flow     dict(type, title, steps=[text | (pre, post, ans)])                                       flow-chart completion
   sentence dict(type, items=[(pre, post, ans, model?, code?)])                                      sentence completion
   short    dict(type, items=[(question, ans, model?, code?)])                                       short-answer questions
@@ -27,7 +28,7 @@ Choice blocks (one .mcq per question; options are fixed letters):
   features dict(type, title, list=[(letter, name)], items=[(statement, letter)], any=True)           matching features / Listening matching
   endings  dict(type, endings=[(letter, text)], items=[(stem, letter)])                              matching sentence endings
   wordsum  dict(type, title, words=[(letter, word)], text with {1} …, key=[letter, …])              summary completion with a word list
-  map      dict(type, title, fig=HTML, letters='ABCDEFGH', items=[(place, letter)])                 plan / map labelling (Listening)
+  map      dict(type, title, fig=HTML, letters='ABCDEFGH', items=[(place, letter)], what='map')     plan / map labelling (Listening; what='plan')
 Options: typed blocks take limit='ONE WORD AND/OR A NUMBER' (rubric word limit; every accepted answer must fit it).
   features in Reading takes who='place', whos='places' (rubric wording); in Listening ask='What does the speaker say about …?'.
 """
@@ -55,11 +56,16 @@ YNNG_BOX = ('Do the following statements agree with the views of the writer? Cho
             'what the writer thinks about this')
 
 
+def _gap_cells(b):
+    """Every gap tuple of a table block, in reading order (a cell = text, one gap tuple or a list of them)."""
+    return [g for row in b["rows"] for c in row for g in (c if isinstance(c, list) else [c]) if isinstance(g, tuple) and g[0] == "gap"]
+
+
 def count(b):
     t = b["type"]
     if t == "notes": return sum(len(s[1]) for s in b["sections"])
     if t == "form": return len(b["rows"])
-    if t == "table": return sum(1 for r in b["rows"] for c in r if isinstance(c, tuple) and c[0] == "gap")
+    if t == "table": return len(_gap_cells(b))
     if t == "flow": return sum(1 for s in b["steps"] if isinstance(s, tuple))
     if t in ("summary",): return len(b["answers"])
     if t == "wordsum": return len(b["key"])
@@ -114,7 +120,7 @@ def instruction(b, ctx, a, z):
     if t == "endings":
         return f'Complete each sentence with the correct ending, <b class="lim">A–{b["endings"][-1][0]}</b>, below. There are more endings than you need.'
     if t == "wordsum": return f'Complete the summary using the list of words, <b class="lim">A–{b["words"][-1][0]}</b>, below.'
-    if t == "map": return f'Label the map below. Choose the correct letter, <b class="lim">{b["letters"][0]}–{b["letters"][-1]}</b>, for each place.'
+    if t == "map": return f'Label the {b.get("what", "map")} below. Choose the correct letter, <b class="lim">{b["letters"][0]}–{b["letters"][-1]}</b>, for each place.'
     raise ValueError(t)
 
 
@@ -153,11 +159,13 @@ def render(H, b, start, ctx):
         for r in b["rows"]:
             body += "<tr>"
             for j, c in enumerate(r):
-                if isinstance(c, tuple) and c[0] == "gap":
-                    _, pre, post, a = c
-                    cell = H.inline_q(n, E(pre), E(post), a, a.split("|")[0]); n += 1
-                else:
-                    cell = E(c)
+                cell = ""
+                for g in (c if isinstance(c, list) else [c]):
+                    if isinstance(g, tuple) and g[0] == "gap":
+                        _, pre, post, a = g
+                        cell += H.inline_q(n, E(pre), E(post), a, a.split("|")[0]); n += 1
+                    else:
+                        cell += f"<p>{E(g)}</p>" if isinstance(c, list) else E(g)
                 body += (f'<th scope="row">{cell}</th>' if j == 0 else f"<td>{cell}</td>")
             body += "</tr>"
         cap = f'<h4>{E(b["title"])}</h4>' if b.get("title") else ""
@@ -242,7 +250,7 @@ def answers(b):
     t = b["type"]
     if t == "notes": return [a for _, it in b["sections"] for _, _, a in it]
     if t == "form": return [r[3] for r in b["rows"]]
-    if t == "table": return [c[3] for r in b["rows"] for c in r if isinstance(c, tuple) and c[0] == "gap"]
+    if t == "table": return [g[3] for g in _gap_cells(b)]
     if t == "flow": return [s[2] for s in b["steps"] if isinstance(s, tuple)]
     if t == "sentence": return [it[2] for it in b["items"]]
     if t == "short": return [it[1] for it in b["items"]]
@@ -257,14 +265,14 @@ CSS = ("<style id=\"qtypes-css\">"
        ".qtable h4,.qflow h4{font-family:var(--sans);text-align:center;letter-spacing:.04em;margin:4px 0 8px}"
        ".tqt{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:15px;background:#fff}"
        ".tqt th,.tqt td{border:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left;font-weight:400}"
-       ".tqt thead th{background:var(--line-soft);font-weight:700}.tqt tbody th{font-weight:600}"
+       ".tqt td p{margin:0 0 4px}.tqt .question+.question{margin-top:8px}.tqt thead th{background:var(--line-soft);font-weight:700}.tqt tbody th{font-weight:600}"
        ".tqt .question,.qflow .question{padding:0;border:0}.tqt .question label,.qflow .question label{font-size:15px}"
        ".tqt .entry,.qflow .entry{margin-top:4px}.tqt .entry .check,.tqt .entry .reveal-answer{padding:3px 9px;font-size:12.5px}"
-       ".tqt .inline-response{width:118px}"
+       ".tqt input.response.inline-response{min-width:92px;margin-left:0}"
        ".qflow{display:flex;flex-direction:column;align-items:center;margin:4px 0 6px}"
        ".qflow .fstep{width:min(100%,560px);border:1.5px solid var(--main-border);border-radius:10px;padding:8px 12px;background:#fff;font-family:var(--sans);font-size:15px}"
        ".qflow .fstep p{margin:0}.qflow .farr{font-size:20px;line-height:1.3;color:var(--main);font-family:var(--sans)}"
-       ".qshort .inline-response{width:220px;margin-left:0}"
+       ".qshort input.response.inline-response{min-width:240px;margin-left:0}"
        ".qsum{font-size:16px;margin:10px 0 0}"
        ".qlist-h{font-family:var(--sans);font-size:14px;font-weight:700;color:var(--main-dark);margin:10px 0 0}"
        ".qex{font-family:var(--sans);font-size:14.5px;color:var(--ink-soft);margin:8px 0 0}"
@@ -273,7 +281,7 @@ CSS = ("<style id=\"qtypes-css\">"
        ".qmap,.qdiag{margin:8px 0 10px;font-family:var(--sans)}.qmap figcaption,.qdiag figcaption{font-weight:700;margin:0 0 6px}"
        ".dg-n{color:var(--wood);font-family:var(--sans)}"
        "@media(max-width:600px){.qform .fl{min-width:0;display:inline}.qform .fl::after{content:'';display:block}.tqt{font-size:14px}.tqt th,.tqt td{padding:5px 6px}"
-       ".tqt .inline-response{width:100%;max-width:150px}.qshort .inline-response{width:100%}}"
+       ".tqt .entry .check,.tqt .entry .reveal-answer{padding:3px 6px;font-size:11.5px}.tqt input.response.inline-response{min-width:76px;max-width:100%}.qshort input.response.inline-response{min-width:min(100%,240px)}}"
        "</style>")
 
 # Choose TWO: the two .mcq of a pair accept the two letters in either order. The listener runs in the capture phase, before the

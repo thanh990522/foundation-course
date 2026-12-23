@@ -488,5 +488,23 @@
   "local": "audio/L30_p2.mp3",
   "voa_mp3": "https://voa-audio.voanews.eu/vle/2025/02/21/3826c0c1-6224-42b5-fe03-08dd4a817620.mp3",
   "voa_page": "https://learningenglish.voanews.com/a/philadelphia-a-city-famous-for-its-history-/7983180.html"
+ },
+ {
+  "lesson": 31,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · Let's Learn English Level 2 · Lesson 23: Rock Star",
+  "local": "audio/L31_p1.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2018/03/15/b53a7e2c-2dd1-4623-b4d0-92efba982191.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-level-2-lesson-23/4287922.html",
+  "note": "Trimmed to 0–177.4 s of the original episode (294.1 s): from the start to “Now, let's hear a song from Emma G.!” (the song and the rest are left out), 0.35 s fade-out."
+ },
+ {
+  "lesson": 31,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · This Is America: A Visit to George Washington's Mount Vernon (2014)",
+  "local": "audio/L31_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/lere/2014/02/14/fee7ffa7-db61-4692-85fd-d896d9345017.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/mount-vernon-george-washington/1849481.html",
+  "note": "Two parts of the original episode (903 s) joined with a 0.7 s pause: 0–71.15 s (introduction, to “…even by boat on the Potomac River.”) and 497.7–636.9 s (tour of the house, “Now that we know more about George Washington's life…” to “…escape from inside the house.”)."
  }
 ]

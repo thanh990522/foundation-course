@@ -37,7 +37,7 @@ Thầy yêu cầu ngày 23/12/2026: các bài còn lại phải phủ hết các
 | Bài | Listening P1 (gõ) | Listening P2 (chọn) | Reading P1 (TFNG + gõ) | Reading P2 | Reading P3 | Task 1 | Task 2 |
 |---|---|---|---|---|---|---|---|
 | L30 ✅ | form 5 + sentence 5 | MCQ 3 + matching 4 | short answer | matching headings 5 + summary (word list) 5 | matching features 5 + choose TWO ×2 | 2 biểu đồ tròn | two-part question |
-| L31 | table 5 + short answer 5 | map / plan 4 + MCQ 3 | note completion | matching information 5 + sentence endings 5 | YNNG 5 + MCQ 4 | bảng | advantages / disadvantages |
+| L31 ✅ | table 5 + short answer 5 | map / plan 4 + MCQ 3 | note completion | matching information 5 + sentence endings 5 | YNNG 5 + MCQ 4 | bảng | advantages / disadvantages |
 | L32 | notes 10 | choose TWO ×1 + MCQ 5 | table completion | matching headings + summary (word list) | matching features 5 + MCQ 4 | biểu đồ đường (dự báo) | positive / negative development |
 | L33 | form 5 + flow-chart 5 | matching 5 + MCQ 2 | flow-chart completion | sentence endings + matching information | YNNG 5 + choose TWO ×2 | kết hợp (cột + bảng) | problem / solution |
 | L34 | sentence 5 + summary 5 | MCQ 3 + choose TWO ×2 | sentence completion | matching headings + matching features | MCQ 4 + summary (word list) 5 | biểu đồ cột | opinion (agree / disagree) |
@@ -246,7 +246,7 @@ Sau L42, mỗi dạng xuất hiện ít nhất 1 lần (đa số 2–6 lần): L
 - **Sản phẩm viết (syllabus):** Tin nhắn 80 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Thống nhất chuyến đi → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 30
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (23/12/2026) · `lessons/Lesson31_What_Are_You_Doing_This_Weekend.html` · **bài nháp: đóng với học sinh** · Listening: VOA Let's Learn English Level 2 Lesson 23 “Rock Star” (cắt trước phần bài hát) + VOA “A Visit to George Washington’s Mount Vernon” (ghép mở đầu + phần tham quan nhà) · Reading P3: Wikipedia · Thomas Cook; Thomas Cook Group · dạng IELTS: short answer + table completion, MCQ + plan labelling (nghe) · TFNG + note completion, matching information + sentence endings, YNNG + MCQ (đọc) · Task 1 bảng · Task 2 advantages / disadvantages · 46 ô gõ + 50 câu chọn, test 40 câu · P3 429 từ, Task 1 115 từ, Task 2 211 từ
 
 ### Lesson 32 · Dự đoán và lời hứa
 

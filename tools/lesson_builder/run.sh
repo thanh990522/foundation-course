@@ -55,6 +55,8 @@ if C.LIS1.get('blocks'):
           '· Reading:', ' | '.join(' + '.join(f"{b['type']} {QT.count(b)}" for b in bs) for bs in RB))
 print('IELTS check:', 'OK' if not iel else 'FIX ' + ' | '.join(iel))
 PY
+# L30+: syllabus coverage, typed answers in the transcript / passage and within the word limit, spread of the correct letters (qa.py)
+[ "$1" -ge 30 ] && python3 qa.py "$1"
 f=$(ls "$REPO"/lessons/Lesson$1_*.html)
 node check.js "$f" out/l$1 2>&1 | python3 -c "
 import sys,json;t=sys.stdin.read();i=t.index('{');j=t.index('\nmobile')

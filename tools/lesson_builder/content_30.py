@@ -26,14 +26,14 @@ LESSON = dict(
 
 # ---------------- start: review of Lesson 29 ----------------
 WARMUP = [
-    ("I have lived in Hanoi <B> 2019.", ["for", "since", "ago"], "since", "2019 là mốc thời gian → since."),
+    ("I have lived in Hanoi <B> 2019.", ["for", "ago", "since"], "since", "2019 là mốc thời gian → since."),
     ("She has studied English <B> eight months.", ["since", "for", "from"], "for", "eight months là khoảng thời gian → for."),
     ("I enrolled in the course two months <B>.", ["ago", "since", "for"], "ago", "Quá khứ đơn (enrolled) + khoảng thời gian + ago."),
-    ("How long <B> you worked here?", ["did", "have", "are"], "have", "How long + have + S + V3?"),
+    ("How long <B> you worked here?", ["did", "are", "have"], "have", "How long + have + S + V3?"),
     ("The library is open <B> 8 a.m. to 9 p.m.", ["from", "since", "until"], "from", "from … to … = từ … đến …"),
     ("Please wait here <B> the teacher comes back.", ["since", "until", "for"], "until", "until = cho đến khi."),
     ("I <B> classes twice a week.", ["attend", "enrol", "graduate"], "attend", "attend classes = đi học (đều đặn)."),
-    ("You need a <B> to teach in a school.", ["colleague", "qualification", "beginner"], "qualification", "qualification = bằng cấp, chứng chỉ."),
+    ("You need a <B> to teach in a school.", ["colleague", "beginner", "qualification"], "qualification", "qualification = bằng cấp, chứng chỉ."),
     ("She only works four hours a day. She has a <B> job.", ["full-time", "part-time", "intermediate"], "part-time", "part-time = bán thời gian."),
     ("My <B> helps me when the computer stops working.", ["colleague", "progress", "skill"], "colleague", "colleague = đồng nghiệp."),
 ]
@@ -144,11 +144,11 @@ ERRORS = [
 GP1 = [
     ("I <B> Hue twice.", ["have visited", "visited", "visit"], "have visited", "Trải nghiệm, không nói thời gian (twice) → hiện tại hoàn thành."),
     ("We <B> a night train three years ago.", ["have taken", "took", "take"], "took", "three years ago → quá khứ đơn."),
-    ("<B> you ever been to Da Nang?", ["Did", "Have", "Do"], "Have", "ever + been → Have you ever been …?"),
-    ("When <B> you come back from Hue?", ["have", "did", "are"], "did", "When hỏi thời gian đã qua → did + V1."),
+    ("<B> you ever been to Da Nang?", ["Did", "Do", "Have"], "Have", "ever + been → Have you ever been …?"),
+    ("When <B> you come back from Hue?", ["did", "have", "are"], "did", "When hỏi thời gian đã qua → did + V1."),
     ("So far, I <B> ten pages in my travel diary.", ["wrote", "have written", "write"], "have written", "so far = cho đến nay → have + V3."),
-    ("She <B> home late last night.", ["has gone", "went", "goes"], "went", "last night → quá khứ đơn."),
-    ("Have you taken any photos? — Yes, I <B>.", ["did", "have", "am"], "have", "Câu hỏi Have …? → trả lời Yes, I have."),
+    ("She <B> home late last night.", ["has gone", "goes", "went"], "went", "last night → quá khứ đơn."),
+    ("Have you taken any photos? — Yes, I <B>.", ["did", "am", "have"], "have", "Câu hỏi Have …? → trả lời Yes, I have."),
     ("<B> you tired after the journey yesterday?", ["Did", "Were", "Have"], "Were", "tired là tính từ → dùng be (were) ở quá khứ."),
 ]
 
@@ -268,11 +268,11 @@ R2_BLOCKS = [
     dict(type="headings", headings=["Lost and found", "A habit that began with a present", "Why hotels matter most", "Going back to the same place",
                                     "The best season for train travel", "The same plan for every page", "A family business in Da Lat", "Tips for new diary writers"],
          items=[("A", 1), ("B", 5), ("C", 3), ("D", 0), ("E", 7)]),
-    dict(type="wordsum", title="Chau’s travel diaries", words=[("A", "twelve"), ("B", "fourteen"), ("C", "ticket"), ("D", "flowers"), ("E", "farmers"),
-                                                              ("F", "post"), ("G", "hotels"), ("H", "drawings")],
+    dict(type="wordsum", title="Chau’s travel diaries", words=[("A", "drawings"), ("B", "farmers"), ("C", "flowers"), ("D", "fourteen"), ("E", "hotels"),
+                                                              ("F", "post"), ("G", "ticket"), ("H", "twelve")],
          text=("Chau started her travel diary when she was {1} years old, and she has filled {2} notebooks so far. On each page, she sticks a small object, "
                "for example a train {3}. On her first visit to Da Lat, she only noticed the {4}, but last year she talked to {5} outside the city."),
-         key=["A", "B", "C", "D", "E"]),
+         key=["H", "D", "G", "C", "B"]),
 ]
 
 # Passage 3: real facts from Wikipedia, "Imperial City of Huế" and "Complex of Huế Monuments" (en.wikipedia.org, read 23/12/2026).
@@ -299,7 +299,7 @@ R3_BLOCKS = [
         "It was the first place in Vietnam on the UNESCO World Heritage List.", "It became a World Heritage Site in 1945.",
         "It includes the tombs of several emperors.", "It was designed only by French architects.", "All of its 160 buildings are still standing."], ans=(0, 2)),
     dict(type="two", q="Which TWO causes of damage to the old palaces does the writer mention?", opts=[
-        "a battle in 1947", "a fire in 1993", "insects, rain and strong storms", "a large earthquake", "the building of a new road"], ans=(0, 2)),
+        "a fire in 1993", "a battle in 1947", "a large earthquake", "insects, rain and strong storms", "the building of a new road"], ans=(1, 3)),
 ]
 
 # ---------------- writing ----------------

@@ -289,11 +289,12 @@ export const LESSONS = [
  {
   "id": "31",
   "vi": "Kế hoạch và hẹn gặp",
-  "en": null,
+  "en": "What Are You Doing This Weekend?",
   "gram": "be going to; tiếp diễn cho sắp xếp",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson31_What_Are_You_Doing_This_Weekend.html",
+  "color": "#a8442a",
+  "icon": "🗓️",
+  "draft": true
  },
  {
   "id": "32",
