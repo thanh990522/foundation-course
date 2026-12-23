@@ -48,7 +48,7 @@ Thầy yêu cầu ngày 23/12/2026: các bài còn lại phải phủ hết các
 | L39 ✅ | summary 5 + sentence 5 | map / plan 4 + MCQ 3 | table completion | matching information + sentence endings | YNNG 5 + MCQ 4 | 2 biểu đồ tròn (hai năm) | problem / solution |
 | L40 ✅ | notes 5 + flow-chart 5 | choose TWO ×2 + matching 3 | flow-chart completion (bị động) | matching headings + matching features | summary (word list) 5 + choose TWO ×2 | quy trình (process) | positive / negative development |
 | L41 ✅ | form 5 + short answer 5 | MCQ 3 + matching 4 | sentence completion | matching information + summary (word list) | YNNG 5 + MCQ 4 | kết hợp | opinion |
-| L42 | table 5 + notes 5 | map / plan 4 + MCQ 3 | diagram labelling | matching headings + sentence endings | matching features 5 + choose TWO ×2 | bản đồ (map) | advantages / disadvantages |
+| L42 ✅ | table 5 + notes 5 | map / plan 4 + MCQ 3 | diagram labelling | matching headings + sentence endings | matching features 5 + choose TWO ×2 | bản đồ (map) | advantages / disadvantages |
 
 Sau L42, mỗi dạng xuất hiện ít nhất 1 lần (đa số 2–6 lần): Listening 11 dạng (form, notes, table, flow-chart, summary, sentence, short answer, MCQ, choose TWO, matching, map/plan) · Reading 13 dạng (TFNG, YNNG, matching information, matching headings, matching features, sentence endings, sentence completion, summary từ bài đọc, summary word list, note/table/flow-chart completion, diagram labelling, short answer, MCQ, choose TWO) · Task 1 7 loại (cột, đường, tròn, bảng, kết hợp, quy trình, bản đồ) · Task 2 7 dạng (opinion, discussion, advantages/disadvantages, outweigh, problem/solution, positive/negative, two-part).
 
@@ -367,4 +367,4 @@ Sau L42, mỗi dạng xuất hiện ít nhất 1 lần (đa số 2–6 lần): L
 - **Sản phẩm viết (syllabus):** 100 từ, 2 mệnh đề quan hệ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Trình bày 90 giây; 2 câu hỏi → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 41
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (23/12/2026) · `lessons/Lesson42_Places_That_Tell_Stories.html` · **bài nháp: đóng với học sinh** · Listening: VOA “Mardi Gras: The Biggest Party in New Orleans” (cả bài) + Let's Learn English Level 2, Lesson 7 “Tip Your Tour Guide” (0–195,7 giây) · Reading P3: Wikipedia · Vietnam Museum of Ethnology, Rade people, Water puppetry và Temple of Literature, Hanoi (ba nơi kể chuyện ở Hà Nội) · dạng IELTS: table + note completion, map labelling + MCQ (nghe) · TFNG + diagram labelling, matching headings + sentence endings, matching features + choose TWO ×2 (đọc) · Task 1 hai bản đồ · Task 2 advantages/disadvantages · 46 ô gõ + 50 câu chọn, test 40 câu · P3 449 từ, Task 1 119 từ, Task 2 204 từ

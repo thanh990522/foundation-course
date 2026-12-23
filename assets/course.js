@@ -399,11 +399,12 @@ export const LESSONS = [
  {
   "id": "42",
   "vi": "Người địa điểm và câu chuyện",
-  "en": null,
+  "en": "Places That Tell Stories",
   "gram": "who/which/that; tên địa danh; G114 nhận biết",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson42_Places_That_Tell_Stories.html",
+  "color": "#b3541e",
+  "icon": "🏛️",
+  "draft": true
  }
 ];
 export const BUILT_IDS = LESSONS.filter((l) => l.href).map((l) => l.id);

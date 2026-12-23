@@ -37,10 +37,13 @@ def limit(b, ctx):
     m = re.search(r'class="lim">(.*?)</b>', QT.instruction(b, ctx, 1, 2)); t = m.group(1); k = {"ONE": 1, "TWO": 2, "THREE": 3}
     w = next((k[x] for x in t.split() if x in k), 3); return w, "NUMBER" in t
 def words(a): return len(re.sub(r"[-]", "", a).split())
+_nw = "|".join(sorted(NUM, key=len, reverse=True)) + "|thirteen|fourteen|sixteen|seventeen|eighteen|nineteen|sixty|seventy|eighty|ninety|hundred|thousand|million"
+NUMW = rf"(?:{_nw})(?:[ -](?:and |{_nw})?(?:{_nw})?)*"
 def check(b, ctx, text):
     w, num = limit(b, ctx); T = digits(n(text))
     for a in QT.answers(b):
         for x in a.split("|"):
+            if num and re.fullmatch(NUMW, x.lower()): continue  # "two hundred and fifty" = one number
             toks = x.split(); nn = sum(bool(re.fullmatch(r"[\d.,:/%-]+", t)) or t.lower() in NUM for t in toks)
             if words(x) - (min(nn, 1) if num and words(x) > w else 0) > w: bad.append(f"{ctx} {b['type']}: {x!r} is over the limit ({w} word(s){' + number' if num else ''})")
         if not any(digits(n(x)) in T for x in a.split("|")): bad.append(f"{ctx} {b['type']}: no accepted form of {a!r} is in the text")
