@@ -41,7 +41,7 @@ Thầy yêu cầu (20/12/2026): "lần sau làm thì phải ghi nhớ". Mọi b�
 | Reading | **P1** = bài đọc syllabus + đoạn viết tiếp, **215–270 từ**: 6 TFNG (R4 nằm trong đây) + 6 điền câu (R2, R3). **P2** = **274–309 từ**, đoạn A–E: 5 câu nối đoạn + tóm tắt 5 chỗ trống với word list A–H. **P3** = **380–420 từ**, dữ kiện thật có nguồn: 5 câu nối vế A–G + 4 MCQ |
 | Writing | **4 tab con: Task 1 · theory → Task 1 · chart → Task 2 · theory → Task 2 · opinion** (tab lý thuyết mở đầu tiên, mục 2c) · Chỉ bảng outline (không role-play), **mỗi dòng có 🔑 Keywords** ở cột What to write · **Task 1 = mô tả biểu đồ kiểu IELTS Academic, mức cơ bản, 80–100 từ** (cột / đường / bảng, số liệu khảo sát mẫu; outline 4 dòng) · **Task 2 opinion 150–180 từ** (outline 5 dòng) · đồng hồ, đếm chữ, ô feedback, bài mẫu đúng độ dài và đúng format IELTS (mục 2b) |
 | Speaking | **Part 1: 5 câu** · **Part 2: cue card "Describe …"** (3 gạch đầu dòng + "and explain …"), 4 dòng gợi ý và bài mẫu khoảng 140–170 từ · **Part 3: 3 câu**. Mỗi câu có 4 cụm `.wl` và câu mẫu. **Không dùng tranh, bảng vẽ, trò đoán, khảo sát** (mục 2b) |
-| Test | **20 câu**, gắn mã syllabus **V1–V5, G1–G6, T1, T2**; câu gõ chấp nhận các cách viết đúng (didn't / did not …) |
+| Test | **40 câu trắc nghiệm A–D** (thầy đổi 23/12/2026, mục 2d): **Part A · 20 câu từ vựng** (đủ 20 từ syllabus, có V1–V5) + **Part B · 20 câu ngữ pháp** (G1–G6 + 14 câu cùng ngữ pháp của bài). Mọi câu là **điền chỗ trống trong ngữ cảnh rõ ràng**, không hỏi định nghĩa, không dịch (T1/T2 bỏ) |
 
 - **Tổng mỗi bài:** **46 ô gõ + 50 câu trắc nghiệm**. Script kiểm tra phải ra đúng 46/46 và 50/50.
 - **Độ dài cho L29–L42** (thầy đã duyệt 22/12/2026, bảng trong `ROADMAP.md`): P3 420–480 từ, Task 1 (biểu đồ) 100–120 từ, Task 2 180–220 từ. `run.sh` tự kiểm tra Task 1/Task 2 theo mức này từ L29.
@@ -94,6 +94,29 @@ Thầy yêu cầu (20/12/2026): "lần sau làm thì phải ghi nhớ". Mọi b�
 - L18+ do `build_lesson.py` sinh. L01–L17 ghi bằng `python3 tools/lesson_builder/patch_theory.py [số bài | review]` (Task 2 đọc từ chính trang). Sửa `theory.py` xong: chạy `patch_theory.py` (gồm L14, vì builder copy phần đầu trang L14 có CSS lý thuyết) rồi `run.sh 18 … 28`.
 - Trên điện thoại (≤ 600px) bảng lý thuyết hiện thành từng khối dọc, từ vựng 2 cột. Sửa CSS xong phải chụp màn hình desktop và mobile.
 
+## 2d. Unit test 40 câu (thầy yêu cầu 23/12/2026, áp dụng L01–L30 và mọi bài sau)
+
+- Tab Test = **20 câu trắc nghiệm từ vựng + 20 câu trắc nghiệm ngữ pháp**, mỗi câu 4 lựa chọn A–D. Học sinh làm hết rồi bấm Submit: hiện điểm /40, đáp án và lời giải thích từng câu.
+- **Mọi câu là điền chỗ trống có ngữ cảnh rõ ràng** (câu hoặc hội thoại ngắn). Không hỏi định nghĩa ("A ___ is a person who …"), không dịch, không "Viết từ tiếng Anh …". `unit_test.check()` dừng build nếu câu có các chữ đó.
+- **Ngữ cảnh phải loại được cả 3 phương án nhiễu.** Phương án nhiễu là từ cùng bài, cùng từ loại. Không để hai phương án cùng đúng ngữ pháp và nghĩa. Lỗi đã gặp khi soạn và đã sửa:
+  - "When I arrived, the police talked / were talking": cả hai đều đúng, nên đổi phương án nhiễu thành dạng sai hẳn (are talking).
+  - "Yesterday / Last weekend I went to the dentist": cả hai đều hợp.
+  - "My grandfather ___ in 1950": died / got married cũng hợp, nên thêm "His seventieth birthday was in 2020".
+  - bring / take khi không rõ người nói ở đâu.
+- **Không dùng ngữ pháp bài sau:** chưa tới L23 thì không dùng quá khứ đơn, chưa tới L27 thì không dùng hiện tại hoàn thành, kể cả trong câu từ vựng.
+- Không để lộ đáp án trong câu (vd. "go ___ at the shopping centre"). Không dùng tên thương hiệu cửa hàng thật hay người thật khi không cần.
+- **Part A (từ vựng):** đủ 20 từ syllabus (10 core + 10 extension), được dùng dạng chia (went out, caught the bus). V1–V5 gắn đúng từ của syllabus.
+- **Part B (ngữ pháp):** G1–G6 của syllabus chuyển thành trắc nghiệm, cộng 14 câu cùng ngữ pháp của bài.
+- Mỗi câu khai báo `(câu có <B>, [đáp án đúng, nhiễu, nhiễu, nhiễu], why, mã)`:
+  - **đáp án đúng viết đầu tiên**; renderer tự đảo vị trí sao cho A/B/C/D mỗi chữ 5 lần trong mỗi Part (cố định theo seed);
+  - câu ngữ pháp bắt buộc có why; câu từ vựng bỏ trống why thì tự lấy nghĩa ở thẻ từ (không tìm thấy thẻ thì build dừng, phải viết why);
+  - chỉ một `<B>` mỗi câu, đáp án không có `|`.
+- Renderer chung: `tools/lesson_builder/unit_test.py`. CSS của tab Test nằm trong chính section, vì luật `.blank` của phần đầu L14 chỉ áp cho `.mstem`; từng bị lỗi chỗ trống không hiện gạch chân.
+- Dữ liệu:
+  - L18 trở đi: `TEST_V`, `TEST_G` trong `content_NN.py` (mẫu `content_30.py`).
+  - L01–L17: `tools/lesson_builder/unit_tests_L01_L17.py`, ghi vào trang bằng `python3 tools/lesson_builder/patch_test.py [số bài …]`. Lệnh này chỉ thay `<section id="p-review">`; trang L14 bị patch không ảnh hưởng builder (builder chỉ chép phần đầu và phần đuôi trang L14).
+- Trang Review / Progress Test / Writing & Speaking Test không có unit test này.
+
 ## 3. Quy trình build một bài (công cụ ở `tools/lesson_builder/`)
 
 1. **Đọc dữ liệu syllabus** của bài trong `plan/syllabus_42.json`:
@@ -108,7 +131,7 @@ Thầy yêu cầu (20/12/2026): "lần sau làm thì phải ghi nhớ". Mọi b�
 3. **Nghiên cứu dữ kiện thật cho P3** và ghi nguồn ở dòng phụ đề `Passage 3 · adapted from …`.
 4. **Viết `tools/lesson_builder/content_NN.py`:**
    - Theo đúng cấu trúc các file `content_18.py` … `content_28.py`.
-   - Các biến cần có: `LESSON, WARMUP, VOCAB, MATCH, SPELL, BANK, GRAMMAR, ERRORS, GP1, GP1B, GP2, GP3, LIS1, LIS1_SCRIPT, LIS2, LIS2_SCRIPT, P1_TITLE, P1, P1_TFNG, P1_SC, P2_TITLE, P2, P2_MATCH, P2_WORDS, P2_SUMMARY_TITLE, P2_SUMMARY, P2_SUMMARY_KEY, P3_TITLE, P3_SRC, P3, P3_ENDINGS, P3_STEMS, P3_MCQ, W1, W2, SP1, CUE, SP3, TEST`.
+   - Các biến cần có: `LESSON, WARMUP, VOCAB, MATCH, SPELL, BANK, GRAMMAR, ERRORS, GP1, GP1B, GP2, GP3, LIS1, LIS1_SCRIPT, LIS2, LIS2_SCRIPT, P1_TITLE, P1, P1_TFNG, P1_SC, P2_TITLE, P2, P2_MATCH, P2_WORDS, P2_SUMMARY_TITLE, P2_SUMMARY, P2_SUMMARY_KEY, P3_TITLE, P3_SRC, P3, P3_ENDINGS, P3_STEMS, P3_MCQ, W1, W2, SP1, CUE, SP3, TEST_V, TEST_G` (đề Test 40 câu, mục 2d; biến `TEST` cũ đã bỏ).
    - **Từ L30** (khối dạng đề, mục 2): `LIS1`/`LIS2` có `blocks`; thay các biến câu hỏi Reading bằng `R1_BLOCKS, R2_BLOCKS, R3_BLOCKS`; vẫn giữ `P1_TITLE, P1, P2_TITLE, P2, P3_TITLE, P3_SRC, P3`. Mẫu: `content_30.py`.
    - Bài mới (từ L29) không có `drafts.json`, nên viết thẳng WARMUP, GP1, P3 trong file.
    - Bài mẫu writing luôn viết thẳng trong `W1['model']`, `W2['model']` (danh sách đoạn; L18–L28 đã bỏ `writing_models()`).
@@ -118,7 +141,7 @@ Thầy yêu cầu (20/12/2026): "lần sau làm thì phải ghi nhớ". Mọi b�
    - Lệnh này ghi `lessons/LessonNN_*.html`, in số chữ P1/P2/P3/W1/W2/cue, kiểm tra từ vựng không trùng.
    - Rồi chạy Playwright (`check.js`). Kết quả phải đủ cả các điều sau:
      - `typed 46, typedBad []`, `mcq 50, mcqBad []`;
-     - `matchOk 10`, `bankOk 10`, `Score: 20 / 20`;
+     - `matchOk 10`, `bankOk 10`, `testItems 40`, `Score: 40 / 40` và dòng `Test check: OK`;
      - `vocabCards 23`, 23 icon khác nhau;
      - `dupIds []`, `mobile overflow []`, `non-CORS errors []`;
      - audio có thời lượng thật;

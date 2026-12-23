@@ -373,23 +373,9 @@ out.append(sub("sp3", "Speaking", "Part 3 · Discussion") + '<article class="car
            + ibox("TASK", "Answer the questions. Give your opinion, a reason and an example.")
            + "".join(wl(i + 1, q, vn, fr, ch, s) for i, (q, vn, fr, ch, s) in enumerate(C.SP3)) + "</article></div></div></section>")
 
-# ================= TEST =================
-out.append(panel("p-review", "Review", f"Lesson {N} test") + subtabs("review", [("review1", "Test · 20 questions")]))
-out.append(sub("review1", "Review", f"Lesson {N} test", True) + '<article class="card"><p class="strand">Review test · 20 questions · about 15 minutes</p><h3>Vocabulary &amp; grammar test</h3>'
-           + ibox("INSTRUCTIONS", "Answer all 20 questions. Choose A, B or C, or type the answer. Click <b>Submit the test</b> at the end to see your score and the correct answers.")
-           + '<div class="test"><ol class="tl">')
-for i, t in enumerate(C.TEST):
-    kind, tk, prompt, ans, why, opts = t
-    p = prompt.replace("<B>", BLANK) if "<b>" in prompt else stem_blank(prompt)
-    li = f'<li class="ti" data-kind="{kind}" data-ans="{E(expand(ans) if kind == 'tx' else ans)}" data-why="{E(why)}"><span class="tn">{i+1}.</span><div><span class="tk">{tk}</span>{p}'
-    if kind == "mc":
-        assert ans in opts, (ans, opts)
-        li += '<div class="topts">' + "".join(f'<label><input type="radio" name="t{i}" value="{E(o)}"/> {"ABC"[j]}. {E(o)}</label>' for j, o in enumerate(opts)) + "</div>"
-    else:
-        li += f'<div><input type="text" autocomplete="off" aria-label="Answer {i+1}"/></div>'
-    out.append(li + '<div class="ta" aria-live="polite"></div></div></li>')
-out.append('</ol><div class="row-tools" style="border:0;padding:0;margin-top:14px"><button class="btn" type="button" data-submit>✅ Submit the test</button>'
-           '<button class="btn ghost" type="button" data-retry>↺ Try again</button></div><p class="score" aria-live="polite"></p></div></article></div></div></section>')
+# ================= TEST (unit_test.py: 20 vocabulary + 20 grammar MCQ, teacher 23/12/2026) =================
+import unit_test as UT
+out.append(UT.section(N, C.TEST_V, C.TEST_G, {UT.norm(w[0]): w[2] for _, ws in C.VOCAB for w in ws}))
 out.append(f'<div class="wrap"><p class="footnote">Thanh English &middot; Lesson {N} &middot; {E(L["title"])} &middot; {L["footnote"]}</p></div>')
 body = "".join(out)
 

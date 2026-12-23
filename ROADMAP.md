@@ -15,7 +15,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 | Reading | 3 passage tăng dần độ khó, mỗi passage 2 dạng câu IELTS; Passage 3 có dữ kiện thật, đã kiểm chứng nguồn |
 | Writing | 4 tab con: Task 1 · theory → Task 1 · chart (L30+: chart / diagram / map) → Task 2 · theory → Task 2 · opinion (L30+: tên tab theo dạng đề) (lý thuyết: từ vựng + cấu trúc đủ để làm bài) · Chỉ bảng outline (mỗi dòng có 🔑 Keywords) · Task 1 mô tả biểu đồ kiểu IELTS Academic mức cơ bản (cột / đường / bảng, số liệu khảo sát mẫu) · Task 2 opinion theo đề IELTS · đồng hồ, đếm chữ, ô feedback, bài mẫu đúng format IELTS |
 | Speaking | Part 1 · Part 2 (cue card “Describe …”) · Part 3 — không role-play, không dùng tranh / bảng vẽ |
-| Test | 20 câu |
+| Test | 40 câu trắc nghiệm A–D: 20 từ vựng + 20 ngữ pháp, điền chỗ trống có ngữ cảnh (đổi 23/12/2026 cho L01–L30, xem CLAUDE.md mục 2d) |
 
 Độ dài từng khối (theo dải reading của syllabus: 119–131 → 150–159 → 182–193 từ):
 

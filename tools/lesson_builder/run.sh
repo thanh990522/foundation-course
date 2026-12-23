@@ -58,4 +58,4 @@ PY
 f=$(ls "$REPO"/lessons/Lesson$1_*.html)
 node check.js "$f" out/l$1 2>&1 | python3 -c "
 import sys,json;t=sys.stdin.read();i=t.index('{');j=t.index('\nmobile')
-d=json.loads(t[i:j]);print({k:v for k,v in d.items()});print(t[j:].split('errors:')[0].strip());e=t.split('errors:')[1];print('non-CORS errors:',[x for x in e.split('\n') if x.strip() and 'CORS' not in x and 'ERR_FAILED' not in x and x.strip() not in ('[',']')])"
+d=json.loads(t[i:j]);print({k:v for k,v in d.items()});ok=d.get('testItems')==40 and d.get('score','').startswith('Score: 40 / 40');print('Test check:','OK (40 / 40)' if ok else 'FIX testItems %s · %s'%(d.get('testItems'),d.get('score')));print(t[j:].split('errors:')[0].strip());e=t.split('errors:')[1];print('non-CORS errors:',[x for x in e.split('\n') if x.strip() and 'CORS' not in x and 'ERR_FAILED' not in x and x.strip() not in ('[',']')])"
