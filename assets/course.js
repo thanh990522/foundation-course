@@ -279,11 +279,12 @@ export const LESSONS = [
  {
   "id": "30",
   "vi": "Trải nghiệm và lần cụ thể",
-  "en": null,
+  "en": "Have You Been There Before?",
   "gram": "Hiện tại hoàn thành so với quá khứ đơn; be/have/do",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson30_Have_You_Been_There_Before.html",
+  "color": "#3a5f8f",
+  "icon": "🏯",
+  "draft": true
  },
  {
   "id": "31",

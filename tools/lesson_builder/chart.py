@@ -135,16 +135,136 @@ def _table(c):
     return f'<div class="table-scroll"><table class="ch-tbl"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
 
 
+# ---------------- L30+: pie · process · map · mixed (teacher 23/12/2026: cover every IELTS Task 1 type) ----------------
+# pie   : dict(kind='pie', title, unit, what, cats=[...], pies=[(caption, [percent per cat])])   1–2 pies, <= 5 parts, each pie = 100
+#         colours = validated categorical slots 1–5 in fixed order (same part, same colour in both pies); slots 2–5 are below 3:1
+#         on white, so every slice carries its percentage, the legend names every part and the chart has a table view.
+# process: dict(kind='process', title, unit, steps=[(icon, label, detail)])                       5–8 stages, read left → right, then right → left
+# map   : dict(kind='map', title, unit, cols, rows, maps=[(caption, [(row, col, rowspan, colspan, label, cls)])])  cls: bld grn wat road car emp
+# mixed : dict(kind='mixed', title, unit, parts=[chart spec, chart spec])                           e.g. bar chart + table
+PIE = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac"]
+NOTE_DIAGRAM = "Practice diagram · Sơ đồ mẫu để luyện viết."
+NOTE_MAP = "Practice maps · Bản đồ mẫu để luyện viết, không phải bản đồ thật."
+CSS2 = ("<style id=\"chart2-css\">"
+        ".ch-pies{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 26px;margin:2px 0 2px}"
+        ".ch-pie{margin:0;text-align:center;width:min(100%,240px)}.ch-pie svg{display:block;width:100%;height:auto;overflow:visible}"
+        ".ch-pie path{stroke:#fff;stroke-width:2px;stroke-linejoin:round}.ch-pie text{font-family:var(--sans);font-weight:700;fill:#191919;font-variant-numeric:tabular-nums}"
+        ".ch-pie figcaption{font-size:13.5px;font-weight:700;margin-top:2px}"
+        ".ch .p1{background:#257de0}.ch .p2{background:#f47230}.ch .p3{background:#00b894}.ch .p4{background:#f2a600}.ch .p5{background:#ee7fac}"
+        ".ch-proc{list-style:none;margin:16px 0 6px;padding:0;display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));gap:26px 34px}"
+        ".ch-proc li{position:relative;border:1.5px solid #c2c2c2;border-radius:10px;padding:12px 8px 8px;background:#fff;text-align:center;font-size:13.5px;line-height:1.3}"
+        ".ch-proc .ic{display:block;font-size:26px;line-height:1.2}.ch-proc b{display:block}.ch-proc small{display:block;color:var(--ink-soft);font-size:12.5px;margin-top:2px}"
+        ".ch-proc .sn{position:absolute;top:-11px;left:-11px;width:22px;height:22px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;font-weight:700;"
+        "display:flex;align-items:center;justify-content:center}"
+        ".ch-proc li::after{position:absolute;font-size:19px;line-height:1;color:var(--ink-soft)}"
+        ".ch-proc .a-r::after{content:'→';right:-27px;top:50%;transform:translateY(-50%)}.ch-proc .a-l::after{content:'←';left:-27px;top:50%;transform:translateY(-50%)}"
+        ".ch-proc .a-d::after{content:'↓';left:50%;bottom:-24px;transform:translateX(-50%)}"
+        ".ch-maps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px 20px;margin:2px 0}"
+        ".ch-map{margin:0}.ch-map figcaption{font-size:14px;font-weight:700;text-align:center;margin:0 0 5px}"
+        ".ch-mapg{position:relative;display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));grid-template-rows:repeat(var(--r),46px);gap:4px;"
+        "padding:6px;border:1.5px solid #8f8a80;border-radius:6px;background:#fbfaf7}"
+        ".ch-mapg span{display:flex;align-items:center;justify-content:center;text-align:center;font-size:12.5px;line-height:1.2;padding:2px 3px;border-radius:4px;"
+        "border:1.5px solid transparent;color:var(--ink);overflow:hidden}"
+        ".ch-mapg .bld{background:#efece4;border-color:#8f8a80}.ch-mapg .grn{background:#e1f0da;border-color:#7aa86b}.ch-mapg .wat{background:#dcecf7;border-color:#6f9cc0}"
+        ".ch-mapg .road{background:#e6e6e6;font-style:italic;color:var(--ink-soft)}.ch-mapg .car{background:#f6f6f6;border:1.5px dashed #9a9a9a}"
+        ".ch-mapg .emp{background:#fff;border:1.5px dashed #b9b9b9;color:var(--ink-soft)}.ch-mapg .let{font-size:16px;font-weight:700;background:#fff;border-color:var(--ink)}"
+        ".ch-north{position:absolute;top:-2px;right:-2px;transform:translate(40%,-60%);background:#fff;border:1px solid #8f8a80;border-radius:50%;width:26px;height:26px;"
+        "display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;line-height:1;z-index:1}"
+        ".ch-mixed .ch-part+.ch-part{margin-top:14px;padding-top:12px;border-top:1px solid var(--line-soft)}.ch-part-t{font-size:14px;font-weight:700;margin:0 0 6px}"
+        "@media(max-width:600px){.ch-proc{grid-template-columns:1fr;gap:24px}.ch-proc li{grid-row:auto!important;grid-column:auto!important}"
+        ".ch-proc .a-r::after,.ch-proc .a-l::after,.ch-proc .a-d::after{content:'↓';left:50%;right:auto;top:auto;bottom:-23px;transform:translateX(-50%)}"
+        ".ch-proc li:last-child::after{content:none!important}.ch-mapg{grid-template-rows:repeat(var(--r),40px)}.ch-mapg span{font-size:11.5px}}"
+        "</style>")
+
+
+def _pie(c):
+    import math
+    cats, pies = c["cats"], c["pies"]
+    assert len(cats) <= 5, "pie: at most 5 parts"
+    figs = []
+    for cap, vals in pies:
+        assert abs(sum(vals) - 100) < 0.01, ("pie must add up to 100", cap, vals)
+        a0, paths, texts = -90.0, "", ""
+        for k, (cat, v) in enumerate(zip(cats, vals)):
+            if v <= 0: continue
+            a1 = a0 + v * 3.6
+            x0, y0 = math.cos(math.radians(a0)), math.sin(math.radians(a0))
+            x1, y1 = math.cos(math.radians(a1)), math.sin(math.radians(a1))
+            d = (f"M0,0 L{x0:.4f},{y0:.4f} A1,1 0 {1 if v > 50 else 0},1 {x1:.4f},{y1:.4f} Z") if v < 100 else "M0,-1 A1,1 0 1,1 0,1 A1,1 0 1,1 0,-1 Z"
+            lab = f"{cap}, {cat}: {_n(v)}% of {c['what']}"
+            paths += (f'<path d="{d}" fill="{PIE[k]}" vector-effect="non-scaling-stroke" tabindex="0" role="img" aria-label="{E(lab)}" '
+                      f'data-cv="{_n(v)}%" data-ct="{E(cat)} · {E(cap)}"></path>')
+            am = math.radians((a0 + a1) / 2); r = 0.64 if v >= 9 else 1.2
+            texts += f'<text x="{r * math.cos(am):.3f}" y="{r * math.sin(am) + 0.06:.3f}" text-anchor="middle" font-size="0.17">{_n(v)}%</text>'
+            a0 = a1
+        figs.append(f'<figure class="ch-pie"><svg viewBox="-1.42 -1.32 2.84 2.64" aria-hidden="false" focusable="false">{paths}'
+                    f'<g aria-hidden="true">{texts}</g></svg><figcaption>{E(cap)}</figcaption></figure>')
+    leg = '<div class="ch-leg">' + "".join(f'<span><i class="p{k + 1}"></i>{E(cat)}</span>' for k, cat in enumerate(cats)) + "</div>"
+    return leg + '<div class="ch-pies">' + "".join(figs) + "</div>"
+
+
+def _pie_table(c):
+    head = "".join(f'<th scope="col" class="n">{E(cap)}</th>' for cap, _ in c["pies"])
+    rows = "".join(f'<tr><th scope="row">{E(cat)}</th>' + "".join(f'<td class="n">{_n(v[i])}%</td>' for _, v in c["pies"]) + "</tr>" for i, cat in enumerate(c["cats"]))
+    return (f'<details class="ch-data"><summary>📋 Bảng số liệu · table view</summary><table><thead><tr><th scope="col">{E(c.get("cat_head", ""))}</th>'
+            f"{head}</tr></thead><tbody>{rows}</tbody></table></details>")
+
+
+def _process(c):
+    st = c["steps"]; n = len(st); cols = 3 if n > 4 else n
+    lis = []
+    for i, (ic, lab, det) in enumerate(st):
+        r, k = divmod(i, cols); col = k + 1 if r % 2 == 0 else cols - k
+        last = i == n - 1
+        arrow = "" if last else ("a-d" if k == cols - 1 else ("a-r" if r % 2 == 0 else "a-l"))
+        lis.append(f'<li class="{arrow}" style="grid-row:{r + 1};grid-column:{col}"><span class="sn" aria-hidden="true">{i + 1}</span>'
+                   f'<span class="ic" aria-hidden="true">{ic}</span><b>{E(lab)}</b>' + (f"<small>{E(det)}</small>" if det else "") + "</li>")
+    return f'<ol class="ch-proc" style="--c:{cols}" aria-label="{n} stages">' + "".join(lis) + "</ol>"
+
+
+def plan_html(cols, rows, cells, caption=None, north=True):
+    """A simple plan / map as a CSS grid; cells = [(row, col, rowspan, colspan, label, cls)] (also used for Listening map labelling)."""
+    sp = "".join(f'<span class="{cl}" style="grid-area:{r} / {c} / span {rs} / span {cs}">{E(lab)}</span>' for r, c, rs, cs, lab, cl in cells)
+    g = f'<div class="ch-mapg" style="--c:{cols};--r:{rows}">' + (f'<b class="ch-north" aria-label="North">N↑</b>' if north else "") + sp + "</div>"
+    return f'<figure class="ch-map">' + (f"<figcaption>{E(caption)}</figcaption>" if caption else "") + g + "</figure>"
+
+
+def _map(c):
+    return '<div class="ch-maps">' + "".join(plan_html(c["cols"], c["rows"], cells, cap) for cap, cells in c["maps"]) + "</div>"
+
+
+def _mixed(c):
+    parts = []
+    for k, p in enumerate(c["parts"]):
+        body = {"bar": _bar, "line": _line, "table": _table, "pie": _pie}[p["kind"]](p)
+        extra = "" if p["kind"] == "table" else (_pie_table(p) if p["kind"] == "pie" else _data_table(p))
+        parts.append(f'<div class="ch-part"><p class="ch-part-t">{E(p["title"])}<span class="ch-u">{E(p["unit"])}</span></p>{body}{extra}</div>')
+    return '<div class="ch-mixed">' + "".join(parts) + "</div>"
+
+
 def chart_html(c, cid="ch1"):
     kind = c["kind"]
-    body = {"bar": _bar, "line": _line, "table": _table}[kind](c)
-    extra = "" if kind == "table" else _data_table(c) + '<div class="ch-tip" hidden></div>'
+    body = {"bar": _bar, "line": _line, "table": _table, "pie": _pie, "process": _process, "map": _map, "mixed": _mixed}[kind](c)
+    tip = '<div class="ch-tip" hidden></div>'
+    extra = ("" if kind in ("table", "process", "map") else tip if kind == "mixed" else
+             _pie_table(c) + tip if kind == "pie" else _data_table(c) + tip)
+    note = c.get("note", {"process": NOTE_DIAGRAM, "map": NOTE_MAP}.get(kind, NOTE))
     return (f'<figure class="ch ch-is-{kind}" role="group" aria-labelledby="{cid}-t"><figcaption class="ch-t" id="{cid}-t">{E(c["title"])}'
-            f'<span class="ch-u">{E(c["unit"])}</span></figcaption>{body}<p class="ch-note">{E(c.get("note", NOTE))}</p>{extra}</figure>')
+            f'<span class="ch-u">{E(c["unit"])}</span></figcaption>{body}<p class="ch-note">{E(note)}</p>{extra}</figure>')
 
 
 def chart_numbers(c):
     """Every number a model answer may quote: values, totals, axis steps (used by the IELTS check)."""
+    import re
+    if c["kind"] == "mixed":
+        return set().union(*(chart_numbers(p) for p in c["parts"]))
+    if c["kind"] == "pie":
+        vals = {float(v) for _, s in c["pies"] for v in s}
+        return vals | {float(a + b) for _, s in c["pies"] for i, a in enumerate(s) for b in s[i + 1:]} | {100.0}
+    if c["kind"] == "process":
+        return {float(len(c["steps"]))} | {float(x) for _, l, d in c["steps"] for x in re.findall(r"\d+", l + " " + (d or ""))}
+    if c["kind"] == "map":
+        return {float(x) for cap, cells in c["maps"] for x in re.findall(r"\d+", cap + " " + " ".join(str(z[4]) for z in cells))} | {float(len(c["maps"]))}
     if c["kind"] == "table":
         vals = []
         for r in c["rows"]:
@@ -157,12 +277,28 @@ def chart_numbers(c):
     return set(vals) | set(tot)
 
 
-def task_text(intro, words="80–100"):
-    """IELTS Academic Task 1 prompt, basic level."""
-    return (f'{intro} {TASK_EN}<br><i>Write {words} words.</i><span class="vn tvn">{TASK_VN} Số liệu trong biểu đồ là khảo sát mẫu để luyện viết.</span>')
+def task_text(intro, words="80–100", vn=" Số liệu trong biểu đồ là khảo sát mẫu để luyện viết."):
+    """IELTS Academic Task 1 prompt, basic level (vn: last Vietnamese sentence, e.g. for a diagram or a map)."""
+    return (f'{intro} {TASK_EN}<br><i>Write {words} words.</i><span class="vn tvn">{TASK_VN}{vn}</span>')
 
 
-KIND = {"bar": "bar chart", "line": "line graph", "table": "table"}
+VN_DIAGRAM = " Sơ đồ là ví dụ mẫu để luyện viết."
+VN_MAP = " Hai bản đồ là ví dụ mẫu để luyện viết, không phải bản đồ thật."
+KIND = {"bar": "bar chart", "line": "line graph", "table": "table", "pie": "pie chart", "process": "process diagram", "map": "map", "mixed": "bar chart and table"}
+
+
+def kind_name(c):
+    """English name of the Task 1 visual, e.g. 'pie charts', 'bar chart and table'."""
+    k = c["kind"]
+    if k == "pie": return "pie charts" if len(c["pies"]) > 1 else "pie chart"
+    if k == "map": return "maps" if len(c["maps"]) > 1 else "map"
+    if k == "mixed": return " and ".join(KIND[p["kind"]] for p in c["parts"])
+    return KIND[k]
+
+
+def tab_name(c):
+    """Writing subtab / panel label: chart, diagram or map."""
+    return {"process": "diagram", "map": "map"}.get(c["kind"], "chart") if c else "chart"
 
 
 def kw(words):
@@ -176,7 +312,7 @@ def writing_html(sid, W, wid, kind, on):
     mins = W["secs"] // 60
     model = "".join(f"<p>{p}</p>" for p in W["model"])
     ch = W.get("chart")
-    strand = f"Task 1 · {KIND[ch['kind']]}" if ch else kind
+    strand = f"Task 1 · {kind_name(ch)}" if ch else kind
     fig = (chart_html(ch, f"ch-{wid}") + JS) if ch else ""
     return (f'<div class="sub{" on" if on else ""}" id="s-{sid}"><p class="strand">Writing</p><h3 class="subhead-title">{W["sub"]}</h3>'
             f'<article class="card"><p class="strand">Writing {strand} · about {mins} minutes</p><h3>{W["h"]}</h3>'
@@ -204,7 +340,7 @@ _NW.update({"thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, 
 def model_numbers(text):
     """Numbers quoted in a model paragraph (digits and number words; class names, weeks and clock times skipped)."""
     import re
-    t = re.sub(r"Class \w+|Weeks? \d+( and \d+)?|\d+ ?(a\.m\.|p\.m\.)|half past \w+|\w+ o’clock|\b\w+ and half past", " ", text)
+    t = re.sub(r"Class \w+|Grade \d+|\bat one \w+|Weeks? \d+( and \d+)?|\d+ ?(a\.m\.|p\.m\.)|half past \w+|\w+ o’clock|\b\w+ and half past", " ", text)
     out = []
     for w in re.findall(r"[A-Za-z]+(?:-[a-z]+)?|\d+(?:\.\d+)?", t):
         lw = w.lower()

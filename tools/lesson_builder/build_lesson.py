@@ -195,29 +195,59 @@ out.append('<div class="qgrid">' + "".join(ta_q(k + 1, E(w), a, m, ex) for k, (w
 out.append(tools("gp3", "all") + "</article></div></div></section>")
 
 # ================= LISTENING =================
-n1 = sum(len(s[1]) for s in C.LIS1["sections"]); n2 = len(C.LIS2["qs"])
-out.append(panel("p-listening", "Listening", f"2 parts · {n1 + n2} questions · real audio"))
-out.append(subtabs("lis", [("lis1", f"Part 1 · Q1–{n1}"), ("lis2", f"Part 2 · Q{n1+1}–{n1+n2}")]))
-d = C.LIS1
-out.append(sub("lis1", "Listening", f"Part 1 · Questions 1–{n1}", on=True))
-out.append(f'<article class="card" id="{d["id"]}"><p class="strand">Part 1 · Questions 1–{n1}</p><h3>{E(d["title"])}</h3>' + audio(d))
-out.append(ibox(f"QUESTIONS 1–{n1}", d.get("instr", 'Complete the notes below. Write <b class="lim">ONE WORD AND/OR A NUMBER</b> for each answer.')))
-f = f'<div class="form-sheet notes-form"><h4>{E(d["form_title"])}</h4>' + (f'<p class="ex"><i>Example:</i> {E(d["example"][0])} &nbsp;<b>{E(d["example"][1])}</b></p>' if d.get("example") else "")
-k = 0
-for head, items in d["sections"]:
-    f += f"<h5>{E(head)}</h5>"
-    for pre, post, a in items:
-        k += 1; f += inline_q(k, E(pre), E(post), a, a.split("|")[0])
-out.append(f + "</div>" + tools(d["id"], "all") + script(C.LIS1_SCRIPT) + "</article></div>")
-d = C.LIS2
-out.append(sub("lis2", "Listening", f"Part 2 · Questions {n1+1}–{n1+n2}"))
-out.append(f'<article class="card" id="{d["id"]}"><p class="strand">Part 2 · Questions {n1+1}–{n1+n2}</p><h3>{E(d["title"])}</h3>' + audio(d))
-out.append(ibox(f"QUESTIONS {n1+1}–{n1+n2}", 'Choose the correct letter, <b class="lim">A, B or C</b>.'))
-ms = []
-for j, (q, opts, a) in enumerate(d["qs"]):
-    lab = [f"{LET[i]}  {o}" for i, o in enumerate(opts)]
-    ms.append(mcq(n1 + 1 + j, E(q), lab, lab[a], fixed=True))
-out.append('<div class="mgrid one">' + "".join(ms) + "</div>" + tools(d["id"]) + script(C.LIS2_SCRIPT) + "</article></div></div></section>")
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import types, qtypes as QT  # IELTS question-type blocks (L30 on); L14–L29 content keeps the fixed layout below
+H = types.SimpleNamespace(inline_q=inline_q, mcq=mcq)
+USES_BLOCKS = bool(C.LIS1.get("blocks") or getattr(C, "R1_BLOCKS", None))
+
+
+def block_set(blocks, start, ctx):
+    """rubric + questions of each block, numbered from start; returns (html, number of questions)."""
+    h, n = "", start
+    for b in blocks:
+        c = QT.count(b); z = n + c - 1
+        h += ibox(f"QUESTIONS {n}–{z}" if c > 1 else f"QUESTION {n}", QT.instruction(b, ctx, n, z)) + QT.render(H, b, n, ctx)
+        n += c
+    return h, n - start
+
+
+if C.LIS1.get("blocks"):
+    n1 = sum(QT.count(b) for b in C.LIS1["blocks"]); n2 = sum(QT.count(b) for b in C.LIS2["blocks"])
+    assert all(QT.typed(b) for b in C.LIS1["blocks"]) and not any(QT.typed(b) for b in C.LIS2["blocks"]), "Part 1 typed, Part 2 choice"
+    out.append(panel("p-listening", "Listening", f"2 parts · {n1 + n2} questions · real audio"))
+    out.append(subtabs("lis", [("lis1", f"Part 1 · Q1–{n1}"), ("lis2", f"Part 2 · Q{n1+1}–{n1+n2}")]))
+    d = C.LIS1
+    out.append(sub("lis1", "Listening", f"Part 1 · Questions 1–{n1}", on=True))
+    out.append(f'<article class="card" id="{d["id"]}"><p class="strand">Part 1 · Questions 1–{n1}</p><h3>{E(d["title"])}</h3>' + audio(d))
+    out.append(block_set(d["blocks"], 1, "listening")[0] + tools(d["id"], "all") + script(C.LIS1_SCRIPT) + "</article></div>")
+    d = C.LIS2
+    out.append(sub("lis2", "Listening", f"Part 2 · Questions {n1+1}–{n1+n2}"))
+    out.append(f'<article class="card" id="{d["id"]}"><p class="strand">Part 2 · Questions {n1+1}–{n1+n2}</p><h3>{E(d["title"])}</h3>' + audio(d))
+    out.append(block_set(d["blocks"], n1 + 1, "listening")[0] + tools(d["id"]) + script(C.LIS2_SCRIPT) + "</article></div></div></section>")
+else:
+    n1 = sum(len(s[1]) for s in C.LIS1["sections"]); n2 = len(C.LIS2["qs"])
+    out.append(panel("p-listening", "Listening", f"2 parts · {n1 + n2} questions · real audio"))
+    out.append(subtabs("lis", [("lis1", f"Part 1 · Q1–{n1}"), ("lis2", f"Part 2 · Q{n1+1}–{n1+n2}")]))
+    d = C.LIS1
+    out.append(sub("lis1", "Listening", f"Part 1 · Questions 1–{n1}", on=True))
+    out.append(f'<article class="card" id="{d["id"]}"><p class="strand">Part 1 · Questions 1–{n1}</p><h3>{E(d["title"])}</h3>' + audio(d))
+    out.append(ibox(f"QUESTIONS 1–{n1}", d.get("instr", 'Complete the notes below. Write <b class="lim">ONE WORD AND/OR A NUMBER</b> for each answer.')))
+    f = f'<div class="form-sheet notes-form"><h4>{E(d["form_title"])}</h4>' + (f'<p class="ex"><i>Example:</i> {E(d["example"][0])} &nbsp;<b>{E(d["example"][1])}</b></p>' if d.get("example") else "")
+    k = 0
+    for head, items in d["sections"]:
+        f += f"<h5>{E(head)}</h5>"
+        for pre, post, a in items:
+            k += 1; f += inline_q(k, E(pre), E(post), a, a.split("|")[0])
+    out.append(f + "</div>" + tools(d["id"], "all") + script(C.LIS1_SCRIPT) + "</article></div>")
+    d = C.LIS2
+    out.append(sub("lis2", "Listening", f"Part 2 · Questions {n1+1}–{n1+n2}"))
+    out.append(f'<article class="card" id="{d["id"]}"><p class="strand">Part 2 · Questions {n1+1}–{n1+n2}</p><h3>{E(d["title"])}</h3>' + audio(d))
+    out.append(ibox(f"QUESTIONS {n1+1}–{n1+n2}", 'Choose the correct letter, <b class="lim">A, B or C</b>.'))
+    ms = []
+    for j, (q, opts, a) in enumerate(d["qs"]):
+        lab = [f"{LET[i]}  {o}" for i, o in enumerate(opts)]
+        ms.append(mcq(n1 + 1 + j, E(q), lab, lab[a], fixed=True))
+    out.append('<div class="mgrid one">' + "".join(ms) + "</div>" + tools(d["id"]) + script(C.LIS2_SCRIPT) + "</article></div></div></section>")
 
 # ================= READING =================
 def passage(title, eyebrow, paras, lettered):
@@ -241,51 +271,76 @@ def letter_list(items, tag="ol", cols=False, w=34):
 
 TFNG_BOX = ('Do the following statements agree with the information in the passage? Choose<br><b class="lim">TRUE</b> if the statement agrees with the '
             'information<br><b class="lim">FALSE</b> if the statement contradicts the information<br><b class="lim">NOT GIVEN</b> if there is no information on this')
-out.append(panel("p-reading", "Reading", "3 passages · 31 questions"))
-out.append(subtabs("reading", [("reading1", "Passage 1"), ("reading2", "Passage 2"), ("reading3", "Passage 3")]))
-out.append(sub("reading1", "Reading", "Passage 1 · Questions 1–12", on=True))
-out.append(passage(C.P1_TITLE, "Passage 1", C.P1, False))
-pa = card("r1a15", "Questions 1–6", "True / False / Not Given") + ibox("QUESTIONS 1–6", TFNG_BOX) + '<div class="mgrid one">' + "".join(
-    mcq(i + 1, E(t[0]), ["TRUE", "FALSE", "NOT GIVEN"], t[1], t[2] if len(t) > 2 else "", True) for i, t in enumerate(C.P1_TFNG)) + "</div>" + tools("r1a15") + "</article>"
-pb = card("r1b15", "Questions 7–12", "Sentence completion") + ibox("QUESTIONS 7–12", 'Complete the sentences below. Choose <b class="lim">NO MORE THAN TWO WORDS</b> from the passage for each answer.') + '<div class="qgrid one">' + "".join(
-    inline_q(7 + i, E(t[0]), E(t[1]), t[2], t[3], t[4] if len(t) > 4 else "") for i, t in enumerate(C.P1_SC)) + "</div>" + tools("r1b15", "all") + "</article>"
-out.append(qt(["Questions 1–6", "Questions 7–12"], [pa, pb]) + "</div>")
+if getattr(C, "R1_BLOCKS", None):
+    RB = [C.R1_BLOCKS, C.R2_BLOCKS, C.R3_BLOCKS]
+    cnt = [sum(QT.count(b) for b in bs) for bs in RB]
+    out.append(panel("p-reading", "Reading", f"3 passages · {sum(cnt)} questions"))
+    out.append(subtabs("reading", [("reading1", "Passage 1"), ("reading2", "Passage 2"), ("reading3", "Passage 3")]))
+    q0 = 1
+    for p, (title, ey, paras, lettered) in enumerate([(C.P1_TITLE, "Passage 1", C.P1, False), (C.P2_TITLE, "Passage 2", C.P2, True), (C.P3_TITLE, C.P3_SRC, C.P3, True)]):
+        out.append(sub(f"reading{p+1}", "Reading", f"Passage {p+1} · Questions {q0}–{q0 + cnt[p] - 1}", on=(p == 0)))
+        out.append(passage(title, ey, paras, lettered))
+        labs, panes, n = [], [], q0
+        for k, b in enumerate(RB[p]):
+            c = QT.count(b); z = n + c - 1; cid = f"r{p+1}{'abcd'[k]}q"
+            labs.append(f"Questions {n}–{z}")
+            panes.append(card(cid, f"Questions {n}–{z}", QT.NAME[b["type"]]) + ibox(f"QUESTIONS {n}–{z}", QT.instruction(b, "reading", n, z))
+                         + QT.render(H, b, n, "reading") + tools(cid, "all" if QT.typed(b) else None) + "</article>")
+            n += c
+        out.append(qt(labs, panes) + ("</div>" if p < 2 else "</div></div></section>"))
+        q0 += cnt[p]
+else:
+    out.append(panel("p-reading", "Reading", "3 passages · 31 questions"))
+    out.append(subtabs("reading", [("reading1", "Passage 1"), ("reading2", "Passage 2"), ("reading3", "Passage 3")]))
+    out.append(sub("reading1", "Reading", "Passage 1 · Questions 1–12", on=True))
+    out.append(passage(C.P1_TITLE, "Passage 1", C.P1, False))
+    pa = card("r1a15", "Questions 1–6", "True / False / Not Given") + ibox("QUESTIONS 1–6", TFNG_BOX) + '<div class="mgrid one">' + "".join(
+        mcq(i + 1, E(t[0]), ["TRUE", "FALSE", "NOT GIVEN"], t[1], t[2] if len(t) > 2 else "", True) for i, t in enumerate(C.P1_TFNG)) + "</div>" + tools("r1a15") + "</article>"
+    pb = card("r1b15", "Questions 7–12", "Sentence completion") + ibox("QUESTIONS 7–12", 'Complete the sentences below. Choose <b class="lim">NO MORE THAN TWO WORDS</b> from the passage for each answer.') + '<div class="qgrid one">' + "".join(
+        inline_q(7 + i, E(t[0]), E(t[1]), t[2], t[3], t[4] if len(t) > 4 else "") for i, t in enumerate(C.P1_SC)) + "</div>" + tools("r1b15", "all") + "</article>"
+    out.append(qt(["Questions 1–6", "Questions 7–12"], [pa, pb]) + "</div>")
 
-out.append(sub("reading2", "Reading", "Passage 2 · Questions 13–22"))
-out.append(passage(C.P2_TITLE, "Passage 2", C.P2, True))
-pa = card("r2a15", "Questions 13–17", "Matching information") + ibox("QUESTIONS 13–17", 'The passage has five paragraphs, <b class="lim">A–E</b>. Which paragraph contains the following information?') + '<div class="mgrid one">' + "".join(
-    mcq(13 + i, E(t), list("ABCDE"), a, fixed=True) for i, (t, a) in enumerate(C.P2_MATCH)) + "</div>" + tools("r2a15") + "</article>"
-summ = E(C.P2_SUMMARY)
-for g in range(18, 23): summ = summ.replace("{%d}" % g, f"<b> ({g}) ______ </b>")
-pb = (card("r2b15", "Questions 18–22", "Summary completion") + ibox("QUESTIONS 18–22", 'Complete the summary using the list of words, <b class="lim">A–H</b>, below.')
-      + letter_list(C.P2_WORDS, "ul", True, 26) + f'<p class="readingtext" style="font-size:16px;margin:10px 0 0"><b>{E(C.P2_SUMMARY_TITLE)}</b><br>{summ}</p>'
-      + '<div class="mgrid one">' + "".join(mcq(g, f"Gap ({g})", list("ABCDEFGH"), C.P2_SUMMARY_KEY[g], fixed=True) for g in range(18, 23)) + "</div>" + tools("r2b15") + "</article>")
-out.append(qt(["Questions 13–17", "Questions 18–22"], [pa, pb]) + "</div>")
+    out.append(sub("reading2", "Reading", "Passage 2 · Questions 13–22"))
+    out.append(passage(C.P2_TITLE, "Passage 2", C.P2, True))
+    pa = card("r2a15", "Questions 13–17", "Matching information") + ibox("QUESTIONS 13–17", 'The passage has five paragraphs, <b class="lim">A–E</b>. Which paragraph contains the following information?') + '<div class="mgrid one">' + "".join(
+        mcq(13 + i, E(t), list("ABCDE"), a, fixed=True) for i, (t, a) in enumerate(C.P2_MATCH)) + "</div>" + tools("r2a15") + "</article>"
+    summ = E(C.P2_SUMMARY)
+    for g in range(18, 23): summ = summ.replace("{%d}" % g, f"<b> ({g}) ______ </b>")
+    pb = (card("r2b15", "Questions 18–22", "Summary completion") + ibox("QUESTIONS 18–22", 'Complete the summary using the list of words, <b class="lim">A–H</b>, below.')
+          + letter_list(C.P2_WORDS, "ul", True, 26) + f'<p class="readingtext" style="font-size:16px;margin:10px 0 0"><b>{E(C.P2_SUMMARY_TITLE)}</b><br>{summ}</p>'
+          + '<div class="mgrid one">' + "".join(mcq(g, f"Gap ({g})", list("ABCDEFGH"), C.P2_SUMMARY_KEY[g], fixed=True) for g in range(18, 23)) + "</div>" + tools("r2b15") + "</article>")
+    out.append(qt(["Questions 13–17", "Questions 18–22"], [pa, pb]) + "</div>")
 
-out.append(sub("reading3", "Reading", "Passage 3 · Questions 23–31"))
-out.append(passage(C.P3_TITLE, C.P3_SRC, C.P3, True))
-pa = (card("r3a15", "Questions 23–27", "Matching sentence endings") + ibox("QUESTIONS 23–27", 'Complete each sentence with the correct ending, <b class="lim">A–G</b>, below. There are more endings than you need.')
-      + letter_list(C.P3_ENDINGS) + '<div class="mgrid one">' + "".join(mcq(23 + i, E(s), list("ABCDEFG"), a, fixed=True) for i, (s, a) in enumerate(C.P3_STEMS)) + "</div>" + tools("r3a15") + "</article>")
-ms = []
-for i, (q, opts, a) in enumerate(C.P3_MCQ):
-    lab = [f"{LET[j]}  {o}" for j, o in enumerate(opts)]
-    ms.append(mcq(28 + i, E(q), lab, lab[a], fixed=True))
-pb = card("r3b15", "Questions 28–31", "Multiple choice") + ibox("QUESTIONS 28–31", 'Choose the correct letter, <b class="lim">A, B, C or D</b>.') + '<div class="mgrid one">' + "".join(ms) + "</div>" + tools("r3b15") + "</article>"
-out.append(qt(["Questions 23–27", "Questions 28–31"], [pa, pb]) + "</div></div></section>")
+    out.append(sub("reading3", "Reading", "Passage 3 · Questions 23–31"))
+    out.append(passage(C.P3_TITLE, C.P3_SRC, C.P3, True))
+    pa = (card("r3a15", "Questions 23–27", "Matching sentence endings") + ibox("QUESTIONS 23–27", 'Complete each sentence with the correct ending, <b class="lim">A–G</b>, below. There are more endings than you need.')
+          + letter_list(C.P3_ENDINGS) + '<div class="mgrid one">' + "".join(mcq(23 + i, E(s), list("ABCDEFG"), a, fixed=True) for i, (s, a) in enumerate(C.P3_STEMS)) + "</div>" + tools("r3a15") + "</article>")
+    ms = []
+    for i, (q, opts, a) in enumerate(C.P3_MCQ):
+        lab = [f"{LET[j]}  {o}" for j, o in enumerate(opts)]
+        ms.append(mcq(28 + i, E(q), lab, lab[a], fixed=True))
+    pb = card("r3b15", "Questions 28–31", "Multiple choice") + ibox("QUESTIONS 28–31", 'Choose the correct letter, <b class="lim">A, B, C or D</b>.') + '<div class="mgrid one">' + "".join(ms) + "</div>" + tools("r3b15") + "</article>"
+    out.append(qt(["Questions 23–27", "Questions 28–31"], [pa, pb]) + "</div></div></section>")
+
 
 # ================= WRITING =================
 # Task 1 = IELTS Academic style chart description (teacher 21/12/2026); the renderer and chart CSS/JS live in chart.py.
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import chart as CH
-out.append(panel("p-writing", "Writing", CH.PANEL_TAG_29 if int(N) >= 29 else CH.PANEL_TAG))
 import theory as TY, theory_data
+WT = TY.subtabs_for(C.W1, C.W2)  # Task 1 · chart / diagram / map · Task 2 · opinion / discussion / … (same labels as before for L14–L29)
+if int(N) >= 29:
+    out.append(panel("p-writing", "Writing", f"Task 1 {CH.tab_name(C.W1.get('chart'))} (100–120) · Task 2 {TY.tab2_name(C.W2)} (180–220)"))
+else:
+    out.append(panel("p-writing", "Writing", CH.PANEL_TAG))
 THD = getattr(C, "TH", None) or theory_data.TH.get(int(N))  # Writing theory tabs: TH in content_NN.py (L29+) or theory_data.py
 TY.check(THD, N)
-out.append(subtabs("writing", TY.SUBTABS))
+out.append(subtabs("writing", WT))
 out.append(TY.theory1_html(C.W1, THD, on=True))
-out.append(CH.writing_html("writing1", C.W1, "w1", "Task 1 · chart", False))
+out.append(CH.writing_html("writing1", C.W1, "w1", WT[1][1], False))
 out.append(TY.theory2_html(C.W2, THD))
-out.append(CH.writing_html("writing2", C.W2, "w2", "Task 2 · opinion", False) + "</div></section>")
+out.append(CH.writing_html("writing2", C.W2, "w2", WT[3][1], False) + "</div></section>")
+NEW_CHART = (C.W1.get("chart") or {}).get("kind") in ("pie", "process", "map", "mixed")
 
 # ================= SPEAKING =================
 def wl(n, q, vn, frame, chips, sample):
@@ -362,6 +417,10 @@ for i, x in enumerate(tail):
     elif x.startswith("const MATCH_EX="): tail[i] = "const MATCH_EX=" + j(mx) + ";"
     elif x.startswith("const BANK_EX="): tail[i] = "const BANK_EX=" + j(bk) + ";"
     tail[i] = tail[i].replace("Lesson14_", f"Lesson{N}_")
+if USES_BLOCKS or NEW_CHART:
+    head.insert(next(i for i, x in enumerate(head) if x.startswith("</head>")), QT.CSS + CH.CSS2)
+if USES_BLOCKS:
+    body += QT.JS
 doc = "\n".join(head + [body] + tail)
 assert "Lesson14_" not in doc and "Lesson 14 test" not in doc and "Lesson 14 &middot;" not in doc
 (REPO / "lessons" / L["file"]).write_text(doc, encoding="utf-8")

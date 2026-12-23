@@ -472,5 +472,21 @@
   "voa_mp3": "https://voa-audio.voanews.eu/vle/2022/10/25/80470000-c0a8-0242-d820-08dab6d6d819.mp3",
   "voa_page": "https://learningenglish.voanews.com/a/a-white-house-groundskeeper-for-50-years/6805085.html",
   "note": "Trimmed to 0–242.7 s of the original episode (509.6 s): from the start to “…every day brings challenges.” (end of the section ‘A two-year plan’), 0.5 s fade-out."
+ },
+ {
+  "lesson": 30,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · Lincoln's Cottage: a Country House for the President",
+  "local": "audio/L30_p1.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2025/02/27/debfc591-05e8-4b2c-03b2-08dd4a817621.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lincoln-s-cottage-a-country-house-for-the-president-/7990415.html"
+ },
+ {
+  "lesson": 30,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · Philadelphia: a City Famous for its History",
+  "local": "audio/L30_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2025/02/21/3826c0c1-6224-42b5-fe03-08dd4a817620.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/philadelphia-a-city-famous-for-its-history-/7983180.html"
  }
 ]

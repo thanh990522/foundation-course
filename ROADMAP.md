@@ -11,9 +11,9 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 | Start | Warm-up 10 câu trắc nghiệm ôn lesson trước |
 | Vocabulary | Flashcard nhóm theo nghĩa (giữ đủ 20 từ syllabus) · P1 Matching · P2 Spell it · P3 Word bank |
 | Grammar | Bảng lý thuyết + “Lỗi hay gặp” · luyện tập · sửa lỗi sai |
-| Listening | Audio VOA thật (lưu trong `audio/`, phát trực tiếp) · Part 1 notes completion · Part 2 MCQ · script tô đáp án |
+| Listening | Audio VOA thật (lưu trong `audio/`, phát trực tiếp) · Part 1 notes completion · Part 2 MCQ (L30+: luân phiên các dạng IELTS, xem bảng dưới) · script tô đáp án |
 | Reading | 3 passage tăng dần độ khó, mỗi passage 2 dạng câu IELTS; Passage 3 có dữ kiện thật, đã kiểm chứng nguồn |
-| Writing | 4 tab con: Task 1 · theory → Task 1 · chart → Task 2 · theory → Task 2 · opinion (lý thuyết: từ vựng + cấu trúc đủ để làm bài) · Chỉ bảng outline (mỗi dòng có 🔑 Keywords) · Task 1 mô tả biểu đồ kiểu IELTS Academic mức cơ bản (cột / đường / bảng, số liệu khảo sát mẫu) · Task 2 opinion theo đề IELTS · đồng hồ, đếm chữ, ô feedback, bài mẫu đúng format IELTS |
+| Writing | 4 tab con: Task 1 · theory → Task 1 · chart (L30+: chart / diagram / map) → Task 2 · theory → Task 2 · opinion (L30+: tên tab theo dạng đề) (lý thuyết: từ vựng + cấu trúc đủ để làm bài) · Chỉ bảng outline (mỗi dòng có 🔑 Keywords) · Task 1 mô tả biểu đồ kiểu IELTS Academic mức cơ bản (cột / đường / bảng, số liệu khảo sát mẫu) · Task 2 opinion theo đề IELTS · đồng hồ, đếm chữ, ô feedback, bài mẫu đúng format IELTS |
 | Speaking | Part 1 · Part 2 (cue card “Describe …”) · Part 3 — không role-play, không dùng tranh / bảng vẽ |
 | Test | 20 câu |
 
@@ -25,6 +25,32 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 | L29–L42 | 420–480 từ | 100–120 từ | 180–220 từ |
 
 > Độ dài cho L29–L42: thầy đã duyệt ngày 22/12/2026 (áp dụng từ Lesson 29).
+
+## Phủ các dạng đề IELTS (L30–L42)
+
+Thầy yêu cầu ngày 23/12/2026: các bài còn lại phải phủ hết các dạng đề IELTS. Tổng mỗi bài vẫn là **46 ô gõ + 50 câu chọn**, chỉ thay dạng câu hỏi (khối `blocks` trong `content_NN.py`, renderer ở `tools/lesson_builder/qtypes.py`):
+
+- Listening Part 1 = 10 ô gõ (1–2 dạng điền), Part 2 = 7 câu chọn (1–3 dạng chọn).
+- Reading P1 = 6 TFNG (có R4) + 6 ô gõ (một dạng điền, có R2/R3). P2 + P3 = 19 câu chọn.
+- Dạng Listening Part 2 có thể đổi theo audio tìm được (ví dụ map/plan chỉ làm khi audio tả vị trí rõ ràng).
+
+| Bài | Listening P1 (gõ) | Listening P2 (chọn) | Reading P1 (TFNG + gõ) | Reading P2 | Reading P3 | Task 1 | Task 2 |
+|---|---|---|---|---|---|---|---|
+| L30 ✅ | form 5 + sentence 5 | MCQ 3 + matching 4 | short answer | matching headings 5 + summary (word list) 5 | matching features 5 + choose TWO ×2 | 2 biểu đồ tròn | two-part question |
+| L31 | table 5 + short answer 5 | map / plan 4 + MCQ 3 | note completion | matching information 5 + sentence endings 5 | YNNG 5 + MCQ 4 | bảng | advantages / disadvantages |
+| L32 | notes 10 | choose TWO ×1 + MCQ 5 | table completion | matching headings + summary (word list) | matching features 5 + MCQ 4 | biểu đồ đường (dự báo) | positive / negative development |
+| L33 | form 5 + flow-chart 5 | matching 5 + MCQ 2 | flow-chart completion | sentence endings + matching information | YNNG 5 + choose TWO ×2 | kết hợp (cột + bảng) | problem / solution |
+| L34 | sentence 5 + summary 5 | MCQ 3 + choose TWO ×2 | sentence completion | matching headings + matching features | MCQ 4 + summary (word list) 5 | biểu đồ cột | opinion (agree / disagree) |
+| L35 | table 5 + short answer 5 | map / plan 4 + MCQ 3 | summary (từ bài đọc) | matching information + summary (word list) | YNNG 5 + choose TWO ×2 | bảng (so sánh) | discussion (both views) |
+| L36 | notes 5 + sentence 5 | matching 4 + MCQ 3 | diagram labelling | matching headings + sentence endings | matching features 5 + MCQ 4 | biểu đồ đường | advantages outweigh disadvantages? |
+| L37 | form 5 + table 5 | MCQ 3 + choose TWO ×2 | short answer | matching information + matching features | YNNG 5 + MCQ 4 | biểu đồ tròn (khảo sát) | discussion |
+| L38 | flow-chart 5 + short answer 5 | matching 4 + MCQ 3 | note completion | matching headings + summary (word list) | sentence endings 5 + choose TWO ×2 | biểu đồ cột | two-part question |
+| L39 | summary 5 + sentence 5 | map / plan 4 + MCQ 3 | table completion | matching information + sentence endings | YNNG 5 + MCQ 4 | 2 biểu đồ tròn (hai năm) | problem / solution |
+| L40 | notes 5 + flow-chart 5 | choose TWO ×2 + matching 3 | flow-chart completion (bị động) | matching headings + matching features | summary (word list) 5 + choose TWO ×2 | quy trình (process) | positive / negative development |
+| L41 | form 5 + short answer 5 | MCQ 3 + matching 4 | sentence completion | matching information + summary (word list) | YNNG 5 + MCQ 4 | kết hợp | opinion |
+| L42 | table 5 + notes 5 | map / plan 4 + MCQ 3 | diagram labelling | matching headings + sentence endings | matching features 5 + choose TWO ×2 | bản đồ (map) | advantages / disadvantages |
+
+Sau L42, mỗi dạng xuất hiện ít nhất 1 lần (đa số 2–6 lần): Listening 11 dạng (form, notes, table, flow-chart, summary, sentence, short answer, MCQ, choose TWO, matching, map/plan) · Reading 13 dạng (TFNG, YNNG, matching information, matching headings, matching features, sentence endings, sentence completion, summary từ bài đọc, summary word list, note/table/flow-chart completion, diagram labelling, short answer, MCQ, choose TWO) · Task 1 7 loại (cột, đường, tròn, bảng, kết hợp, quy trình, bản đồ) · Task 2 7 dạng (opinion, discussion, advantages/disadvantages, outweigh, problem/solution, positive/negative, two-part).
 
 ## Quy trình build mỗi bài
 
@@ -209,7 +235,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 - **Sản phẩm viết (syllabus):** 80–90 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi trải nghiệm rồi hỏi chi tiết → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 29
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (23/12/2026) · `lessons/Lesson30_Have_You_Been_There_Before.html` · **bài nháp: đóng với học sinh** · Listening: VOA “Lincoln's Cottage: a Country House for the President” + VOA “Philadelphia: a City Famous for its History” (cả tập, không cắt) · Reading P3: Wikipedia · Imperial City of Huế; Complex of Huế Monuments · dạng IELTS: form + sentence completion, MCQ + matching (nghe) · TFNG + short answer, matching headings + summary word list, matching features + choose TWO (đọc) · Task 1 hai biểu đồ tròn · Task 2 two-part question · 46 ô gõ + 50 câu chọn, test 20 câu · P3 429 từ, Task 1 115 từ, Task 2 197 từ
 
 ### Lesson 31 · Kế hoạch và hẹn gặp
 
