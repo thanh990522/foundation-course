@@ -349,11 +349,12 @@ export const LESSONS = [
  {
   "id": "37",
   "vi": "Hợp tác và lựa chọn",
-  "en": null,
+  "en": "What Do Most People Want?",
   "gram": "every/all/most; both/either/neither",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson37_What_Do_Most_People_Want.html",
+  "color": "#00707a",
+  "icon": "🗳️",
+  "draft": true
  },
  {
   "id": "38",

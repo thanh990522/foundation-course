@@ -43,7 +43,7 @@ Thầy yêu cầu ngày 23/12/2026: các bài còn lại phải phủ hết các
 | L34 ✅ | sentence 5 + summary 5 | MCQ 3 + choose TWO ×2 | sentence completion | matching headings + matching features | MCQ 4 + summary (word list) 5 | biểu đồ cột | opinion (agree / disagree) |
 | L35 ✅ | table 5 + short answer 5 | map / plan 4 + MCQ 3 | summary (từ bài đọc) | matching information + summary (word list) | YNNG 5 + choose TWO ×2 | bảng (so sánh) | discussion (both views) |
 | L36 ✅ | notes 5 + sentence 5 | matching 4 + MCQ 3 | diagram labelling | matching headings + sentence endings | matching features 5 + MCQ 4 | biểu đồ đường | advantages outweigh disadvantages? |
-| L37 | form 5 + table 5 | MCQ 3 + choose TWO ×2 | short answer | matching information + matching features | YNNG 5 + MCQ 4 | biểu đồ tròn (khảo sát) | discussion |
+| L37 ✅ | form 5 + table 5 | MCQ 3 + choose TWO ×2 | short answer | matching information + matching features | YNNG 5 + MCQ 4 | biểu đồ tròn (khảo sát) | discussion |
 | L38 | flow-chart 5 + short answer 5 | matching 4 + MCQ 3 | note completion | matching headings + summary (word list) | sentence endings 5 + choose TWO ×2 | biểu đồ cột | two-part question |
 | L39 | summary 5 + sentence 5 | map / plan 4 + MCQ 3 | table completion | matching information + sentence endings | YNNG 5 + MCQ 4 | 2 biểu đồ tròn (hai năm) | problem / solution |
 | L40 | notes 5 + flow-chart 5 | choose TWO ×2 + matching 3 | flow-chart completion (bị động) | matching headings + matching features | summary (word list) 5 + choose TWO ×2 | quy trình (process) | positive / negative development |
@@ -312,7 +312,7 @@ Sau L42, mỗi dạng xuất hiện ít nhất 1 lần (đa số 2–6 lần): L
 - **Sản phẩm viết (syllabus):** 90 từ tổng hợp khảo sát → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Thống nhất hoạt động → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 36
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (23/12/2026) · `lessons/Lesson37_What_Do_Most_People_Want.html` · **bài nháp: đóng với học sinh** · Listening: VOA Let's Learn English Lesson 46 “May I Borrow That?” (cả tập) + VOA Let's Learn English Level 2 Lesson 4 “Run Away With the Circus!” (cả tập) · Reading P3: Wikipedia · The Literary Digest và George Gallup (cuộc khảo sát năm 1936) · dạng IELTS: form + table completion, MCQ + choose TWO ×2 (nghe) · TFNG + short answer, matching information + matching features, YES/NO/NOT GIVEN + MCQ (đọc) · Task 1 biểu đồ tròn (khảo sát 100 học sinh) · Task 2 discussion (both views) · 46 ô gõ + 50 câu chọn, test 40 câu · P3 432 từ, Task 1 116 từ, Task 2 210 từ
 
 ### Lesson 38 · Đồ thất lạc và tự lập
 

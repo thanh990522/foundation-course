@@ -3,8 +3,8 @@
 // Rules: Firebase not configured → every written lesson (and review) is open (site behaves as before).
 //        Document not created yet → every written lesson (and review) is open, except draft lessons.
 //        Document exists → only lessons with open[id] === true are open.
-import { LOCKABLE_IDS, DRAFT_IDS } from "./course.js?v=202612231808";
-import { configured, firestore, withTimeout } from "./fb.js?v=202612231808";
+import { LOCKABLE_IDS, DRAFT_IDS } from "./course.js?v=202612231814";
+import { configured, firestore, withTimeout } from "./fb.js?v=202612231814";
 
 export const STATE_DOC = ["settings", "lessons"];
 

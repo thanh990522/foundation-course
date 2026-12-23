@@ -223,10 +223,10 @@ def _t1_layout2(ch):
     k, two, noun, v = ch["kind"], _groups(ch) > 1, _noun(ch), _verb(ch)
     if k == "pie":
         timed = _timed(ch)
-        intro = f"{noun} {v} the percentage of … who … (in … and …)."
+        intro = f"{noun} {v} the percentage of … who … (in … and …)." if two else f"{noun} {v} the percentage of … who … / what … (people) wanted to …"
         over = ("Overall, … was the most popular / the largest part" + (" in both years, but …" if timed else " for … , but for … it was … .")) if two \
             else "Overall, … was the most popular / the largest part, and … was the smallest."
-        d1, f1 = ("Biểu đồ thứ nhất: các phần lớn nhất → nhỏ nhất, ghi %." if two else "Các phần lớn nhất, ghi %."), "In … , … percent of … . … accounted for … percent."
+        d1, f1 = ("Biểu đồ thứ nhất: các phần lớn nhất → nhỏ nhất, ghi %." if two else "Các phần lớn nhất, ghi %."), ("In … , … percent of … . … accounted for … percent." if two else "… percent of the … chose … . … accounted for … percent.")
         if not two:
             d2, f2 = "Các phần nhỏ hơn + nhận xét (cộng lại, bằng nhau).", "Only … percent … , and just … percent …"
         elif timed:
@@ -291,7 +291,7 @@ def _t1_gram2(ch):
                 ["The … <b>was replaced by</b> a …", "Thay đổi", "The farm was replaced by a supermarket."],
                 ["The … <b>is still</b> + vị trí", "Không thay đổi", "The bridge is still in the centre."]]
     rows = [[f"<b>{noun} {v}</b> the percentage of + N + who …" if k == "pie" else f"<b>{noun} {v}</b> …", "Câu giới thiệu",
-             "The pie charts show the percentage of workers who travel by bus." if k == "pie" else "The bar chart and the table show how students travel to school."],
+             f"The pie chart{'s show' if len(ch['pies']) > 1 else ' shows'} the percentage of workers who travel by bus." if k == "pie" else "The bar chart and the table show how students travel to school."],
             ["<b>Overall,</b> … was the most popular / the largest part …", "Câu tổng quan (không có số)", "Overall, walking was the most popular way to travel."],
             ["số + <b>percent of</b> + N + V", "Báo cáo phần trăm", "Forty percent of the workers travel by bus."],
             ["N + <b>accounted for</b> + số + percent", "Chiếm bao nhiêu phần trăm", "Cars accounted for twenty-five percent."],
