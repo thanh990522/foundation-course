@@ -339,11 +339,12 @@ export const LESSONS = [
  {
   "id": "36",
   "vi": "Cách làm và kỹ năng",
-  "en": null,
+  "en": "She Speaks Clearly",
   "gram": "Trạng từ; trật tự câu; cụm giới từ",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson36_She_Speaks_Clearly.html",
+  "color": "#5f4bb6",
+  "icon": "🎤",
+  "draft": true
  },
  {
   "id": "37",

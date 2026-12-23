@@ -42,7 +42,7 @@ Thầy yêu cầu ngày 23/12/2026: các bài còn lại phải phủ hết các
 | L33 ✅ | form 5 + flow-chart 5 | matching 5 + MCQ 2 | flow-chart completion | sentence endings + matching information | YNNG 5 + choose TWO ×2 | kết hợp (cột + bảng) | problem / solution |
 | L34 ✅ | sentence 5 + summary 5 | MCQ 3 + choose TWO ×2 | sentence completion | matching headings + matching features | MCQ 4 + summary (word list) 5 | biểu đồ cột | opinion (agree / disagree) |
 | L35 ✅ | table 5 + short answer 5 | map / plan 4 + MCQ 3 | summary (từ bài đọc) | matching information + summary (word list) | YNNG 5 + choose TWO ×2 | bảng (so sánh) | discussion (both views) |
-| L36 | notes 5 + sentence 5 | matching 4 + MCQ 3 | diagram labelling | matching headings + sentence endings | matching features 5 + MCQ 4 | biểu đồ đường | advantages outweigh disadvantages? |
+| L36 ✅ | notes 5 + sentence 5 | matching 4 + MCQ 3 | diagram labelling | matching headings + sentence endings | matching features 5 + MCQ 4 | biểu đồ đường | advantages outweigh disadvantages? |
 | L37 | form 5 + table 5 | MCQ 3 + choose TWO ×2 | short answer | matching information + matching features | YNNG 5 + MCQ 4 | biểu đồ tròn (khảo sát) | discussion |
 | L38 | flow-chart 5 + short answer 5 | matching 4 + MCQ 3 | note completion | matching headings + summary (word list) | sentence endings 5 + choose TWO ×2 | biểu đồ cột | two-part question |
 | L39 | summary 5 + sentence 5 | map / plan 4 + MCQ 3 | table completion | matching information + sentence endings | YNNG 5 + MCQ 4 | 2 biểu đồ tròn (hai năm) | problem / solution |
@@ -301,7 +301,7 @@ Sau L42, mỗi dạng xuất hiện ít nhất 1 lần (đa số 2–6 lần): L
 - **Sản phẩm viết (syllabus):** 90 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hướng dẫn 5 bước → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 35
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (23/12/2026) · `lessons/Lesson36_She_Speaks_Clearly.html` · **bài nháp: đóng với học sinh** · Listening: VOA Ask a Teacher “Speaking Fluently” (cả bài) + VOA Let's Learn English Level 2 Lesson 19 “Movie Night” (cả tập) · Reading P3: Wikipedia · Louis Braille · dạng IELTS: notes + sentence completion, matching người + MCQ (nghe) · TFNG + diagram labelling, matching headings + sentence endings, matching features (người) + MCQ (đọc) · Task 1 biểu đồ đường (2 nhóm) · Task 2 advantages outweigh disadvantages · 46 ô gõ + 50 câu chọn, test 40 câu · P3 479 từ, Task 1 119 từ, Task 2 206 từ
 
 ### Lesson 37 · Hợp tác và lựa chọn
 

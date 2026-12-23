@@ -193,7 +193,8 @@ def render(H, b, start, ctx):
         qs = "".join(H.inline_q(start + i, f"Gap ({start + i})", "", a, a.split("|")[0]) for i, a in enumerate(b["answers"]))
         return (f'<p class="readingtext qsum"><b>{E(b["title"])}</b><br>{txt}</p><div class="qgrid">{qs}</div>')
     if t == "diagram":
-        fig = _gaps(b["fig"], start, lambda g: f'<b class="dg-n">({g})</b>')
+        # an HTML tag inside <svg> would end the drawing, so SVG figures get plain "(n)" text
+        fig = _gaps(b["fig"], start, (lambda g: f"({g})") if "<svg" in b["fig"] else (lambda g: f'<b class="dg-n">({g})</b>'))
         qs = "".join(H.inline_q(start + i, E(it[0]), E(it[1]), it[2], it[2].split("|")[0]) for i, it in enumerate(b["items"]))
         return f'<figure class="qdiag"><figcaption>{E(b["title"])}</figcaption>{fig}</figure><div class="qgrid">{qs}</div>'
     # ---- choice ----
