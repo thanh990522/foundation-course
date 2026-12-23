@@ -7,11 +7,14 @@ Run after changing anything in assets/ (or regenerating index.html), then commit
     python3 tools/bump_asset_version.py            # version = current UTC time
     python3 tools/bump_asset_version.py 20261206a  # explicit version
 Every file gets the same version, so a module is never loaded twice under two URLs.
+It first rebuilds the home page cards from assets/course.js (tools/update_home.py), so a new lesson always gets its card.
 """
 import datetime
 import pathlib
 import re
 import sys
+
+import update_home
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 version = sys.argv[1] if len(sys.argv) > 1 else datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d%H%M")
@@ -21,6 +24,7 @@ if not re.fullmatch(r"[A-Za-z0-9]+", version):
 # Relative module URLs only: ./x.js, assets/x.js, ../assets/x.js (never the Firebase CDN URLs).
 PATTERN = re.compile(r'''(["'])((?:\./|\.\./assets/|assets/)[A-Za-z0-9_-]+\.js)(?:\?v=[A-Za-z0-9]+)?\1''')
 
+update_home.main()
 files = sorted(ROOT.glob("assets/*.js")) + [ROOT / "index.html", ROOT / "admin.html"] + sorted(ROOT.glob("lessons/*.html"))
 changed = 0
 for f in files:

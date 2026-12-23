@@ -240,8 +240,9 @@ def _t1_layout2(ch):
         d1, f1 = f"Nửa đầu của quy trình (bước 1 → bước {half}): câu bị động + từ nối thứ tự.", "First, … is / are … . Next, … . Then, …"
         d2, f2 = f"Nửa sau (bước {half + 1} → bước {len(ch['steps'])}).", "After that, … is / are … . Finally, … ."
     elif k == "map":
-        intro = f"{noun} {v} how … changed between … and … ."
-        over = "Overall, the area became more … : … was replaced by … , and … was added."
+        now = _map_now(ch)
+        intro = f"{noun} {v} how … has changed since … ." if now else f"{noun} {v} how … changed between … and … ."
+        over = f"Overall, the area {'is now' if now else 'became'} more … : … was replaced by … , and … was added."
         d1, f1 = "Một phần của bản đồ (ví dụ phía bắc / nhà cửa): trước → sau.", "In … , there was a … next to the … . Now, there is a … ."
         d2, f2 = "Phần còn lại (ví dụ phía nam / cây xanh) + cái không thay đổi.", "The … was replaced by a … . The … is still … ."
     else:
@@ -276,6 +277,11 @@ def _t1_words2(ch):
     return w
 
 
+def _map_now(ch):
+    """The second map shows today (caption without a year): "has changed since 2005", not "changed between 2005 and 2025"."""
+    return ch["kind"] == "map" and len(ch["maps"]) > 1 and not re.search(r"\d", ch["maps"][-1][0])
+
+
 def _t1_gram2(ch):
     k, two, noun, v = ch["kind"], _groups(ch) > 1, _noun(ch), _verb(ch)
     if k == "process":
@@ -286,8 +292,11 @@ def _t1_gram2(ch):
                 ["N + is / are + V3 + <b>by</b> + người làm", "Nói ai làm (khi cần)", "The bread is checked by a baker."],
                 ["<b>Finally,</b> N + is / are + V3", "Bước cuối", "Finally, the bread is sold in shops."]]
     if k == "map":
-        return [[f"<b>{noun} {v}</b> how + N + changed between … and …", "Câu giới thiệu", "The maps show how a village changed between 2000 and 2020."],
-                ["<b>Overall,</b> the area became more … / … was replaced by …", "Câu tổng quan", "Overall, the village became more modern, and many trees were removed."],
+        now = _map_now(ch)
+        return [[f"<b>{noun} {v}</b> how + N + " + ("<b>has changed since</b> + năm" if now else "changed between … and …"), "Câu giới thiệu",
+                 "The maps show how a village " + ("has changed since 2000." if now else "changed between 2000 and 2020.")],
+                ["<b>Overall,</b> the area " + ("is now" if now else "became") + " more … / … was replaced by …", "Câu tổng quan",
+                 "Overall, the village " + ("is now" if now else "became") + " more modern, and many trees were removed."],
                 ["In + năm, <b>there was</b> a … + vị trí", "Mô tả bản đồ cũ", "In 2000, there was a farm next to the river."],
                 ["<b>Now, there is</b> a … + vị trí", "Mô tả bản đồ mới", "Now, there is a school opposite the bank."],
                 ["The … <b>was replaced by</b> a …", "Thay đổi", "The farm was replaced by a supermarket."],

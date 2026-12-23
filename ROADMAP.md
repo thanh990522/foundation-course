@@ -1,5 +1,7 @@
 # FOUNDATION · Lộ trình cập nhật các bài tiếp theo (L15–L42)
 
+**Trạng thái 23/12/2026: đã soạn đủ 42/42 bài.** L16–L42 là bản nháp đóng với học sinh; thầy mở từng bài trong `admin.html`.
+
 Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản upload mới nhất 29/10/2026). Dữ liệu đầy đủ (20 từ + nghĩa, bài đọc gốc, 20 bài tập/lesson) nằm trong `plan/syllabus_42.json`.
 
 ## Khung chuẩn mỗi lesson (format mới nhất, như L14–L28)
@@ -15,7 +17,7 @@ Nguồn: *Syllabus 42 buổi và Handout Lesson 1 chi tiết 1.xlsx* (bản uplo
 | Reading | 3 passage tăng dần độ khó, mỗi passage 2 dạng câu IELTS; Passage 3 có dữ kiện thật, đã kiểm chứng nguồn |
 | Writing | 4 tab con: Task 1 · theory → Task 1 · chart (L30+: chart / diagram / map) → Task 2 · theory → Task 2 · opinion (L30+: tên tab theo dạng đề) (lý thuyết: từ vựng + cấu trúc đủ để làm bài) · Chỉ bảng outline (mỗi dòng có 🔑 Keywords) · Task 1 mô tả biểu đồ kiểu IELTS Academic mức cơ bản (cột / đường / bảng, số liệu khảo sát mẫu) · Task 2 opinion theo đề IELTS · đồng hồ, đếm chữ, ô feedback, bài mẫu đúng format IELTS |
 | Speaking | Part 1 · Part 2 (cue card “Describe …”) · Part 3 — không role-play, không dùng tranh / bảng vẽ |
-| Test | 40 câu trắc nghiệm A–D: 20 từ vựng + 20 ngữ pháp, điền chỗ trống có ngữ cảnh (đổi 23/12/2026 cho L01–L30, xem CLAUDE.md mục 2d) |
+| Test | 40 câu trắc nghiệm A–D: 20 từ vựng + 20 ngữ pháp, điền chỗ trống có ngữ cảnh (đổi 23/12/2026, áp dụng cho cả 42 bài, xem CLAUDE.md mục 2d) |
 
 Độ dài từng khối (theo dải reading của syllabus: 119–131 → 150–159 → 182–193 từ):
 
@@ -47,17 +49,17 @@ Thầy yêu cầu ngày 23/12/2026: các bài còn lại phải phủ hết các
 | L38 ✅ | flow-chart 5 + short answer 5 | matching 4 + MCQ 3 | note completion | matching headings + summary (word list) | sentence endings 5 + choose TWO ×2 | biểu đồ cột | two-part question |
 | L39 ✅ | summary 5 + sentence 5 | map / plan 4 + MCQ 3 | table completion | matching information + sentence endings | YNNG 5 + MCQ 4 | 2 biểu đồ tròn (hai năm) | problem / solution |
 | L40 ✅ | notes 5 + flow-chart 5 | choose TWO ×2 + matching 3 | flow-chart completion (bị động) | matching headings + matching features | summary (word list) 5 + choose TWO ×2 | quy trình (process) | positive / negative development |
-| L41 ✅ | form 5 + short answer 5 | MCQ 3 + matching 4 | sentence completion | matching information + summary (word list) | YNNG 5 + MCQ 4 | kết hợp | opinion |
+| L41 ✅ | form 5 + short answer 5 | MCQ 3 + matching 4 | sentence completion | matching information + summary (word list) | YNNG 5 + MCQ 4 | kết hợp (tròn + bảng) | opinion |
 | L42 ✅ | table 5 + notes 5 | map / plan 4 + MCQ 3 | diagram labelling | matching headings + sentence endings | matching features 5 + choose TWO ×2 | bản đồ (map) | advantages / disadvantages |
 
-Sau L42, mỗi dạng xuất hiện ít nhất 1 lần (đa số 2–6 lần): Listening 11 dạng (form, notes, table, flow-chart, summary, sentence, short answer, MCQ, choose TWO, matching, map/plan) · Reading 13 dạng (TFNG, YNNG, matching information, matching headings, matching features, sentence endings, sentence completion, summary từ bài đọc, summary word list, note/table/flow-chart completion, diagram labelling, short answer, MCQ, choose TWO) · Task 1 7 loại (cột, đường, tròn, bảng, kết hợp, quy trình, bản đồ) · Task 2 7 dạng (opinion, discussion, advantages/disadvantages, outweigh, problem/solution, positive/negative, two-part).
+**Đã phủ hết** (đếm lại từ content file 23/12/2026, không bài nào lệch bảng trên); mỗi dạng xuất hiện ít nhất 1 lần (đa số từ 2 lần): Listening 11 dạng (form, notes, table, flow-chart, summary, sentence, short answer, MCQ, choose TWO, matching, map/plan) · Reading 16 dạng (TFNG, YNNG, matching information, matching headings, matching features, sentence endings, sentence completion, summary từ bài đọc, summary word list, note/table/flow-chart completion, diagram labelling, short answer, MCQ, choose TWO) · Task 1 7 loại (cột, đường, tròn, bảng, kết hợp, quy trình, bản đồ) · Task 2 7 dạng (opinion, discussion, advantages/disadvantages, outweigh, problem/solution, positive/negative, two-part).
 
 ## Quy trình build mỗi bài
 
 1. Lấy đúng 20 từ, V/G units, ngữ pháp, chủ đề đọc từ `plan/syllabus_42.json`.
 2. Chọn audio VOA Learning English khớp chủ đề/ngữ pháp → tải mp3 vào `audio/LNN_p1.mp3`, `LNN_p2.mp3`; kiểm tra HTTP 200 + nghe/transcribe để viết câu hỏi đúng.
 3. Nghiên cứu dữ kiện cho Reading Passage 3 (ghi nguồn ở dòng phụ đề).
-4. Viết `tools/lesson_builder/content_NN.py`, build bằng `tools/lesson_builder/run.sh NN`, chạy test tự động (đáp án, test 20/20, đếm chữ, mobile, lỗi JS), rồi đẩy lên `lessons/` và cập nhật `index.html`.
+4. Viết `tools/lesson_builder/content_NN.py`, build bằng `tools/lesson_builder/run.sh NN`, chạy test tự động (đáp án, test 40/40, đếm chữ, mobile, lỗi JS), rồi thêm bài vào `assets/course.js` và chạy `tools/bump_asset_version.py` (lệnh này dựng lại thẻ ở trang chủ).
 
 ## Kế hoạch chi tiết từng lesson
 
