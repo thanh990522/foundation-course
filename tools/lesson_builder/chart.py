@@ -130,8 +130,9 @@ def _line(c):
 
 
 def _table(c):
-    head = "".join(f'<th scope="col"{" class=n" if j else ""}>{E(h)}</th>' for j, h in enumerate(c["cols"]))
-    body = "".join("<tr>" + "".join((f'<th scope="row">{E(x)}</th>' if j == 0 else f'<td class="n">{E(x)}</td>') for j, x in enumerate(r)) + "</tr>" for r in c["rows"])
+    num = [j > 0 and all(str(r[j])[:1].isdigit() for r in c["rows"]) for j in range(len(c["cols"]))]  # numbers right, words left (L41)
+    head = "".join(f'<th scope="col"{" class=n" if num[j] else ""}>{E(h)}</th>' for j, h in enumerate(c["cols"]))
+    body = "".join("<tr>" + "".join((f'<th scope="row">{E(x)}</th>' if j == 0 else f'<td{" class=n" if num[j] else ""}>{E(x)}</td>') for j, x in enumerate(r)) + "</tr>" for r in c["rows"])
     # 3+ value columns with long row names: let the names wrap on phones, or the last column is out of sight (L35)
     wrap = " ch-wrap" if len(c["cols"]) > 3 and max(len(str(r[0])) for r in c["rows"]) > 18 else ""
     return f'<div class="table-scroll"><table class="ch-tbl{wrap}"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'

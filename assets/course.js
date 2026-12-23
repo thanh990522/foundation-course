@@ -389,11 +389,12 @@ export const LESSONS = [
  {
   "id": "41",
   "vi": "Truyền đạt và mục đích",
-  "en": null,
+  "en": "What Did She Say?",
   "gram": "say/tell; ask/tell someone to V; to V mục đích",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson41_What_Did_She_Say.html",
+  "color": "#a03a78",
+  "icon": "💬",
+  "draft": true
  },
  {
   "id": "42",

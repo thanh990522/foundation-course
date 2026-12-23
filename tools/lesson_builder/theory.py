@@ -266,7 +266,8 @@ def _t1_words2(ch):
         return [("map", "bản đồ"), ("change", "thay đổi"), ("there was / there is now", "đã có / bây giờ có"), ("was replaced by", "được thay bằng"),
                 ("was built / was added", "được xây / được thêm"), ("was removed", "bị dỡ bỏ"), ("still", "vẫn"), ("next to / opposite", "bên cạnh / đối diện"),
                 ("in the north / south / east / west", "ở phía bắc / nam / đông / tây"), ("between … and …", "giữa … và …"), ("overall", "nhìn chung")]
-    w = [("pie chart", "biểu đồ tròn")] if k == "pie" else [("bar chart / table", "biểu đồ cột / bảng")]
+    part = {"bar": ("bar chart", "biểu đồ cột"), "pie": ("pie chart", "biểu đồ tròn"), "line": ("line graph", "biểu đồ đường"), "table": ("table", "bảng")}
+    w = [part["pie"]] if k == "pie" else [tuple(" / ".join(part[q["kind"]][i] for q in ch["parts"]) for i in (0, 1))]
     w += [("show", "cho thấy, thể hiện"), ("percent / percentage", "phần trăm / tỉ lệ phần trăm"), ("proportion", "tỉ lệ"), ("account for", "chiếm"),
           ("the largest / the smallest", "lớn nhất / nhỏ nhất"), ("the most … / the least …", "… nhất / ít … nhất"), ("half / a quarter", "một nửa / một phần tư"),
           ("more than / less than", "hơn / ít hơn"), ("overall", "nhìn chung"), ("only / just", "chỉ")]
@@ -292,7 +293,7 @@ def _t1_gram2(ch):
                 ["The … <b>was replaced by</b> a …", "Thay đổi", "The farm was replaced by a supermarket."],
                 ["The … <b>is still</b> + vị trí", "Không thay đổi", "The bridge is still in the centre."]]
     rows = [[f"<b>{noun} {v}</b> the percentage of + N + who …" if k == "pie" else f"<b>{noun} {v}</b> …", "Câu giới thiệu",
-             f"The pie chart{'s show' if len(ch['pies']) > 1 else ' shows'} the percentage of workers who travel by bus." if k == "pie" else "The bar chart and the table show how students travel to school."],
+             f"The pie chart{'s show' if len(ch['pies']) > 1 else ' shows'} the percentage of workers who travel by bus." if k == "pie" else f"{noun} {v} how students travel to school."],
             ["<b>Overall,</b> … was the most popular / the largest part …", "Câu tổng quan (không có số)", "Overall, walking was the most popular way to travel."],
             ["số + <b>percent of</b> + N + V", "Báo cáo phần trăm", "Forty percent of the workers travel by bus."],
             ["N + <b>accounted for</b> + số + percent", "Chiếm bao nhiêu phần trăm", "Cars accounted for twenty-five percent."],

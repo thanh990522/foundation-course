@@ -165,9 +165,10 @@ out.append('<div class="match" data-match="vp1"></div>' + tools("vp1", "match", 
 out.append(sub("vocab3", "Vocabulary", "Practice 2"))
 out.append(card("vp2", "Practice 2 · spell it", "Write the English word", "Use the first letters and the dashes to type the word."))
 qs = []
-for k, (vn, w, code) in enumerate(C.SPELL):
+for k, (vn, words, code) in enumerate(C.SPELL):  # "apologise|apologize": first spelling = model, the others are accepted too
+    w = words.split("|")[0]
     dashes = " ".join([w[0]] + [("·" if ch == " " else "-" if ch == "-" else "_") for ch in w[1:]])
-    qs.append(inline_q(k + 1, f'<span class="vnq">{E(vn)}</span> → <code>{dashes}</code> ', "", w, w, code))
+    qs.append(inline_q(k + 1, f'<span class="vnq">{E(vn)}</span> → <code>{dashes}</code> ', "", words, w, code))
 out.append('<div class="qgrid">' + "".join(qs) + "</div>" + tools("vp2", "all") + "</article></div>")
 out.append(sub("vocab4", "Vocabulary", "Practice 3"))
 out.append(card("vp3", "Practice 3 · word bank", "Complete the sentences", "Click a word in the box, then click the gap. Each word is used once."))
