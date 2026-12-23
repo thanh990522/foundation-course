@@ -185,7 +185,11 @@ def _t1_layout(ch):
         return _t1_layout2(ch)
     noun = NOUN[k]
     intro = f"{noun} shows + cụm danh từ. · {noun} shows how many / what / where …"
-    if k == "line" and two:
+    if k == "line" and ch.get("tense") == "future":  # a forecast (L32): will go up / will fall / will stay at
+        over = "Overall, … will go up, but … will go down." if two else "Overall, … will go up / will go down during the week."
+        d1, f1 = ("Đường thứ nhất: điểm đầu, các thay đổi, điểm cuối." if two else "Giai đoạn đầu: số liệu theo thời gian."), "On … , the figure will be … . Then it will go up to … and stay at … ."
+        d2, f2 = ("Đường thứ hai + chỗ khác với đường thứ nhất." if two else "Giai đoạn sau + điểm cao nhất / thấp nhất."), "In contrast, … will start at … . It will fall to … on … ."
+    elif k == "line" and two:
         over = "Overall, both lines went up / went down, but … ."
         d1, f1 = "Đường thứ nhất: điểm đầu, các thay đổi, điểm cuối.", "In … , the number went up from … in … to … in … ."
         d2, f2 = "Đường thứ hai: điểm đầu, các thay đổi, điểm cuối.", "In … , the number stayed at … , and then it went up to … ."
@@ -308,7 +312,10 @@ def _t1_chart_words(ch):
     w += [("show", "cho thấy, thể hiện"), ("the number of + N số nhiều", "số lượng …"), ("survey", "cuộc khảo sát"), ("overall", "nhìn chung"),
           ("popular / common", "phổ biến"), ("the most … / the least …", "… nhất / ít … nhất"), ("only / just", "chỉ"),
           ("together", "cộng lại"), ("half (of)", "một nửa"), ("almost / more than", "gần / hơn")]
-    if k == "line":
+    if k == "line" and ch.get("tense") == "future":
+        w += [("will go up / will rise", "sẽ tăng"), ("will go down / will fall", "sẽ giảm"), ("will reach", "sẽ đạt"), ("will stay at", "sẽ giữ ở mức"),
+              ("from … to …", "từ … đến …"), ("the highest / the lowest point", "điểm cao nhất / thấp nhất")]
+    elif k == "line":
         w += [("go up – went up", "tăng"), ("go down – went down", "giảm"), ("rise – rose / fall – fell", "tăng / giảm"),
               ("stay at – stayed at", "giữ nguyên ở mức"), ("from … to …", "từ … đến …"), ("the busiest time / the highest point", "lúc đông nhất / điểm cao nhất")]
     if two:
@@ -323,7 +330,14 @@ def _t1_gram(ch):
     if k in ("pie", "process", "map", "mixed"): return _t1_gram2(ch)
     noun = NOUN[k]
     rows = [[f"<b>{noun} shows</b> + N / how many + N + V", "Câu giới thiệu", f"{noun} shows the favourite fruits of 20 students."]]
-    if k == "line":
+    if k == "line" and ch.get("tense") == "future":
+        rows = [[f"<b>{noun} shows</b> + N + for next week / month", "Câu giới thiệu", f"{noun} shows the weather forecast for Hanoi for next week."],
+                ["<b>Overall,</b> … <b>will go up / will go down</b>", "Câu tổng quan: xu hướng chung, không có số", "Overall, the temperature will go up during the week."],
+                ["On + ngày, … <b>will be</b> + số", "Số liệu ở một mốc thời gian", "On Monday, the temperature will be 18 degrees."],
+                ["It <b>will go up to / will fall to</b> + số", "Mô tả thay đổi", "It will go up to 25 degrees on Friday."],
+                ["It will go up <b>from</b> … <b>to</b> …", "Thay đổi giữa hai mốc", "It will go up from 18 to 25 degrees in five days."],
+                ["It <b>will stay at</b> + số", "Không thay đổi", "It will stay at 25 degrees at the weekend."]]
+    elif k == "line":
         rows += [["<b>Overall,</b> the number went up / went down …", "Câu tổng quan: xu hướng chung, không có số",
                   "Overall, the number of visitors went up in the morning and went down in the evening."],
                  ["At / In + thời gian, <b>there were</b> + số + N", "Số liệu ở một mốc thời gian", "At 9 a.m., there were 15 visitors."],

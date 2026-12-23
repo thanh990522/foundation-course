@@ -38,7 +38,7 @@ Thầy yêu cầu ngày 23/12/2026: các bài còn lại phải phủ hết các
 |---|---|---|---|---|---|---|---|
 | L30 ✅ | form 5 + sentence 5 | MCQ 3 + matching 4 | short answer | matching headings 5 + summary (word list) 5 | matching features 5 + choose TWO ×2 | 2 biểu đồ tròn | two-part question |
 | L31 ✅ | table 5 + short answer 5 | map / plan 4 + MCQ 3 | note completion | matching information 5 + sentence endings 5 | YNNG 5 + MCQ 4 | bảng | advantages / disadvantages |
-| L32 | notes 10 | choose TWO ×1 + MCQ 5 | table completion | matching headings + summary (word list) | matching features 5 + MCQ 4 | biểu đồ đường (dự báo) | positive / negative development |
+| L32 ✅ | notes 10 | choose TWO ×1 + MCQ 5 | table completion | matching headings + summary (word list) | matching features 5 + MCQ 4 | biểu đồ đường (dự báo) | positive / negative development |
 | L33 | form 5 + flow-chart 5 | matching 5 + MCQ 2 | flow-chart completion | sentence endings + matching information | YNNG 5 + choose TWO ×2 | kết hợp (cột + bảng) | problem / solution |
 | L34 | sentence 5 + summary 5 | MCQ 3 + choose TWO ×2 | sentence completion | matching headings + matching features | MCQ 4 + summary (word list) 5 | biểu đồ cột | opinion (agree / disagree) |
 | L35 | table 5 + short answer 5 | map / plan 4 + MCQ 3 | summary (từ bài đọc) | matching information + summary (word list) | YNNG 5 + choose TWO ×2 | bảng (so sánh) | discussion (both views) |
@@ -257,7 +257,7 @@ Sau L42, mỗi dạng xuất hiện ít nhất 1 lần (đa số 2–6 lần): L
 - **Sản phẩm viết (syllabus):** 80 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** 2 dự đoán và 2 lời hứa → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 31
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (23/12/2026) · `lessons/Lesson32_Will_It_Rain_On_Saturday.html` · **bài nháp: đóng với học sinh** · Listening: VOA “Americans Preparing for Total Eclipse of the Sun” (cắt 0–245,6 s) + VOA Let's Learn English Lesson 34 “What Will I Do?” (cả tập) · Reading P3: Wikipedia · Robert FitzRoy; Royal Charter (ship); Shipping Forecast · dạng IELTS: note completion 10, MCQ + choose TWO (nghe) · TFNG + table completion, matching headings + summary word list, matching features + MCQ (đọc) · Task 1 biểu đồ đường (dự báo) · Task 2 positive / negative development · 46 ô gõ + 50 câu chọn, test 40 câu · P3 432 từ, Task 1 117 từ, Task 2 205 từ
 
 ### Lesson 33 · Sức khỏe và lời khuyên
 

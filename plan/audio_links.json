@@ -506,5 +506,22 @@
   "voa_mp3": "https://voa-audio.voanews.eu/lere/2014/02/14/fee7ffa7-db61-4692-85fd-d896d9345017.mp3",
   "voa_page": "https://learningenglish.voanews.com/a/mount-vernon-george-washington/1849481.html",
   "note": "Two parts of the original episode (903 s) joined with a 0.7 s pause: 0–71.15 s (introduction, to “…even by boat on the Potomac River.”) and 497.7–636.9 s (tour of the house, “Now that we know more about George Washington's life…” to “…escape from inside the house.”)."
+ },
+ {
+  "lesson": 32,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · Americans Preparing for Total Eclipse of the Sun (2017)",
+  "local": "audio/L32_p1.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2017/08/14/f4414f80-340a-478c-822e-771a8bdc4ad3.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/american-preparing-for-a-total-eclipse-of-the-sun/3982074.html",
+  "note": "Trimmed to 0–245.6 s of the original episode (459 s): from the start to “…at speeds faster than 2,400 kilometers an hour.”, 0.35 s fade-out."
+ },
+ {
+  "lesson": 32,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · Let's Learn English · Lesson 34: What Will I Do?",
+  "local": "audio/L32_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/10/26/a9095f28-b489-4110-98fd-7ce6be485793.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-lesson-34-what-will-i-do/3566043.html"
  }
 ]

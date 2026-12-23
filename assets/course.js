@@ -299,11 +299,12 @@ export const LESSONS = [
  {
   "id": "32",
   "vi": "Dự đoán và lời hứa",
-  "en": null,
+  "en": "Will It Rain on Saturday?",
   "gram": "will; might",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson32_Will_It_Rain_On_Saturday.html",
+  "color": "#4a6fa5",
+  "icon": "⛈️",
+  "draft": true
  },
  {
   "id": "33",
