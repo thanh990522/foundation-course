@@ -621,5 +621,22 @@
   "local": "audio/L38_p2.mp3",
   "voa_mp3": "https://voa-audio.voanews.eu/vle/2018/01/24/4f5af081-e654-4912-9f5d-24cd3fa5170a.mp3",
   "voa_page": "https://learningenglish.voanews.com/a/lets-learn-english-level-2-lesson-17/4220576.html"
+ },
+ {
+  "lesson": 39,
+  "part": "Part 1 · Q1–10",
+  "episode": "VOA Learning English · In Taiwan, Turning Trash into Sunglasses",
+  "local": "audio/L39_p1.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2024/09/04/78498db8-f48a-4aea-a174-021fec8a5a3e.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/in-taiwan-turning-trash-into-sunglasses-/7771282.html"
+ },
+ {
+  "lesson": 39,
+  "part": "Part 2 · Q11–17",
+  "episode": "VOA Learning English · There's Something for Everyone at Olympic National Park",
+  "local": "audio/L39_p2.mp3",
+  "voa_mp3": "https://voa-audio.voanews.eu/vle/2016/12/22/8da81cc5-50ce-4b95-b4b6-30d639e8b462.mp3",
+  "voa_page": "https://learningenglish.voanews.com/a/theres-something-for-everyone-at-olympic-national-park/3647297.html",
+  "note": "cắt 293.3–592.7 s: từ “Olympic National Park has meadows and lakes” đến “There truly is something for everyone at Olympic National Park”"
  }
 ]

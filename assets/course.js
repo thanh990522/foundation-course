@@ -369,11 +369,12 @@ export const LESSONS = [
  {
   "id": "39",
   "vi": "Kế hoạch có điều kiện",
-  "en": null,
+  "en": "What Will Happen If We All Help?",
   "gram": "Điều kiện loại 1; when; because/so; loại 2 mở rộng",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson39_What_Will_Happen_If_We_All_Help.html",
+  "color": "#1b7340",
+  "icon": "♻️",
+  "draft": true
  },
  {
   "id": "40",

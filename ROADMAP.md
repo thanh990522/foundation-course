@@ -45,7 +45,7 @@ Thầy yêu cầu ngày 23/12/2026: các bài còn lại phải phủ hết các
 | L36 ✅ | notes 5 + sentence 5 | matching 4 + MCQ 3 | diagram labelling | matching headings + sentence endings | matching features 5 + MCQ 4 | biểu đồ đường | advantages outweigh disadvantages? |
 | L37 ✅ | form 5 + table 5 | MCQ 3 + choose TWO ×2 | short answer | matching information + matching features | YNNG 5 + MCQ 4 | biểu đồ tròn (khảo sát) | discussion |
 | L38 ✅ | flow-chart 5 + short answer 5 | matching 4 + MCQ 3 | note completion | matching headings + summary (word list) | sentence endings 5 + choose TWO ×2 | biểu đồ cột | two-part question |
-| L39 | summary 5 + sentence 5 | map / plan 4 + MCQ 3 | table completion | matching information + sentence endings | YNNG 5 + MCQ 4 | 2 biểu đồ tròn (hai năm) | problem / solution |
+| L39 ✅ | summary 5 + sentence 5 | map / plan 4 + MCQ 3 | table completion | matching information + sentence endings | YNNG 5 + MCQ 4 | 2 biểu đồ tròn (hai năm) | problem / solution |
 | L40 | notes 5 + flow-chart 5 | choose TWO ×2 + matching 3 | flow-chart completion (bị động) | matching headings + matching features | summary (word list) 5 + choose TWO ×2 | quy trình (process) | positive / negative development |
 | L41 | form 5 + short answer 5 | MCQ 3 + matching 4 | sentence completion | matching information + summary (word list) | YNNG 5 + MCQ 4 | kết hợp | opinion |
 | L42 | table 5 + notes 5 | map / plan 4 + MCQ 3 | diagram labelling | matching headings + sentence endings | matching features 5 + choose TWO ×2 | bản đồ (map) | advantages / disadvantages |
@@ -334,7 +334,7 @@ Sau L42, mỗi dạng xuất hiện ít nhất 1 lần (đa số 2–6 lần): L
 - **Sản phẩm viết (syllabus):** 90–100 từ, 2 phương án → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Lập kế hoạch cộng đồng → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 38
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (23/12/2026) · `lessons/Lesson39_What_Will_Happen_If_We_All_Help.html` · **bài nháp: đóng với học sinh** · Listening: VOA “In Taiwan, Turning Trash into Sunglasses” (2024, cả bản tin) + VOA “There's Something for Everyone at Olympic National Park” (2016, nửa sau) · Reading P3: Wikipedia · River Thames, Great Stink và Joseph Bazalgette (sông Thames ô nhiễm rồi hồi sinh) · dạng IELTS: summary + sentence completion, MCQ + map labelling (nghe) · TFNG + table completion, matching information + sentence endings, YES/NO/NOT GIVEN + MCQ (đọc) · Task 1 hai biểu đồ tròn (2016 và 2026) · Task 2 problem/solution · 46 ô gõ + 50 câu chọn, test 40 câu · P3 421 từ, Task 1 120 từ, Task 2 218 từ
 
 ### Lesson 40 · Truyền thông và quy trình
 
