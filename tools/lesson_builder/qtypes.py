@@ -149,9 +149,9 @@ def render(H, b, start, ctx):
         return out + "</div>"
     if t == "form":
         out = f'<div class="form-sheet notes-form qform"><h4>{E(b["title"])}</h4>'
-        if b.get("example"): out += f'<p class="ex"><i>Example:</i> <span class="fl">{E(b["example"][0])}:</span> <b>{E(b["example"][1])}</b></p>'
+        if b.get("example"): out += f'<p class="ex"><i>Example:</i> <span class="fl">{E(b["example"][0].rstrip(": "))}:</span> <b>{E(b["example"][1])}</b></p>'
         for lab, pre, post, a in b["rows"]:
-            out += H.inline_q(n, f'<span class="fl">{E(lab)}:</span> {E(pre)}', E(post), a, a.split("|")[0]); n += 1
+            out += H.inline_q(n, f'<span class="fl">{E(lab.rstrip(": "))}:</span> {E(pre)}', E(post), a, a.split("|")[0]); n += 1
         return out + "</div>"
     if t == "table":
         th = "".join(f'<th scope="col">{E(h)}</th>' for h in b["head"])
@@ -261,7 +261,7 @@ def answers(b):
 
 # page CSS for the blocks (put in <head> by build_lesson.py, only in pages that use blocks)
 CSS = ("<style id=\"qtypes-css\">"
-       ".qform .fl{display:inline-block;min-width:150px;font-weight:600;color:var(--ink)}"
+       ".qform .fl{display:inline-block;min-width:200px;font-weight:600;color:var(--ink)}"
        ".qtable h4,.qflow h4{font-family:var(--sans);text-align:center;letter-spacing:.04em;margin:4px 0 8px}"
        ".tqt{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:15px;background:#fff}"
        ".tqt th,.tqt td{border:1px solid var(--line);padding:6px 9px;vertical-align:top;text-align:left;font-weight:400}"

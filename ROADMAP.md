@@ -39,7 +39,7 @@ Thầy yêu cầu ngày 23/12/2026: các bài còn lại phải phủ hết các
 | L30 ✅ | form 5 + sentence 5 | MCQ 3 + matching 4 | short answer | matching headings 5 + summary (word list) 5 | matching features 5 + choose TWO ×2 | 2 biểu đồ tròn | two-part question |
 | L31 ✅ | table 5 + short answer 5 | map / plan 4 + MCQ 3 | note completion | matching information 5 + sentence endings 5 | YNNG 5 + MCQ 4 | bảng | advantages / disadvantages |
 | L32 ✅ | notes 10 | choose TWO ×1 + MCQ 5 | table completion | matching headings + summary (word list) | matching features 5 + MCQ 4 | biểu đồ đường (dự báo) | positive / negative development |
-| L33 | form 5 + flow-chart 5 | matching 5 + MCQ 2 | flow-chart completion | sentence endings + matching information | YNNG 5 + choose TWO ×2 | kết hợp (cột + bảng) | problem / solution |
+| L33 ✅ | form 5 + flow-chart 5 | matching 5 + MCQ 2 | flow-chart completion | sentence endings + matching information | YNNG 5 + choose TWO ×2 | kết hợp (cột + bảng) | problem / solution |
 | L34 | sentence 5 + summary 5 | MCQ 3 + choose TWO ×2 | sentence completion | matching headings + matching features | MCQ 4 + summary (word list) 5 | biểu đồ cột | opinion (agree / disagree) |
 | L35 | table 5 + short answer 5 | map / plan 4 + MCQ 3 | summary (từ bài đọc) | matching information + summary (word list) | YNNG 5 + choose TWO ×2 | bảng (so sánh) | discussion (both views) |
 | L36 | notes 5 + sentence 5 | matching 4 + MCQ 3 | diagram labelling | matching headings + sentence endings | matching features 5 + MCQ 4 | biểu đồ đường | advantages outweigh disadvantages? |
@@ -268,7 +268,7 @@ Sau L42, mỗi dạng xuất hiện ít nhất 1 lần (đa số 2–6 lần): L
 - **Sản phẩm viết (syllabus):** Email 80 từ → nâng thành Task 1 biểu đồ + Task 2 opinion
 - **Sản phẩm nói (syllabus):** Hỏi thăm và góp ý → lồng vào Speaking Part 1–3
 - **Warm-up:** ôn Lesson 32
-- **Trạng thái:** ⏳ chưa build
+- **Trạng thái:** ✅ đã build (23/12/2026) · `lessons/Lesson33_You_Should_Get_Some_Rest.html` · **bài nháp: đóng với học sinh** · Listening: VOA Let's Learn English Lesson 51 “A Good Habit” (cả tập) + VOA “Five Tips to Get Better Sleep” (cả bài, 2024) · Reading P3: Wikipedia · Ignaz Semmelweis · dạng IELTS: form + flow-chart completion, matching + MCQ (nghe) · TFNG + flow-chart completion, sentence endings + matching information, Yes/No/Not Given + choose TWO ×2 (đọc) · Task 1 biểu đồ kết hợp (cột + bảng) · Task 2 causes / solutions · 46 ô gõ + 50 câu chọn, test 40 câu · P3 448 từ, Task 1 120 từ, Task 2 211 từ
 
 ### Lesson 34 · Quy định và nghĩa vụ
 

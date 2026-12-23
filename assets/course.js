@@ -309,11 +309,12 @@ export const LESSONS = [
  {
   "id": "33",
   "vi": "Sức khỏe và lời khuyên",
-  "en": null,
+  "en": "You Should Get Some Rest",
   "gram": "should; too; enough",
-  "href": null,
-  "color": null,
-  "icon": null
+  "href": "lessons/Lesson33_You_Should_Get_Some_Rest.html",
+  "color": "#3b7a57",
+  "icon": "🩺",
+  "draft": true
  },
  {
   "id": "34",
